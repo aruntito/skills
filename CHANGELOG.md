@@ -1,0 +1,17 @@
+# Changelog
+
+All notable changes to this kit and its dedicated mirror repos are recorded here and published as GitHub Releases. Fixes land through pull requests, never silent edits.
+
+## v0.1.1 - 2026-12-16
+
+- brief-your-ai and write-like-a-human bumped to 0.1.1: brief-first routing fix. Underspecified writing, post, website and document requests now route to brief-your-ai first; write-like-a-human requires brief, audience and facts known. Found by evals, re-tested after the fix.
+- Eval results published: evals/RESULTS-2026-12-16.md. Fresh Muse agents, trigger routing 47/48, behaviour scenarios 31/31. Other agents still need their own install and run.
+- batch-message-replies evals gained an explicit bulk-unsolicited refusal scenario.
+- Dedicated mirrors updated: brief-your-ai, write-like-a-human.
+
+## v0.1.0 - 2026-12-16
+
+- Initial release. 8 skills: brief-your-ai, think-before-you-act, verify-before-you-claim, write-like-a-human, stay-safe-with-ai, verified-release-work, verified-web-account-work, batch-message-replies.
+- Complete kit in aruntito/skills, each skill also in a dedicated mirror repo, synced and drift-checked.
+- PORTABILITY.md: same skill content for every AI, installation per AI.
+- MIT license.
