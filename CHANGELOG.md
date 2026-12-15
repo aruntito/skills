@@ -2,6 +2,10 @@
 
 All notable changes to this kit and its dedicated mirror repos are recorded here and published as GitHub Releases. Fixes land through pull requests, never silent edits.
 
+## v1.0.0 - 2026-12-16
+
+- Final 29 skills, kit complete and **locked at 99**: mobile-app-basics, app-store-ready, devops-basics, ci-that-helps, migrations-safe, queues-and-jobs, realtime-features, search-that-works, payments-integrate, analytics-setup, ab-testing, onboarding-flow, retention-loops, hiring-well, remote-work, deep-work, memory-system, research-deep, data-cleaning, spreadsheet-clean, automation-first, naming-things, code-architecture, refactoring-safe, legacy-code, open-source-maintain, sales-calls, team-rituals, personal-finance. No new skills after this; existing skills upgraded in capability, renamed only for clarity.
+
 ## v0.7.0 - 2026-12-16
 
 - 18 skills across design, data, marketing, career, communication, commerce, community and AI, kit now 70: design-system, brand-identity, database-design, observability-basics, seo-basics, landing-pages, email-marketing-honest, user-interviews, portfolio-proof, interview-prep, meetings-that-end, feedback-that-lands, negotiate-fair, contracts-plain, store-that-converts, community-building, prompt-patterns, rag-basics. Each with evals and a dedicated mirror repo.

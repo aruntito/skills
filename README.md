@@ -113,6 +113,40 @@ Start here if you are new to working with AI. Each one prevents a class of mista
 | [prompt-patterns](skills/prompt-patterns/SKILL.md) | Use proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. | [aruntito/prompt-patterns](https://github.com/aruntito/prompt-patterns) |
 | [rag-basics](skills/rag-basics/SKILL.md) | Build retrieval-augmented generation that answers from your data honestly. Use when adding chat over documents, support bots, search answers or evaluating RAG quality. | [aruntito/rag-basics](https://github.com/aruntito/rag-basics) |
 
+## Mobile, ops, product and life
+
+| Skill | What it does | Dedicated repo |
+| --- | --- | --- |
+| [mobile-app-basics](skills/mobile-app-basics/SKILL.md) | Build mobile apps that feel native and survive real devices. Use when starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. | [aruntito/mobile-app-basics](https://github.com/aruntito/mobile-app-basics) |
+| [app-store-ready](skills/app-store-ready/SKILL.md) | Prepare app store listings and submissions that pass review. Use when submitting to App Store or Play Store, fixing rejections, or writing store pages that convert. | [aruntito/app-store-ready](https://github.com/aruntito/app-store-ready) |
+| [devops-basics](skills/devops-basics/SKILL.md) | Run infrastructure simply and reliably. Use when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. | [aruntito/devops-basics](https://github.com/aruntito/devops-basics) |
+| [ci-that-helps](skills/ci-that-helps/SKILL.md) | Set up CI that catches real problems fast. Use when builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. | [aruntito/ci-that-helps](https://github.com/aruntito/ci-that-helps) |
+| [migrations-safe](skills/migrations-safe/SKILL.md) | Run database and data migrations without downtime or loss. Use when changing schemas, moving data, backfilling or migrating platforms. | [aruntito/migrations-safe](https://github.com/aruntito/migrations-safe) |
+| [queues-and-jobs](skills/queues-and-jobs/SKILL.md) | Design background jobs and queues that do not lose work. Use when adding async processing, emails, webhooks, retries or scheduled tasks. | [aruntito/queues-and-jobs](https://github.com/aruntito/queues-and-jobs) |
+| [realtime-features](skills/realtime-features/SKILL.md) | Build realtime features like chat, presence and live updates reliably. Use when adding websockets, live feeds, collaboration or notifications. | [aruntito/realtime-features](https://github.com/aruntito/realtime-features) |
+| [search-that-works](skills/search-that-works/SKILL.md) | Build search users trust. Use when adding product search, site search, filters or fixing zero-result and irrelevant-result problems. | [aruntito/search-that-works](https://github.com/aruntito/search-that-works) |
+| [payments-integrate](skills/payments-integrate/SKILL.md) | Integrate payments safely and reconcile them. Use when adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway. | [aruntito/payments-integrate](https://github.com/aruntito/payments-integrate) |
+| [analytics-setup](skills/analytics-setup/SKILL.md) | Set up product analytics that answer questions. Use when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. | [aruntito/analytics-setup](https://github.com/aruntito/analytics-setup) |
+| [ab-testing](skills/ab-testing/SKILL.md) | Run A/B tests that produce decisions, not noise. Use when testing pricing, pages, onboarding or features, or when results look too good. | [aruntito/ab-testing](https://github.com/aruntito/ab-testing) |
+| [onboarding-flow](skills/onboarding-flow/SKILL.md) | Design onboarding that gets users to first value fast. Use when activation is low, signup drop-off is high, or first-run experience feels like a form. | [aruntito/onboarding-flow](https://github.com/aruntito/onboarding-flow) |
+| [retention-loops](skills/retention-loops/SKILL.md) | Build retention through habit and value, not dark patterns. Use when churn is high, engagement fades after signup, or designing notifications and streaks. | [aruntito/retention-loops](https://github.com/aruntito/retention-loops) |
+| [hiring-well](skills/hiring-well/SKILL.md) | Hire people with evidence instead of gut feel. Use when writing job posts, screening, interviewing candidates or building a small team. | [aruntito/hiring-well](https://github.com/aruntito/hiring-well) |
+| [remote-work](skills/remote-work/SKILL.md) | Work remotely with clarity across timezones. Use when running distributed teams, async communication, or when remote work feels like endless meetings. | [aruntito/remote-work](https://github.com/aruntito/remote-work) |
+| [deep-work](skills/deep-work/SKILL.md) | Protect deep work in a distracted day. Use when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. | [aruntito/deep-work](https://github.com/aruntito/deep-work) |
+| [memory-system](skills/memory-system/SKILL.md) | Build a personal or team memory system that resurfaces what matters. Use when notes pile up unused, context is lost between tools or AI sessions, or decisions get forgotten. | [aruntito/memory-system](https://github.com/aruntito/memory-system) |
+| [research-deep](skills/research-deep/SKILL.md) | Research topics deeply with sources you can defend. Use when investigating markets, technology, competitors or claims before deciding or publishing. | [aruntito/research-deep](https://github.com/aruntito/research-deep) |
+| [data-cleaning](skills/data-cleaning/SKILL.md) | Clean messy data without corrupting it. Use when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. | [aruntito/data-cleaning](https://github.com/aruntito/data-cleaning) |
+| [spreadsheet-clean](skills/spreadsheet-clean/SKILL.md) | Build spreadsheets others can trust and maintain. Use when modelling finances, trackers, reports or inheriting a workbook nobody understands. | [aruntito/spreadsheet-clean](https://github.com/aruntito/spreadsheet-clean) |
+| [automation-first](skills/automation-first/SKILL.md) | Automate repetitive work safely. Use when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. | [aruntito/automation-first](https://github.com/aruntito/automation-first) |
+| [naming-things](skills/naming-things/SKILL.md) | Name products, features, variables and files clearly. Use when naming anything users or teammates must understand, remember or search for. | [aruntito/naming-things](https://github.com/aruntito/naming-things) |
+| [code-architecture](skills/code-architecture/SKILL.md) | Design software architecture that stays changeable. Use when starting systems, splitting services, choosing patterns or untangling coupled code. | [aruntito/code-architecture](https://github.com/aruntito/code-architecture) |
+| [refactoring-safe](skills/refactoring-safe/SKILL.md) | Refactor code without breaking behaviour. Use when cleaning legacy areas, preparing features, or when AI rewrites large code unsupervised. | [aruntito/refactoring-safe](https://github.com/aruntito/refactoring-safe) |
+| [legacy-code](skills/legacy-code/SKILL.md) | Work safely in legacy codebases. Use when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. | [aruntito/legacy-code](https://github.com/aruntito/legacy-code) |
+| [open-source-maintain](skills/open-source-maintain/SKILL.md) | Maintain open-source projects people trust. Use when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. | [aruntito/open-source-maintain](https://github.com/aruntito/open-source-maintain) |
+| [sales-calls](skills/sales-calls/SKILL.md) | Run sales calls that diagnose before pitching. Use when selling services or products live, discovery calls, demos or handling objections. | [aruntito/sales-calls](https://github.com/aruntito/sales-calls) |
+| [team-rituals](skills/team-rituals/SKILL.md) | Set team rituals that create alignment without meeting overload. Use when starting teams, weekly planning, standups, retros or reviews that feel useless. | [aruntito/team-rituals](https://github.com/aruntito/team-rituals) |
+| [personal-finance](skills/personal-finance/SKILL.md) | Manage personal money with simple systems. Use when budgeting, saving, debt, investing basics or separating founder and personal finances. | [aruntito/personal-finance](https://github.com/aruntito/personal-finance) |
+
 Each skill also has its own dedicated repository for people who want just one. This repository is the source of truth; dedicated repos mirror the same `SKILL.md` and references, synced and checked for drift with `scripts/sync_dedicated.py`.
 
 ## Install: per AI, not one global process
@@ -139,6 +173,8 @@ The skill content is the same everywhere. Installation is not: each AI has its o
 **Are they free and maintained?** Yes, MIT licensed and actively maintained: pull requests, [CHANGELOG.md](CHANGELOG.md), recorded evals and GitHub Releases.
 
 Keywords: agent skills, SKILL.md, AI agent skills, Claude Code skills, Codex skills, Cursor skills, Grok Bot skills, ChatGPT skills, prompt engineering, AI safety, beginner AI guide.
+
+The kit is **locked at 99 skills**. No new skills are added; existing skills are upgraded in capability, and renamed only if a clearer name serves users better.
 
 ## Maintenance
 

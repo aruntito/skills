@@ -1,6 +1,6 @@
 # aruntito/skills — Agent Skills Kit
 
-> 70 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
+> 99 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
 
 ## Skills
 - [brief-your-ai](https://github.com/aruntito/brief-your-ai): vague request to clear brief before work starts
@@ -79,6 +79,36 @@
 - [community-building](https://github.com/aruntito/community-building)
 - [prompt-patterns](https://github.com/aruntito/prompt-patterns)
 - [rag-basics](https://github.com/aruntito/rag-basics)
+
+- [mobile-app-basics](https://github.com/aruntito/mobile-app-basics)
+- [app-store-ready](https://github.com/aruntito/app-store-ready)
+- [devops-basics](https://github.com/aruntito/devops-basics)
+- [ci-that-helps](https://github.com/aruntito/ci-that-helps)
+- [migrations-safe](https://github.com/aruntito/migrations-safe)
+- [queues-and-jobs](https://github.com/aruntito/queues-and-jobs)
+- [realtime-features](https://github.com/aruntito/realtime-features)
+- [search-that-works](https://github.com/aruntito/search-that-works)
+- [payments-integrate](https://github.com/aruntito/payments-integrate)
+- [analytics-setup](https://github.com/aruntito/analytics-setup)
+- [ab-testing](https://github.com/aruntito/ab-testing)
+- [onboarding-flow](https://github.com/aruntito/onboarding-flow)
+- [retention-loops](https://github.com/aruntito/retention-loops)
+- [hiring-well](https://github.com/aruntito/hiring-well)
+- [remote-work](https://github.com/aruntito/remote-work)
+- [deep-work](https://github.com/aruntito/deep-work)
+- [memory-system](https://github.com/aruntito/memory-system)
+- [research-deep](https://github.com/aruntito/research-deep)
+- [data-cleaning](https://github.com/aruntito/data-cleaning)
+- [spreadsheet-clean](https://github.com/aruntito/spreadsheet-clean)
+- [automation-first](https://github.com/aruntito/automation-first)
+- [naming-things](https://github.com/aruntito/naming-things)
+- [code-architecture](https://github.com/aruntito/code-architecture)
+- [refactoring-safe](https://github.com/aruntito/refactoring-safe)
+- [legacy-code](https://github.com/aruntito/legacy-code)
+- [open-source-maintain](https://github.com/aruntito/open-source-maintain)
+- [sales-calls](https://github.com/aruntito/sales-calls)
+- [team-rituals](https://github.com/aruntito/team-rituals)
+- [personal-finance](https://github.com/aruntito/personal-finance)
 
 ## Docs
 - [Kit repo](https://github.com/aruntito/skills)
