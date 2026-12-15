@@ -1,6 +1,6 @@
 ---
 name: email-honest
-description: Do email marketing people open without spam tactics. Use when building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. Covers: permission first; one email, one idea, subject line honest about the content; segment by behaviour; plain, readable design. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Do email marketing people open without spam tactics. Use when building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. Covers permission first; one email, one idea, subject line honest about the content; segment by behaviour; plain, readable design. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

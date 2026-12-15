@@ -1,6 +1,6 @@
 ---
 name: clean-commits
-description: Make git history readable and safe to review. Use when committing, branching, opening pull requests, or untangling messy history before merge. Covers: one logical change per commit; never commit secrets, generated junk or unrelated formatting sweeps; branch names say the work; review your own diff before asking anyone else to. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Make git history readable and safe to review. Use when committing, branching, opening pull requests, or untangling messy history before merge. Covers one logical change per commit; never commit secrets, generated junk or unrelated formatting sweeps; branch names say the work; review your own diff before asking anyone else to. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

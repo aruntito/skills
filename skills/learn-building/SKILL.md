@@ -1,6 +1,6 @@
 ---
 name: learn-building
-description: Learn skills by building real things instead of consuming courses. Use when starting a new field, planning study, or stuck in tutorial loops without output. Covers: pick one small real project that needs the skill; ship ugly v1 fast; timebox tutorials; keep a mistakes log. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Learn skills by building real things instead of consuming courses. Use when starting a new field, planning study, or stuck in tutorial loops without output. Covers pick one small real project that needs the skill; ship ugly v1 fast; timebox tutorials; keep a mistakes log. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

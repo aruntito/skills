@@ -1,6 +1,6 @@
 ---
 name: sales-calls
-description: Run sales calls that diagnose before pitching. Use when selling services or products live, discovery calls, demos or handling objections. Covers: research before; questions first; demo only what maps to their stated pain; objections answered with evidence and trade-offs, never pressure. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Run sales calls that diagnose before pitching. Use when selling services or products live, discovery calls, demos or handling objections. Covers research before; questions first; demo only what maps to their stated pain; objections answered with evidence and trade-offs, never pressure. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

@@ -1,6 +1,6 @@
 ---
 name: a11y-default
-description: Build accessible interfaces from the start. Use when creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. Covers: Semantic HTML first; every input has a visible label; contrast passes WCAG AA; Full keyboard path. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Build accessible interfaces from the start. Use when creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. Covers Semantic HTML first; every input has a visible label; contrast passes WCAG AA; Full keyboard path. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

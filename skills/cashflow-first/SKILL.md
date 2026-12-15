@@ -1,6 +1,6 @@
 ---
 name: cashflow-first
-description: Run business money by cashflow, not just profit on paper. Use when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. Covers: know runway in weeks at current burn; separate business and personal money completely, from day one; collect faster than you pay where honestly possible; fixed costs are commitments. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Run business money by cashflow, not just profit on paper. Use when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. Covers know runway in weeks at current burn; separate business and personal money completely, from day one; collect faster than you pay where honestly possible; fixed costs are commitments. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

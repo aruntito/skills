@@ -1,6 +1,6 @@
 ---
 name: db-design
-description: Design database schemas that stay correct as data grows. Use when modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. Covers: model entities and relations from real questions the app must answer; constraints in the database, not only app code; index for actual query patterns; migrations reversible, backfills batched, never lock big tables. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Design database schemas that stay correct as data grows. Use when modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. Covers model entities and relations from real questions the app must answer; constraints in the database, not only app code; index for actual query patterns; migrations reversible, backfills batched, never lock big tables. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

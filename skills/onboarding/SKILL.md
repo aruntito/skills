@@ -1,6 +1,6 @@
 ---
 name: onboarding
-description: Design onboarding that gets users to first value fast. Use when activation is low, signup drop-off is high, or first-run experience feels like a form. Covers: time to first value measured and minimised ruthlessly; ask only data needed for that value; defer the rest; show progress, allow skip, never trap in tours nobody reads. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Design onboarding that gets users to first value fast. Use when activation is low, signup drop-off is high, or first-run experience feels like a form. Covers time to first value measured and minimised ruthlessly; ask only data needed for that value; defer the rest; show progress, allow skip, never trap in tours nobody reads. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

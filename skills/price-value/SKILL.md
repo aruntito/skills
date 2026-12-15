@@ -1,6 +1,6 @@
 ---
 name: price-value
-description: Price products and services on value and costs, not fear. Use when setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. Covers: know your floor; price the outcome the buyer gets, anchored against their alternative,; package by value tiers; discounts trade for something. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Price products and services on value and costs, not fear. Use when setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. Covers know your floor; price the outcome the buyer gets, anchored against their alternative,; package by value tiers; discounts trade for something. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

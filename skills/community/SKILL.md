@@ -1,6 +1,6 @@
 ---
 name: community
-description: Build a community people stay in. Use when launching Discord, forum, group or audience community, or when members join and never speak. Covers: start with a clear who and why; seed conversations yourself; recognise contributors publicly; rules few, enforced consistently, spam removed fast. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Build a community people stay in. Use when launching Discord, forum, group or audience community, or when members join and never speak. Covers start with a clear who and why; seed conversations yourself; recognise contributors publicly; rules few, enforced consistently, spam removed fast. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

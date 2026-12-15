@@ -1,6 +1,6 @@
 ---
 name: observability
-description: Add logging, metrics and alerts so production tells you the truth. Use when launching, debugging blind, setting alerts, or after an incident nobody saw coming. Covers: structured logs with request IDs; golden signals; alerts on user impact, not noise; dashboards answer. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Add logging, metrics and alerts so production tells you the truth. Use when launching, debugging blind, setting alerts, or after an incident nobody saw coming. Covers structured logs with request IDs; golden signals; alerts on user impact, not noise; dashboards answer. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

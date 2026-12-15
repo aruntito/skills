@@ -1,6 +1,6 @@
 ---
 name: ship-small
-description: Scope work into the smallest shippable slice that proves value. Use when a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. Covers: define the smallest version a real user can use end to end, then cut; one audience, one core action, one success signal for v1; timebox the slice; ship behind a flag or to a small group when risk is real. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Scope work into the smallest shippable slice that proves value. Use when a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. Covers define the smallest version a real user can use end to end, then cut; one audience, one core action, one success signal for v1; timebox the slice; ship behind a flag or to a small group when risk is real. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

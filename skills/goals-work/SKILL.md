@@ -1,6 +1,6 @@
 ---
 name: goals-work
-description: Set goals and OKRs that change behaviour instead of decorating slides. Use when setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. Covers: one objective, few key results, each measurable from a named source; key results are outcomes, not activities; baseline first; review weekly in fifteen minutes. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Set goals and OKRs that change behaviour instead of decorating slides. Use when setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. Covers one objective, few key results, each measurable from a named source; key results are outcomes, not activities; baseline first; review weekly in fifteen minutes. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

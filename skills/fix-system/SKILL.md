@@ -1,6 +1,6 @@
 ---
 name: fix-system
-description: Fix UI, design and branding at the shared system layer instead of page by page. Use when pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages. Covers: Name the system; Audit every surface; Fix in the shared layer; Never substitute brand assets.** Use the owner's designed logo,. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Fix UI, design and branding at the shared system layer instead of page by page. Use when pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages. Covers Name the system; Audit every surface; Fix in the shared layer; Never substitute brand assets.** Use the owner's designed logo,. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

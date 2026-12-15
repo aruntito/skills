@@ -1,6 +1,6 @@
 ---
 name: deep-work
-description: Protect deep work in a distracted day. Use when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Covers: one deep block daily, calendar-protected, phone elsewhere; define the session outcome before starting; park distractions on paper; batch messages and meetings outside the block. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Protect deep work in a distracted day. Use when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Covers one deep block daily, calendar-protected, phone elsewhere; define the session outcome before starting; park distractions on paper; batch messages and meetings outside the block. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

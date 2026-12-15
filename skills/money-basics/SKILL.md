@@ -1,6 +1,6 @@
 ---
 name: money-basics
-description: Manage personal money with simple systems. Use when budgeting, saving, debt, investing basics or separating founder and personal finances. Covers: know monthly burn and runway like a business; emergency fund before risky investing; high-interest debt cleared before chasing returns; automate savings on income day. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Manage personal money with simple systems. Use when budgeting, saving, debt, investing basics or separating founder and personal finances. Covers know monthly burn and runway like a business; emergency fund before risky investing; high-interest debt cleared before chasing returns; automate savings on income day. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

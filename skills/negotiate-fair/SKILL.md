@@ -1,6 +1,6 @@
 ---
 name: negotiate-fair
-description: Negotiate deals, salary and contracts fairly and firmly. Use when pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result. Covers: know your walk-away point and alternative before the conversation; trade, never concede free; ask why behind positions; put numbers and terms in writing the same day. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Negotiate deals, salary and contracts fairly and firmly. Use when pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result. Covers know your walk-away point and alternative before the conversation; trade, never concede free; ask why behind positions; put numbers and terms in writing the same day. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

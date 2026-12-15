@@ -1,6 +1,6 @@
 ---
 name: oss-maintain
-description: Maintain open-source projects people trust. Use when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Covers: rEADME answers what, why, install and example in first screen; semantic versioning, changelog, releases for every meaningful change; issues triaged on a cadence; good first issues labelled honestly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Maintain open-source projects people trust. Use when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Covers rEADME answers what, why, install and example in first screen; semantic versioning, changelog, releases for every meaningful change; issues triaged on a cadence; good first issues labelled honestly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

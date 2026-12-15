@@ -1,6 +1,6 @@
 ---
 name: store-converts
-description: Run an online store that converts and keeps trust. Use when launching e-commerce, fixing checkout drop-off, product pages, shipping or returns. Covers: product page answers; checkout shortest possible; trust signals real; shipping and returns policy plain before purchase, not after complaint. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Run an online store that converts and keeps trust. Use when launching e-commerce, fixing checkout drop-off, product pages, shipping or returns. Covers product page answers; checkout shortest possible; trust signals real; shipping and returns policy plain before purchase, not after complaint. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

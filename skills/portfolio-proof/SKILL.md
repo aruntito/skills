@@ -1,6 +1,6 @@
 ---
 name: portfolio-proof
-description: Build a portfolio that proves skill with evidence. Use when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Covers: lead with outcomes and links; state your role precisely; show process briefly; private work described by scope and impact without leaking. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Build a portfolio that proves skill with evidence. Use when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Covers lead with outcomes and links; state your role precisely; show process briefly; private work described by scope and impact without leaking. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

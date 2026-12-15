@@ -1,6 +1,6 @@
 ---
 name: honest-charts
-description: Make charts and dashboards that tell the truth clearly. Use when visualising data, building reports, or when a chart looks impressive but misleads. Covers: start bar charts at zero; label axes with units, source and date range on the chart itself; one message per chart; colour means something consistent. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Make charts and dashboards that tell the truth clearly. Use when visualising data, building reports, or when a chart looks impressive but misleads. Covers start bar charts at zero; label axes with units, source and date range on the chart itself; one message per chart; colour means something consistent. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

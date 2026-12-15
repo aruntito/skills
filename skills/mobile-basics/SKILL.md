@@ -1,6 +1,6 @@
 ---
 name: mobile-basics
-description: Build mobile apps that feel native and survive real devices. Use when starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. Covers: test on mid-range Android and older iPhone, not only flagship; offline first for core flows; sync conflicts resolved visibly, never silently; respect platform patterns for navigation, gestures and permissions. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Build mobile apps that feel native and survive real devices. Use when starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. Covers test on mid-range Android and older iPhone, not only flagship; offline first for core flows; sync conflicts resolved visibly, never silently; respect platform patterns for navigation, gestures and permissions. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath
