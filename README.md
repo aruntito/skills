@@ -41,6 +41,18 @@ The skill content is the same everywhere. Installation is not: each AI has its o
 - Trigger and behaviour evals under `evals/` for every skill.
 - Dedicated repos are mirrors, never edited independently. Edit here, run the sync check, then publish both.
 
+## FAQ
+
+**What is an Agent Skill (SKILL.md)?** A folder with a `SKILL.md` file that teaches an AI agent a repeatable workflow. Agents read the description first and load full instructions when a task matches.
+
+**Do these work with Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot and Gemini CLI?** The content is the same for every AI. Installation is per AI, documented in [PORTABILITY.md](PORTABILITY.md), with a paste-in fallback for any AI without skills support.
+
+**What mistakes do they prevent?** Vague briefs, wrong-person or stale-draft actions, claims made from success screens, templated AI writing, leaked secrets and fake paid orders, unverified releases, merged account states, and botty batch replies.
+
+**Are they free and maintained?** Yes, MIT licensed and actively maintained: pull requests, [CHANGELOG.md](CHANGELOG.md), recorded evals and GitHub Releases.
+
+Keywords: agent skills, SKILL.md, AI agent skills, Claude Code skills, Codex skills, Cursor skills, Grok Bot skills, ChatGPT skills, prompt engineering, AI safety, beginner AI guide.
+
 ## Maintenance
 
 Actively maintained. Every fix lands as a pull request in this repo, updates [CHANGELOG.md](CHANGELOG.md), syncs the dedicated mirrors, and publishes as a GitHub Release. Eval runs are recorded under `evals/`. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a wrong routing or a mistake a skill should prevent.
