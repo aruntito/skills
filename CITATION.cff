@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these skills, please cite them as below."
 title: "aruntito/skills — Agent Skills Kit"
-abstract: "52 open-source Agent Skills (SKILL.md) that prevent common AI mistakes, for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI and bots."
+abstract: "70 open-source Agent Skills (SKILL.md) that prevent common AI mistakes, for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI and bots."
 authors:
   - family-names: Dharavath
     given-names: Arun

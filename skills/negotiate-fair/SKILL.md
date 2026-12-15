@@ -1,0 +1,27 @@
+---
+name: negotiate-fair
+description: Negotiate deals, salary and contracts fairly and firmly. Use when pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result.
+license: MIT
+metadata:
+  author: Arun Dharavath
+  version: "0.1.0"
+---
+
+# Negotiate Fair
+
+Negotiation is problem solving with different information. Fair and firm beats clever.
+
+## The method
+
+1. Know your walk-away point and alternative before the conversation.
+2. Trade, never concede free: every move exchanges value.
+3. Ask why behind positions; interests unlock options positions hide.
+4. Put numbers and terms in writing the same day; memory negotiates later.
+5. Silence after your number is a tool; do not bid against yourself.
+6. Never lie about alternatives, deadlines or other offers.
+
+## Rules
+
+- A deal that humiliates one side gets renegotiated by behaviour.
+- Get it in writing while goodwill is warm.
+- Teach the reflex: alternative known, trade value, write it down.

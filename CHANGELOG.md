@@ -2,6 +2,10 @@
 
 All notable changes to this kit and its dedicated mirror repos are recorded here and published as GitHub Releases. Fixes land through pull requests, never silent edits.
 
+## v0.7.0 - 2026-12-16
+
+- 18 skills across design, data, marketing, career, communication, commerce, community and AI, kit now 70: design-system, brand-identity, database-design, observability-basics, seo-basics, landing-pages, email-marketing-honest, user-interviews, portfolio-proof, interview-prep, meetings-that-end, feedback-that-lands, negotiate-fair, contracts-plain, store-that-converts, community-building, prompt-patterns, rag-basics. Each with evals and a dedicated mirror repo.
+
 ## v0.6.0 - 2026-12-16
 
 - 8 planning skills, kit now 52: plan-backwards, roadmap-honest, estimate-honestly, risk-register, decision-log, goals-that-work, stakeholder-updates, scope-creep-guard. Each with evals and a dedicated mirror repo.

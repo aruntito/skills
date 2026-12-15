@@ -1,6 +1,6 @@
 # aruntito/skills — Agent Skills Kit
 
-> 52 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
+> 70 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
 
 ## Skills
 - [brief-your-ai](https://github.com/aruntito/brief-your-ai): vague request to clear brief before work starts
@@ -60,6 +60,25 @@
 - [goals-that-work](https://github.com/aruntito/goals-that-work)
 - [stakeholder-updates](https://github.com/aruntito/stakeholder-updates)
 - [scope-creep-guard](https://github.com/aruntito/scope-creep-guard)
+
+- [design-system](https://github.com/aruntito/design-system)
+- [brand-identity](https://github.com/aruntito/brand-identity)
+- [database-design](https://github.com/aruntito/database-design)
+- [observability-basics](https://github.com/aruntito/observability-basics)
+- [seo-basics](https://github.com/aruntito/seo-basics)
+- [landing-pages](https://github.com/aruntito/landing-pages)
+- [email-marketing-honest](https://github.com/aruntito/email-marketing-honest)
+- [user-interviews](https://github.com/aruntito/user-interviews)
+- [portfolio-proof](https://github.com/aruntito/portfolio-proof)
+- [interview-prep](https://github.com/aruntito/interview-prep)
+- [meetings-that-end](https://github.com/aruntito/meetings-that-end)
+- [feedback-that-lands](https://github.com/aruntito/feedback-that-lands)
+- [negotiate-fair](https://github.com/aruntito/negotiate-fair)
+- [contracts-plain](https://github.com/aruntito/contracts-plain)
+- [store-that-converts](https://github.com/aruntito/store-that-converts)
+- [community-building](https://github.com/aruntito/community-building)
+- [prompt-patterns](https://github.com/aruntito/prompt-patterns)
+- [rag-basics](https://github.com/aruntito/rag-basics)
 
 ## Docs
 - [Kit repo](https://github.com/aruntito/skills)
