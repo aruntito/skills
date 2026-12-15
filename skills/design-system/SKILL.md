@@ -30,6 +30,25 @@ Page-by-page fixes guarantee drift. Systems make consistency the default.
 
 Use design-system when when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
+
+## What, why, who, how
+
+**What:** Build a design system with tokens and shared components.
+
+**Why:** Page-by-page fixes guarantee drift. Systems make consistency the default. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: Tokens first; One shared header, footer, button, card, form set; pages compose, never restyle; Light and dark from the same tokens; theme state cached and identical everywhere; Document usage with do and do-not examples beside each component; Fix at the shared layer; audit every route after a system change; Version the system; breaking token changes get migration notes; Tokens first; One shared header, footer, button, card, form set; pages compose, never restyle; Light and dark from the same tokens; theme state cached and identical everywhere; Document usage with do and do-not examples beside each component; Fix at the shared layer; audit every route after a system change; Version the system; breaking token changes get migration notes. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
 ## Diagram
 
 ```mermaid

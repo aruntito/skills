@@ -30,6 +30,25 @@ RAG fails at retrieval long before generation. Fix the evidence pipeline first.
 
 Use rag-basics when when adding chat over documents, support bots, search answers or evaluating RAG quality. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
+
+## What, why, who, how
+
+**What:** Build retrieval-augmented generation that answers from your data honestly.
+
+**Why:** RAG fails at retrieval long before generation. Fix the evidence pipeline first. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: Chunk by meaning, keep source metadata, test retrieval separately from answers; Retrieve more, rerank, then generate with citations to retrieved passages; Answer only from sources; say not found instead of inventing; Evaluate with real questions; Refresh index on source change; stale retrieval is confident wrongness; Log questions with no good retrieval; they are your content roadmap; Chunk by meaning, keep source metadata, test retrieval separately from answers; Retrieve more, rerank, then generate with citations to retrieved passages; Answer only from sources; say not found instead of inventing; Evaluate with real questions; Refresh index on source change; stale retrieval is confident wrongness; Log questions with no good retrieval; they are your content roadmap. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when adding chat over documents, support bots, search answers or evaluating RAG quality. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
 ## Diagram
 
 ```mermaid

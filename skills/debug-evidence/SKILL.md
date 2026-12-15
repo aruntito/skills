@@ -35,6 +35,25 @@ Changing three things at once, declaring it fixed because the error disappeared 
 
 Use debug-evidence when when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
+
+## What, why, who, how
+
+**What:** Debug software and systems with reproduction and evidence instead of guessing.
+
+**Why:** Guessing at fixes is slower than proving the cause. Every unproven change adds a new unknown. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching; **One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing; **Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause; **Check what changed.** Recent commits, deploys, config, data and dependencies. Most regressions have a birthday; **Fix at the cause, not the symptom.** If the fix is a workaround, label it as one and name the real cause still open; **Prove the fix.** Same reproduction now passes, related paths still work, and the test that would have caught it exists; **Report honestly.** Cause, fix, evidence, and what remains untested; **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching; **One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing; **Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause; **Check what changed.** Recent commits, deploys, config, data and dependencies. Most regressions have a birthday; **Fix at the cause, not the symptom.** If the fix is a workaround, label it as one and name the real cause still open; **Prove the fix.** Same reproduction now passes, related paths still work, and the test that would have caught it exists; **Report honestly.** Cause, fix, evidence, and what remains untested. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
 ## Diagram
 
 ```mermaid

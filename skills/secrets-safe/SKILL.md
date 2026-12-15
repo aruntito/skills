@@ -30,6 +30,25 @@ A leaked secret does not expire on its own. It works until someone rotates it, a
 
 Use secrets-safe when when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
+
+## What, why, who, how
+
+**What:** Handle passwords, keys and tokens without leaking them.
+
+**Why:** A leaked secret does not expire on its own. It works until someone rotates it, and attackers check first. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots; One secret per environment and purpose; production keys never on laptops; Least privilege and expiry on every key; unused keys get deleted; Rotate on people leaving, suspected exposure, or anything pasted somewhere public; Scan repos and history for committed secrets; rotation first, cleanup second; Share access, not values; Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots; One secret per environment and purpose; production keys never on laptops; Least privilege and expiry on every key; unused keys get deleted; Rotate on people leaving, suspected exposure, or anything pasted somewhere public; Scan repos and history for committed secrets; rotation first, cleanup second; Share access, not values. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
 ## Diagram
 
 ```mermaid

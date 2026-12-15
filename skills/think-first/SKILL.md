@@ -43,6 +43,25 @@ If any check is unclear, default to the safest option, ask one short question, o
 
 Use think-first when before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
+
+## What, why, who, how
+
+**What:** Pause and verify who, what, where and which facts before drafting, sending or doing anything.
+
+**Why:** Most AI mistakes are not intelligence failures. They are assumption failures: the right action taken for the wrong person, in the wrong place, from stale information. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name; **What** did they last actually say or ask? Read the latest message in full, including attachments. Answer their main point first; **Where** will this land? Confirm the exact thread, account, environment, branch or destination immediately before acting; **Which language and tone** did they themselves use? Match that. Never guess a language from a name or location; when unsure, use the plain default and keep it simple; **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed; **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name; **What** did they last actually say or ask? Read the latest message in full, including attachments. Answer their main point first; **Where** will this land? Confirm the exact thread, account, environment, branch or destination immediately before acting; **Which language and tone** did they themselves use? Match that. Never guess a language from a name or location; when unsure, use the plain default and keep it simple; **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
 ## Diagram
 
 ```mermaid

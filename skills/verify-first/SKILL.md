@@ -41,6 +41,25 @@ For facts and research: open the source, check who produced it and when, and pre
 
 Use verify-first when after any AI-generated answer, code, research or completed task, when facts, numbers, sources or status will be relied on, and whenever a success message is being treated as proof. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
+
+## What, why, who, how
+
+**What:** Check AI output and real-world state before calling anything done, true or live.
+
+**Why:** AI output is fluent whether it is right or wrong. Confidence is not evidence, and a success screen is not proof. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: **Name the claim.** Write down exactly what would have to be true; **Find primary evidence.** The live page, the actual record, the run output, the confirmation with a reference number, the source document. A summary of evidence is not evidence; **Check currency.** Evidence expires. Confirm the version, commit, date or state you checked is still the current one; **Check the negative space.** Look for what would prove the claim wrong; **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better; **Name the claim.** Write down exactly what would have to be true; **Find primary evidence.** The live page, the actual record, the run output, the confirmation with a reference number, the source document. A summary of evidence is not evidence; **Check currency.** Evidence expires. Confirm the version, commit, date or state you checked is still the current one; **Check the negative space.** Look for what would prove the claim wrong; **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when after any AI-generated answer, code, research or completed task, when facts, numbers, sources or status will be relied on, and whenever a success message is being treated as proof. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
 ## Diagram
 
 ```mermaid
