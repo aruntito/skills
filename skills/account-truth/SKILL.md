@@ -1,0 +1,175 @@
+---
+name: account-truth
+description: Align profiles and track publishing or submission state across web platforms without overstating progress. Use for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Covers: . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+license: MIT
+metadata:
+  author: Arun Dharavath
+  version: "0.1.0"
+---
+
+# Verified Web Account Work
+
+Account created is not submitted. Submitted is not published. A success screen is not proof.
+
+## Scope and authority
+
+- Work only on accounts the owner controls or is authorised to manage. Never impersonate another person or organisation, create fake accounts, or misrepresent identity, history or eligibility on a form. If the only available options are false, stop and report that.
+- Never ask the owner for an existing username or password. Use the platform's approved sign-in route. When account creation is authorised and registration is mandatory, use a unique generated password for that site through an approved secure route.
+- Never bypass a human check, verification step or platform restriction, and never retry a step a platform has refused in order to get around the refusal. Name the blocker and the one action only the owner can take.
+- Show exact copy, media, destination and timing for approval before a public claim, pitch, article or sensitive submission. Approval covers only the version the owner saw; a changed version needs fresh approval.
+- Do not use this skill for social posts and captions governed by a publishing workflow, or for a single routine profile edit with no state to track.
+
+## Preflight each platform
+
+- Build one canonical source sheet from the owner's brief and current records before opening any platform. Keep display name, handle, headline, bio, location, links and asset files as separate fields, and note which facts are verified and which are not. Never invent achievements, metrics, dates or history to fill a field.
+- Check whether an account already exists and which sign-in method it uses before asking for anything. Treat provider sign-in, magic link and passwordless accounts as distinct from password accounts.
+- Confirm the correct browser session and account before editing. Stop and surface the mismatch when the signed-in identity, browser profile or account owner is not the one the task names.
+- Check field length limits, image crop and overlap, scheduling controls, timezone handling, human checks and approval requirements on the first platform pass. Record a limit as a platform constraint instead of retrying the same input.
+- Pilot the full flow on one platform first when sign-in method, field limits or scheduling behaviour are unknown. Apply the verified pattern to the rest of the queue.
+
+## Work one verified state at a time
+
+- Keep one browser task or session per platform thread and continue that same session for follow-up steps. Do not start a competing session for the same account.
+- When a platform reports an owner change or a login step fails, stop retrying that step. Re-establish session and account identity first, then resume from the last verified state.
+- Track account creation, submission, pending review, scheduling, publication and verified live state as separate states for every platform. Never merge them into one progress count. Use [references/state-ledger.md](references/state-ledger.md) for the ledger format.
+- Treat a success screen as unconfirmed until a reference number, confirmation message, scheduled entry or public URL proves it. Read the result back from the platform or its confirmation channel.
+- When a submission outcome is uncertain, check the account, inbox or public page before resubmitting. Record it as unconfirmed and name the date or signal that would justify one resubmit. Duplicate submissions damage credibility with editors and directories.
+- For long-form publishing, confirm required length, platform-unique text, cover asset, audience and schedule timezone before drafting the queue. Verify each scheduled item in the platform's own list and keep refused schedule dates as drafts.
+- For profile alignment, verify the public view after saving. Check display name against handle, headline truncation, link targets and banner and avatar overlap as a visitor sees them, not only in the edit form.
+- Prepare copy and assets offline while a sign-in or human check is pending, so the blocked platform does not stall the whole queue.
+
+## Report the full inventory
+
+- When the owner asks where things stand, report a complete inventory across platforms. Separate live, scheduled, pending, unconfirmed, blocked and not started items, with counts per state.
+- Label self-published work as self-published, and earned coverage only when an independent outlet published it. Never present pending review as acceptance, or syndication as editorial coverage.
+- Record the evidence for each claimed state beside the item: public URL, reference number or confirmation time. Drop any claim that has no such evidence.
+- Lead with the bottom line and the next owned action. Keep interim updates out of a run the owner asked to execute quietly, while still stopping for approval, a blocker or a stop instruction.
+- Split a large queue by state rather than by platform when recovering from failures. Clear unconfirmed items before starting new submissions.
+
+## When to use this
+
+Use account-truth when for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Align profiles and track publishing or submission state across web platforms without overstating progress.
+
+**Why:** Account created is not submitted. Submitted is not published. A success screen is not proof. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Anyone doing this work with an AI agent, especially when for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
+
+**How:** Work the 0 method steps below in order, starting with: . Keep the evidence each step produces; the next step depends on it.
+
+**When:** Use it when for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
+
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+
+**Why yes:** Because work only on accounts the owner controls or is authorised to manage. Never impersonate another person or organisation, create fake accounts, or misrepresent identity, history or eligibility on a form. If the only available options are false, stop and report that, and this method is built to catch exactly that before it reaches a user, customer or teammate.
+
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Work only on accounts the owner controls or is authorised to manage. Never impersonate another person or organisation, create fake accounts, or misrepresent identity, history or eligibility on a form. If the only available options are false, stop and report that.
+- Never ask the owner for an existing username or password. Use the platform's approved sign-in route. When account creation is authorised and registration is mandatory, use a unique generated password for that site through an approved secure route.
+- Never bypass a human check, verification step or platform restriction, and never retry a step a platform has refused in order to get around the refusal. Name the blocker and the one action only the owner can take.
+- Show exact copy, media, destination and timing for approval before a public claim, pitch, article or sensitive submission. Approval covers only the version the owner saw; a changed version needs fresh approval.
+- Do not use this skill for social posts and captions governed by a publishing workflow, or for a single routine profile edit with no state to track.
+- Build one canonical source sheet from the owner's brief and current records before opening any platform. Keep display name, handle, headline, bio, location, links and asset files as separate fields, and note which facts are verified and which are not. Never invent achievements, metrics, dates or history to fill a field.
+- Check whether an account already exists and which sign-in method it uses before asking for anything. Treat provider sign-in, magic link and passwordless accounts as distinct from password accounts.
+- Confirm the correct browser session and account before editing. Stop and surface the mismatch when the signed-in identity, browser profile or account owner is not the one the task names.
+- Check field length limits, image crop and overlap, scheduling controls, timezone handling, human checks and approval requirements on the first platform pass. Record a limit as a platform constraint instead of retrying the same input.
+- Pilot the full flow on one platform first when sign-in method, field limits or scheduling behaviour are unknown. Apply the verified pattern to the rest of the queue.
+- Keep one browser task or session per platform thread and continue that same session for follow-up steps. Do not start a competing session for the same account.
+- When a platform reports an owner change or a login step fails, stop retrying that step. Re-establish session and account identity first, then resume from the last verified state.
+- Track account creation, submission, pending review, scheduling, publication and verified live state as separate states for every platform. Never merge them into one progress count. Use [references/state-ledger.md](references/state-ledger.md) for the ledger format.
+- Treat a success screen as unconfirmed until a reference number, confirmation message, scheduled entry or public URL proves it. Read the result back from the platform or its confirmation channel.
+- When a submission outcome is uncertain, check the account, inbox or public page before resubmitting. Record it as unconfirmed and name the date or signal that would justify one resubmit. Duplicate submissions damage credibility with editors and directories.
+- For long-form publishing, confirm required length, platform-unique text, cover asset, audience and schedule timezone before drafting the queue. Verify each scheduled item in the platform's own list and keep refused schedule dates as drafts.
+- For profile alignment, verify the public view after saving. Check display name against handle, headline truncation, link targets and banner and avatar overlap as a visitor sees them, not only in the edit form.
+- Prepare copy and assets offline while a sign-in or human check is pending, so the blocked platform does not stall the whole queue.
+- When the owner asks where things stand, report a complete inventory across platforms. Separate live, scheduled, pending, unconfirmed, blocked and not started items, with counts per state.
+- Label self-published work as self-published, and earned coverage only when an independent outlet published it. Never present pending review as acceptance, or syndication as editorial coverage.
+- Record the evidence for each claimed state beside the item: public URL, reference number or confirmation time. Drop any claim that has no such evidence.
+- Lead with the bottom line and the next owned action. Keep interim updates out of a run the owner asked to execute quietly, while still stopping for approval, a blocker or a stop instruction.
+- Split a large queue by state rather than by platform when recovering from failures. Clear unconfirmed items before starting new submissions.
+
+## Finish checklist
+
+
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 0. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Checklist items to pass: 3. Description length: 531 characters, written to trigger this skill and not its neighbours.
+
+Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
+
+## Quick start
+
+In one line: Align profiles and track publishing or submission state across web platforms without overstating progress.
+
+Start here: 
+
+You need before starting: the real request, the real audience or user, access to the place where the work lives, and permission for any step that sends, publishes, pays or deletes.
+
+You get at the end: the finished work, the evidence it was checked, the open risks named, and the next step with an owner.
+
+## Do and do not
+
+| Do | Do not |
+| --- | --- |
+| Follow the steps in order and keep evidence | Skip steps silently and hope |
+| Name uncertainty plainly | Invent facts, numbers or history |
+| Verify the live result | Trust a success screen or a memory |
+| Stop and ask when permission is missing | Push through irreversible steps |
+
+## Common mistakes
+
+- Work only on accounts the owner controls or is authorised to manage. Never impersonate another person or organisation, create fake accounts, or misrepresent identity, history or eligibility on a form. If the only available options are false, stop and report that.
+- Never ask the owner for an existing username or password. Use the platform's approved sign-in route. When account creation is authorised and registration is mandatory, use a unique generated password for that site through an approved secure route.
+- Never bypass a human check, verification step or platform restriction, and never retry a step a platform has refused in order to get around the refusal. Name the blocker and the one action only the owner can take.
+
+## If it goes wrong
+
+Stop. Say what happened, what it affected, and what is still true. Fix the smallest cause first, verify again, and write the lesson into the checklist so the same failure cannot repeat quietly. Hiding a mistake costs more than the mistake.
+
+## Questions people ask
+
+**Is this overkill for small work?** For tiny reversible work, use the short version: first step, last check, done. For anything public, paid, sent in your name or hard to undo, use the full method.
+
+**What if a step cannot be done?** Name it, say why, and get a decision. A named gap is manageable. A hidden gap is a future incident.
+
+**How do I know it worked?** The finish checklist is complete and the live result matches the original request. Effort is not evidence.
+
+## Related skills
+
+Start with brief-first when the request is vague, think-first before acting, and verify-first before claiming anything is done. Then use the specialist skill for the task itself.
