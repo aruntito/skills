@@ -1,6 +1,6 @@
 # aruntito/skills — Agent Skills Kit
 
-> 26 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
+> 36 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
 
 ## Skills
 - [brief-your-ai](https://github.com/aruntito/brief-your-ai): vague request to clear brief before work starts
@@ -31,6 +31,17 @@
 - [ship-small](https://github.com/aruntito/ship-small)
 - [clean-commits](https://github.com/aruntito/clean-commits)
 - [docs-people-read](https://github.com/aruntito/docs-people-read)
+
+- [price-on-value](https://github.com/aruntito/price-on-value)
+- [sell-without-spam](https://github.com/aruntito/sell-without-spam)
+- [support-that-calms](https://github.com/aruntito/support-that-calms)
+- [numbers-that-matter](https://github.com/aruntito/numbers-that-matter)
+- [charts-that-dont-lie](https://github.com/aruntito/charts-that-dont-lie)
+- [eval-your-ai](https://github.com/aruntito/eval-your-ai)
+- [agent-guardrails](https://github.com/aruntito/agent-guardrails)
+- [learn-by-building](https://github.com/aruntito/learn-by-building)
+- [focus-one-thing](https://github.com/aruntito/focus-one-thing)
+- [cashflow-first](https://github.com/aruntito/cashflow-first)
 
 ## Docs
 - [Kit repo](https://github.com/aruntito/skills)
