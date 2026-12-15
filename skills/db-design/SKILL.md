@@ -25,3 +25,47 @@ Schemas are promises. Every shortcut becomes a migration someone fears.
 - JSON blobs for everything is schema design postponed with interest.
 - The database is the last line of correctness; let it enforce.
 - Teach the reflex: model questions, constrain, index measured.
+
+## When to use this
+
+Use db-design when when modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Model entities and relations from real que"] --> S1["Constraints in the database not only app c"] --> S2["Index for actual query patterns"] --> S3["Migrations reversible backfills batched ne"] --> S4["Money and time in exact types"] --> S5["Soft delete only with a reason"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Model entities and relations from real questions the app must answer.
+2. Constraints in the database, not only app code: unique, foreign keys, checks.
+3. Index for actual query patterns; measure before and after.
+4. Migrations reversible, backfills batched, never lock big tables blindly.
+5. Money and time in exact types; timezones stored in UTC, shown local.
+6. Soft delete only with a reason; deleted data still leaks and confuses.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- JSON blobs for everything is schema design postponed with interest.
+- The database is the last line of correctness; let it enforce.
+- Teach the reflex: model questions, constrain, index measured.
+
+## Finish checklist
+
+- [ ] Model entities and relations from real que
+- [ ] Constraints in the database not only app c
+- [ ] Index for actual query patterns
+- [ ] Migrations reversible backfills batched ne
+- [ ] Money and time in exact types
+- [ ] Soft delete only with a reason
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

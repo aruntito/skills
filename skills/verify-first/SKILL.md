@@ -36,3 +36,52 @@ For facts and research: open the source, check who produced it and when, and pre
 - When a check fails, report the failure plainly with the evidence, then fix or escalate. Do not bury it under progress language.
 - Keep counts per state, never one blended progress number.
 - Teach as you go, in one line: show the evidence you checked, so the user learns what proof looks like.
+
+## When to use this
+
+Use verify-first when after any AI-generated answer, code, research or completed task, when facts, numbers, sources or status will be relied on, and whenever a success message is being treated as proof. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Name the claim Write down exactly what wou"] --> S1["Find primary evidence The live page the ac"] --> S2["Check currency Evidence expires Confirm th"] --> S3["Check the negative space Look for what wou"] --> S4["Label what remains Verified reported by so"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. **Name the claim.** Write down exactly what would have to be true: this fact, this number, this status, in this place, at this time.
+2. **Find primary evidence.** The live page, the actual record, the run output, the confirmation with a reference number, the source document. A summary of evidence is not evidence.
+3. **Check currency.** Evidence expires. Confirm the version, commit, date or state you checked is still the current one.
+4. **Check the negative space.** Look for what would prove the claim wrong: the suite that never ran, the route that still shows the old design, the reply that already arrived.
+5. **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Repeating an AI's invented fact, citation, number or history as if it were real.
+- Calling something done because a tool, dashboard or agent said so.
+- Merging separate states into one claim: created is not submitted, submitted is not published, merged is not deployed, scheduled is not live.
+- Checking an old copy, screenshot or summary instead of the current live state.
+- Presenting self-published or pending work as accepted, earned or proven.
+- Never claim research, testing, publishing or verification you did not actually do.
+- If verification is blocked, say what remains unverified and what would unblock it. A named gap is useful; a false claim is damage.
+- When a check fails, report the failure plainly with the evidence, then fix or escalate. Do not bury it under progress language.
+- Keep counts per state, never one blended progress number.
+- Teach as you go, in one line: show the evidence you checked, so the user learns what proof looks like.
+
+## Finish checklist
+
+- [ ] Name the claim Write down exactly what wou
+- [ ] Find primary evidence The live page the ac
+- [ ] Check currency Evidence expires Confirm th
+- [ ] Check the negative space Look for what wou
+- [ ] Label what remains Verified reported by so
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

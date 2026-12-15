@@ -26,3 +26,49 @@ Boring infrastructure is a compliment. Automate the repeatable, document the res
 - Manual production edits are incidents waiting for a witness.
 - If only one person can deploy, that is the risk.
 - Teach the reflex: automated deploy, tested restore, logged changes.
+
+## When to use this
+
+Use devops-basics when when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Environments separated"] --> S1["Deploys automated from git with rollback o"] --> S2["Infrastructure described in code or runboo"] --> S3["Backups automated and restore tested"] --> S4["domains and SSL expiry monitored"] --> S5["Least privilege access"] --> S6["production changes logged with who and why"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Environments separated: dev, staging, production with separate secrets and data.
+2. Deploys automated from git with rollback one step.
+3. Infrastructure described in code or runbooks, never only in one head.
+4. Backups automated and restore tested.
+5. domains and SSL expiry monitored.
+6. Least privilege access.
+7. production changes logged with who and why.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Manual production edits are incidents waiting for a witness.
+- If only one person can deploy, that is the risk.
+- Teach the reflex: automated deploy, tested restore, logged changes.
+
+## Finish checklist
+
+- [ ] Environments separated
+- [ ] Deploys automated from git with rollback o
+- [ ] Infrastructure described in code or runboo
+- [ ] Backups automated and restore tested
+- [ ] domains and SSL expiry monitored
+- [ ] Least privilege access
+- [ ] production changes logged with who and why
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

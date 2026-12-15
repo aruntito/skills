@@ -25,3 +25,47 @@ Open source is a promise of maintenance. Releases are where trust is kept or los
 - Stars are not maintenance.
 - Abandoned but popular is a liability for users.
 - Teach the reflex: changelog, cadence, contributors welcomed.
+
+## When to use this
+
+Use oss-maintain when when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["README answers what why install and exampl"] --> S1["Semantic versioning changelog releases for"] --> S2["Issues triaged on a cadence"] --> S3["good first issues labelled honestly"] --> S4["Contributing guide with setup that actuall"] --> S5["Security policy and response path publishe"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. README answers what, why, install and example in first screen.
+2. Semantic versioning, changelog, releases for every meaningful change.
+3. Issues triaged on a cadence.
+4. good first issues labelled honestly.
+5. Contributing guide with setup that actually works on clean machine.
+6. Security policy and response path published.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Stars are not maintenance.
+- Abandoned but popular is a liability for users.
+- Teach the reflex: changelog, cadence, contributors welcomed.
+
+## Finish checklist
+
+- [ ] README answers what why install and exampl
+- [ ] Semantic versioning changelog releases for
+- [ ] Issues triaged on a cadence
+- [ ] good first issues labelled honestly
+- [ ] Contributing guide with setup that actuall
+- [ ] Security policy and response path publishe
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

@@ -25,3 +25,47 @@ Your code is a fraction of what you ship. The rest is other people's code, updat
 - A package with install scripts runs code on your machine by design. Read before trusting.
 - Updating everything blindly and never updating are both failures.
 - Teach the reflex: fewer deps, pinned, scanned, reviewed.
+
+## When to use this
+
+Use deps-audit when when adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Prefer fewer maintained dependencies"] --> S1["Pin versions with a lockfile"] --> S2["Run vulnerability scanning in CI"] --> S3["Check new packages"] --> S4["Remove unused dependencies"] --> S5["Know your transitive tree"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Prefer fewer, maintained dependencies; every package is attack surface and maintenance.
+2. Pin versions with a lockfile; review updates like code, changelogs first.
+3. Run vulnerability scanning in CI; fix criticals on a clock, not someday.
+4. Check new packages: maintainer, downloads, last release, install scripts, licence.
+5. Remove unused dependencies; dead packages still carry live CVEs.
+6. Know your transitive tree; the riskiest code is the code you never chose directly.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- A package with install scripts runs code on your machine by design. Read before trusting.
+- Updating everything blindly and never updating are both failures.
+- Teach the reflex: fewer deps, pinned, scanned, reviewed.
+
+## Finish checklist
+
+- [ ] Prefer fewer maintained dependencies
+- [ ] Pin versions with a lockfile
+- [ ] Run vulnerability scanning in CI
+- [ ] Check new packages
+- [ ] Remove unused dependencies
+- [ ] Know your transitive tree
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

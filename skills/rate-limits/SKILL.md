@@ -25,3 +25,47 @@ Unlimited is an invitation. Every public action needs a budget.
 - Rate limits protect money and reputation, not just servers.
 - Never let retry logic amplify an attack into a self-DoS.
 - Teach the reflex: budget every public action, alert on hits.
+
+## When to use this
+
+Use rate-limits when when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Limit by account IP and action"] --> S1["Slow down before blocking"] --> S2["CAPTCHA or proofofwork only where abuse is"] --> S3["Watch for distributed patterns"] --> S4["Alert on limit hits"] --> S5["Make limits configurable"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Limit by account, IP and action; login, OTP and password reset get the strictest budgets.
+2. Slow down before blocking: progressive delays beat hard bans for real users.
+3. CAPTCHA or proof-of-work only where abuse is proven; friction costs real users too.
+4. Watch for distributed patterns; per-IP limits alone miss botnets.
+5. Alert on limit hits; abuse spikes are signal, not noise.
+6. Make limits configurable; attacks change faster than deploys.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Rate limits protect money and reputation, not just servers.
+- Never let retry logic amplify an attack into a self-DoS.
+- Teach the reflex: budget every public action, alert on hits.
+
+## Finish checklist
+
+- [ ] Limit by account IP and action
+- [ ] Slow down before blocking
+- [ ] CAPTCHA or proofofwork only where abuse is
+- [ ] Watch for distributed patterns
+- [ ] Alert on limit hits
+- [ ] Make limits configurable
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

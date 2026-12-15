@@ -30,3 +30,49 @@ Changing three things at once, declaring it fixed because the error disappeared 
 - Never claim fixed from absence of the error alone; absence after one try is not proof.
 - Keep the broken state reproducible until the cause is known. Destroying evidence to feel productive is the expensive path.
 - Teach the reflex in one line: reproduce, hypothesise, change one thing, prove it.
+
+## When to use this
+
+Use debug-evidence when when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Reproduce first Get the failure to happen"] --> S1["One hypothesis one change State what you b"] --> S2["Read the actual error Full message stack l"] --> S3["Check what changed Recent commits deploys"] --> S4["Fix at the cause not the symptom If the fi"] --> S5["Prove the fix Same reproduction now passes"] --> S6["Report honestly Cause fix evidence and wha"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching.
+2. **One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing.
+3. **Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause.
+4. **Check what changed.** Recent commits, deploys, config, data and dependencies. Most regressions have a birthday.
+5. **Fix at the cause, not the symptom.** If the fix is a workaround, label it as one and name the real cause still open.
+6. **Prove the fix.** Same reproduction now passes, related paths still work, and the test that would have caught it exists.
+7. **Report honestly.** Cause, fix, evidence, and what remains untested.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Never claim fixed from absence of the error alone; absence after one try is not proof.
+- Keep the broken state reproducible until the cause is known. Destroying evidence to feel productive is the expensive path.
+- Teach the reflex in one line: reproduce, hypothesise, change one thing, prove it.
+
+## Finish checklist
+
+- [ ] Reproduce first Get the failure to happen
+- [ ] One hypothesis one change State what you b
+- [ ] Read the actual error Full message stack l
+- [ ] Check what changed Recent commits deploys
+- [ ] Fix at the cause not the symptom If the fi
+- [ ] Prove the fix Same reproduction now passes
+- [ ] Report honestly Cause fix evidence and wha
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

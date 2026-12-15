@@ -29,3 +29,47 @@ A wordmark that changes size per page, a theme that flips between screens, butto
 - Consistency is proven by the full route list, not by the pages you happened to open.
 - If two pages disagree, the shared layer is wrong until proven otherwise.
 - Teach the reflex in one line: one system, every surface, verified rendered.
+
+## When to use this
+
+Use fix-system when when pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Name the system"] --> S1["Audit every surface"] --> S2["Fix in the shared layer"] --> S3["Never substitute brand assets Use the owne"] --> S4["Make it configurable"] --> S5["Verify rendered everywhere"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. **Name the system:** design tokens, shared layout, components, theme state, brand assets. One source for each.
+2. **Audit every surface:** all routes, desktop and mobile, signed in and out, light and dark. List each inconsistency with its route; do not sample three pages and declare consistency.
+3. **Fix in the shared layer:** token, component or layout change that fixes every page at once. Page-level overrides are a smell; justify each one or remove it.
+4. **Never substitute brand assets.** Use the owner's designed logo, icons and fonts as provided. A redrawn approximation is a regression, not a fix.
+5. **Make it configurable:** business-facing values (name, links, prices, toggles) come from settings, not hardcoded strings scattered across pages.
+6. **Verify rendered, everywhere:** re-audit the same route list after the fix and report any route still differing by name.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Consistency is proven by the full route list, not by the pages you happened to open.
+- If two pages disagree, the shared layer is wrong until proven otherwise.
+- Teach the reflex in one line: one system, every surface, verified rendered.
+
+## Finish checklist
+
+- [ ] Name the system
+- [ ] Audit every surface
+- [ ] Fix in the shared layer
+- [ ] Never substitute brand assets Use the owne
+- [ ] Make it configurable
+- [ ] Verify rendered everywhere
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

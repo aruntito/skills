@@ -25,3 +25,47 @@ You cannot fix what you cannot see. Production without observability is guessing
 - An alert without a runbook is just anxiety delivered faster.
 - Logs you never read are storage bills, not observability.
 - Teach the reflex: golden signals, impact alerts, runbooks.
+
+## When to use this
+
+Use observability when when launching, debugging blind, setting alerts, or after an incident nobody saw coming. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Structured logs with request IDs"] --> S1["Golden signals"] --> S2["Alerts on user impact not noise"] --> S3["Dashboards answer"] --> S4["Track deploys on graphs"] --> S5["Review alerts monthly"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Structured logs with request IDs; never log secrets or personal data.
+2. Golden signals: latency, traffic, errors, saturation, per key flow.
+3. Alerts on user impact, not noise; every alert has an owner and a runbook.
+4. Dashboards answer: is it broken, for whom, since when, what changed.
+5. Track deploys on graphs; most incidents start at a change.
+6. Review alerts monthly; delete the ones nobody acts on.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- An alert without a runbook is just anxiety delivered faster.
+- Logs you never read are storage bills, not observability.
+- Teach the reflex: golden signals, impact alerts, runbooks.
+
+## Finish checklist
+
+- [ ] Structured logs with request IDs
+- [ ] Golden signals
+- [ ] Alerts on user impact not noise
+- [ ] Dashboards answer
+- [ ] Track deploys on graphs
+- [ ] Review alerts monthly
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

@@ -25,3 +25,47 @@ The safest data is the data you never collected. Every field is liability with a
 - If you cannot explain why you collect it, stop collecting it.
 - Privacy promises must match the database, not the marketing page.
 - Teach the reflex: minimum data, named purpose, delete by default.
+
+## When to use this
+
+Use privacy-first when when collecting user data, adding analytics or tracking, sharing data with vendors, or writing privacy terms. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Collect the minimum for a named purpose"] --> S1["Consent is specific and revocable"] --> S2["Know every vendor that touches data and wh"] --> S3["Users can export and delete their data wit"] --> S4["Separate identity from behaviour data wher"] --> S5["Write the privacy policy from the actual d"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Collect the minimum for a named purpose; delete by default on a schedule.
+2. Consent is specific and revocable; dark patterns are a trust and legal risk.
+3. Know every vendor that touches data and what they do with it.
+4. Users can export and delete their data without begging support.
+5. Separate identity from behaviour data where analytics allows.
+6. Write the privacy policy from the actual data map, not a template.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- If you cannot explain why you collect it, stop collecting it.
+- Privacy promises must match the database, not the marketing page.
+- Teach the reflex: minimum data, named purpose, delete by default.
+
+## Finish checklist
+
+- [ ] Collect the minimum for a named purpose
+- [ ] Consent is specific and revocable
+- [ ] Know every vendor that touches data and wh
+- [ ] Users can export and delete their data wit
+- [ ] Separate identity from behaviour data wher
+- [ ] Write the privacy policy from the actual d
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

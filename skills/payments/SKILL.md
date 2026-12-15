@@ -26,3 +26,49 @@ Payments fail in more ways than success. Design every failure path first.
 - A success redirect is not proof of payment.
 - Reconciliation catches what dashboards hide.
 - Teach the reflex: webhook truth, idempotent, reconciled.
+
+## When to use this
+
+Use payments when when adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Use hosted checkout or proven SDKs"] --> S1["never touch raw card data"] --> S2["Webhooks verified by signature idempotent"] --> S3["States explicit"] --> S4["never guess from redirects"] --> S5["Test failure modes"] --> S6["Receipts invoices tax and refund policy cl"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Use hosted checkout or proven SDKs.
+2. never touch raw card data.
+3. Webhooks verified by signature, idempotent, reconciled against orders daily.
+4. States explicit: pending, paid, failed, refunded, disputed.
+5. never guess from redirects.
+6. Test failure modes: decline, timeout, duplicate webhook, partial refund.
+7. Receipts, invoices, tax and refund policy clear before launch.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- A success redirect is not proof of payment.
+- Reconciliation catches what dashboards hide.
+- Teach the reflex: webhook truth, idempotent, reconciled.
+
+## Finish checklist
+
+- [ ] Use hosted checkout or proven SDKs
+- [ ] never touch raw card data
+- [ ] Webhooks verified by signature idempotent
+- [ ] States explicit
+- [ ] never guess from redirects
+- [ ] Test failure modes
+- [ ] Receipts invoices tax and refund policy cl
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

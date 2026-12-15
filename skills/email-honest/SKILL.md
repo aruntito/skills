@@ -25,3 +25,47 @@ Email is rented attention in someone's private inbox. Earn every send.
 - Clickbait subjects train people to ignore or report you.
 - Deliverability is reputation accumulated per send.
 - Teach the reflex: permission, relevance, honest subject.
+
+## When to use this
+
+Use email-honest when when building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Permission first"] --> S1["One email one idea subject line honest abo"] --> S2["Segment by behaviour"] --> S3["Plain readable design"] --> S4["Watch bounces complaints and unsubscribes"] --> S5["Never buy lists"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Permission first: clear opt-in, double where it matters, easy unsubscribe always.
+2. One email, one idea, subject line honest about the content.
+3. Segment by behaviour; relevance beats frequency every time.
+4. Plain, readable design; test on mobile, dark mode and images off.
+5. Watch bounces, complaints and unsubscribes as health metrics, not vanity opens.
+6. Never buy lists; they burn domain reputation permanently.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Clickbait subjects train people to ignore or report you.
+- Deliverability is reputation accumulated per send.
+- Teach the reflex: permission, relevance, honest subject.
+
+## Finish checklist
+
+- [ ] Permission first
+- [ ] One email one idea subject line honest abo
+- [ ] Segment by behaviour
+- [ ] Plain readable design
+- [ ] Watch bounces complaints and unsubscribes
+- [ ] Never buy lists
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

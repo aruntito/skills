@@ -26,3 +26,48 @@ Search is a promise: type what you want, get it. Broken search reads as broken p
 - it is a product roadmap.
 - Paid placement labelled, never disguised as relevance.
 - Teach the reflex: synonyms, zero-result rescue, query logs.
+
+## When to use this
+
+Use search-works when when adding product search, site search, filters or fixing zero-result and irrelevant-result problems. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Index titles synonyms and common misspelli"] --> S1["Zero results page suggests alternatives ne"] --> S2["Filters reflect actual inventory"] --> S3["counts shown honestly"] --> S4["Relevance tuned with logged queries weekly"] --> S5["Fast"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Index titles, synonyms and common misspellings from real queries.
+2. Zero results page suggests alternatives, never dead-ends.
+3. Filters reflect actual inventory.
+4. counts shown honestly.
+5. Relevance tuned with logged queries weekly.
+6. Fast: results under a second, debounced, cached popular queries.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Log every zero-result query.
+- it is a product roadmap.
+- Paid placement labelled, never disguised as relevance.
+- Teach the reflex: synonyms, zero-result rescue, query logs.
+
+## Finish checklist
+
+- [ ] Index titles synonyms and common misspelli
+- [ ] Zero results page suggests alternatives ne
+- [ ] Filters reflect actual inventory
+- [ ] counts shown honestly
+- [ ] Relevance tuned with logged queries weekly
+- [ ] Fast
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

@@ -24,3 +24,45 @@ Search results are starting points, not evidence. Depth is following sources to 
 - AI summaries of summaries drift from truth.
 - A confident claim without a source is a hypothesis.
 - Teach the reflex: primary sources, triangulate, unknowns named.
+
+## When to use this
+
+Use deep-research when when investigating markets, technology, competitors or claims before deciding or publishing. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Question and decision defined before searc"] --> S1["Primary sources first"] --> S2["Triangulate important claims across indepe"] --> S3["Note dates incentives and what each source"] --> S4["Synthesise with citations and explicit unk"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Question and decision defined before searching.
+2. Primary sources first: docs, data, filings, original studies.
+3. Triangulate important claims across independent sources.
+4. Note dates, incentives and what each source cannot prove.
+5. Synthesise with citations and explicit unknowns.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- AI summaries of summaries drift from truth.
+- A confident claim without a source is a hypothesis.
+- Teach the reflex: primary sources, triangulate, unknowns named.
+
+## Finish checklist
+
+- [ ] Question and decision defined before searc
+- [ ] Primary sources first
+- [ ] Triangulate important claims across indepe
+- [ ] Note dates incentives and what each source
+- [ ] Synthesise with citations and explicit unk
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

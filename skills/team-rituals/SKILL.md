@@ -25,3 +25,47 @@ Rituals are operating system for teams. Few, purposeful, kept.
 - Rituals without outputs become theatre.
 - Consistency beats intensity.
 - Teach the reflex: few rituals, outputs named, dead ones killed.
+
+## When to use this
+
+Use team-rituals when when starting teams, weekly planning, standups, retros or reviews that feel useless. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Weekly planning"] --> S1["Daily async update"] --> S2["live standup only when blockers need it"] --> S3["Retro monthly"] --> S4["Demo or showandtell to keep work visible"] --> S5["Kill rituals that stop producing decisions"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Weekly planning: priorities, owners, blockers, thirty minutes.
+2. Daily async update.
+3. live standup only when blockers need it.
+4. Retro monthly: one improvement owned and dated, not a complaint list.
+5. Demo or show-and-tell to keep work visible.
+6. Kill rituals that stop producing decisions.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Rituals without outputs become theatre.
+- Consistency beats intensity.
+- Teach the reflex: few rituals, outputs named, dead ones killed.
+
+## Finish checklist
+
+- [ ] Weekly planning
+- [ ] Daily async update
+- [ ] live standup only when blockers need it
+- [ ] Retro monthly
+- [ ] Demo or showandtell to keep work visible
+- [ ] Kill rituals that stop producing decisions
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

@@ -25,3 +25,47 @@ Search rewards pages that answer real questions clearly. Tricks age badly, usefu
 - Keyword stuffing is writing for a robot that stopped existing.
 - AI answers cite clear, sourced, structured pages; write to be citable.
 - Teach the reflex: intent, technical basics, answer first.
+
+## When to use this
+
+Use seo-basics when when launching pages, fixing indexing, writing for search, or when traffic depends on Google and AI answers. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["One page one intent title and heading matc"] --> S1["Technical basics"] --> S2["Answer the question in the first screen"] --> S3["Internal links from relevant pages with de"] --> S4["Earn links with useful assets"] --> S5["Measure impressions clicks and conversions"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. One page, one intent, title and heading matching the query people type.
+2. Technical basics: crawlable, fast, mobile, canonical, sitemap, structured data.
+3. Answer the question in the first screen; depth below, no fluff padding.
+4. Internal links from relevant pages with descriptive anchors.
+5. Earn links with useful assets; never buy spam links or fake reviews.
+6. Measure impressions, clicks and conversions, not rankings alone.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Keyword stuffing is writing for a robot that stopped existing.
+- AI answers cite clear, sourced, structured pages; write to be citable.
+- Teach the reflex: intent, technical basics, answer first.
+
+## Finish checklist
+
+- [ ] One page one intent title and heading matc
+- [ ] Technical basics
+- [ ] Answer the question in the first screen
+- [ ] Internal links from relevant pages with de
+- [ ] Earn links with useful assets
+- [ ] Measure impressions clicks and conversions
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

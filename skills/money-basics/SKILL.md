@@ -27,3 +27,50 @@ Personal finance is behaviour with arithmetic attached. Systems beat motivation.
 - This is education, not financial advice.
 - big decisions get a professional.
 - Teach the reflex: burn known, buffer first, automate.
+
+## When to use this
+
+Use money-basics when when budgeting, saving, debt, investing basics or separating founder and personal finances. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Know monthly burn and runway like a busine"] --> S1["Emergency fund before risky investing"] --> S2["Highinterest debt cleared before chasing r"] --> S3["Automate savings on income day"] --> S4["separate accounts by purpose"] --> S5["Review quarterly"] --> S6["avoid products you cannot explain simply"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Know monthly burn and runway like a business.
+2. Emergency fund before risky investing.
+3. High-interest debt cleared before chasing returns.
+4. Automate savings on income day.
+5. separate accounts by purpose.
+6. Review quarterly.
+7. avoid products you cannot explain simply.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Lifestyle creep eats raises silently.
+- This is education, not financial advice.
+- big decisions get a professional.
+- Teach the reflex: burn known, buffer first, automate.
+
+## Finish checklist
+
+- [ ] Know monthly burn and runway like a busine
+- [ ] Emergency fund before risky investing
+- [ ] Highinterest debt cleared before chasing r
+- [ ] Automate savings on income day
+- [ ] separate accounts by purpose
+- [ ] Review quarterly
+- [ ] avoid products you cannot explain simply
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
