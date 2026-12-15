@@ -1,6 +1,6 @@
 # aruntito/skills — Agent Skills Kit
 
-> 36 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
+> 44 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
 
 ## Skills
 - [brief-your-ai](https://github.com/aruntito/brief-your-ai): vague request to clear brief before work starts
@@ -42,6 +42,15 @@
 - [learn-by-building](https://github.com/aruntito/learn-by-building)
 - [focus-one-thing](https://github.com/aruntito/focus-one-thing)
 - [cashflow-first](https://github.com/aruntito/cashflow-first)
+
+- [threat-model](https://github.com/aruntito/threat-model)
+- [secrets-hygiene](https://github.com/aruntito/secrets-hygiene)
+- [input-validation](https://github.com/aruntito/input-validation)
+- [dependency-audit](https://github.com/aruntito/dependency-audit)
+- [incident-response](https://github.com/aruntito/incident-response)
+- [privacy-by-design](https://github.com/aruntito/privacy-by-design)
+- [secure-code-review](https://github.com/aruntito/secure-code-review)
+- [rate-limit-abuse](https://github.com/aruntito/rate-limit-abuse)
 
 ## Docs
 - [Kit repo](https://github.com/aruntito/skills)
