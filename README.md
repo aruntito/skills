@@ -64,6 +64,19 @@ Start here if you are new to working with AI. Each one prevents a class of mista
 | [focus-one-thing](skills/focus-one-thing/SKILL.md) | Choose and protect one priority when everything feels urgent. Use when overloaded, context-switching, running many projects, or when progress is spread thin everywhere. | [aruntito/focus-one-thing](https://github.com/aruntito/focus-one-thing) |
 | [cashflow-first](skills/cashflow-first/SKILL.md) | Run business money by cashflow, not just profit on paper. Use when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. | [aruntito/cashflow-first](https://github.com/aruntito/cashflow-first) |
 
+## Security skills
+
+| Skill | What it does | Dedicated repo |
+| --- | --- | --- |
+| [threat-model](skills/threat-model/SKILL.md) | Threat model a feature or system before building it. Use when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. | [aruntito/threat-model](https://github.com/aruntito/threat-model) |
+| [secrets-hygiene](skills/secrets-hygiene/SKILL.md) | Handle passwords, keys and tokens without leaking them. Use when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. | [aruntito/secrets-hygiene](https://github.com/aruntito/secrets-hygiene) |
+| [input-validation](skills/input-validation/SKILL.md) | Validate and sanitise every input at the boundary. Use when building forms, APIs, uploads, webhooks or anything accepting user or third-party data. | [aruntito/input-validation](https://github.com/aruntito/input-validation) |
+| [dependency-audit](skills/dependency-audit/SKILL.md) | Audit dependencies and supply chain risk before they audit you. Use when adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. | [aruntito/dependency-audit](https://github.com/aruntito/dependency-audit) |
+| [incident-response](skills/incident-response/SKILL.md) | Respond to security incidents and outages calmly and in order. Use when something is breached, down, leaking or behaving like an attack, or preparing a runbook before it happens. | [aruntito/incident-response](https://github.com/aruntito/incident-response) |
+| [privacy-by-design](skills/privacy-by-design/SKILL.md) | Build privacy into products instead of bolting on a policy. Use when collecting user data, adding analytics or tracking, sharing data with vendors, or writing privacy terms. | [aruntito/privacy-by-design](https://github.com/aruntito/privacy-by-design) |
+| [secure-code-review](skills/secure-code-review/SKILL.md) | Review code for security flaws, not just correctness. Use when reviewing pull requests, AI-generated code, auth or payment changes, or before release. | [aruntito/secure-code-review](https://github.com/aruntito/secure-code-review) |
+| [rate-limit-abuse](skills/rate-limit-abuse/SKILL.md) | Stop abuse, spam and brute force with rate limits and friction. Use when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. | [aruntito/rate-limit-abuse](https://github.com/aruntito/rate-limit-abuse) |
+
 Each skill also has its own dedicated repository for people who want just one. This repository is the source of truth; dedicated repos mirror the same `SKILL.md` and references, synced and checked for drift with `scripts/sync_dedicated.py`.
 
 ## Install: per AI, not one global process
