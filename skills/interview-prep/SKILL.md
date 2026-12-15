@@ -1,0 +1,27 @@
+---
+name: interview-prep
+description: Prepare for interviews with evidence and practice. Use when interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work.
+license: MIT
+metadata:
+  author: Arun Dharavath
+  version: "0.1.0"
+---
+
+# Interview Prep
+
+Interviews test clarity under pressure. Preparation turns nerves into structure.
+
+## The method
+
+1. Research the company and role; connect your proof to their problems.
+2. Prepare five stories: problem, action, result, lesson, with numbers.
+3. Practice aloud; written answers collapse when spoken first time.
+4. Prepare questions that show judgement about their challenges.
+5. Be honest about gaps with a plan; bluffing gets found in round two.
+6. Follow up once, specific and brief, referencing the conversation.
+
+## Rules
+
+- Memorised scripts sound memorised. Stories sound like experience.
+- Never misrepresent history; verification is one search away.
+- Teach the reflex: proof stories, practice aloud, honest gaps.
