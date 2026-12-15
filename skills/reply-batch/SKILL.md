@@ -50,7 +50,7 @@ A batch is many individual conversations, not one message sent many times. Every
 
 ## When to use this
 
-Use reply-batch when when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+Use reply-batch when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
 
 ## What, why, who, how
@@ -59,17 +59,17 @@ Use reply-batch when when many message threads need replies or first messages at
 
 **Why:** A batch is many individual conversations, not one message sent many times. Every draft is written for one person, approved exactly as written, and verified in that person's thread. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
 
-**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+**Who:** Anyone doing this work with an AI agent, especially when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Follow the method in order: . Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+**How:** Work the 0 method steps below in order, starting with: . Keep the evidence each step produces; the next step depends on it.
 
-**When:** Use it when when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+**When:** Use it when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
 
-**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+**Why yes:** Because work only in the owner's own accounts and inbox. Never impersonate another person, and never message people who have asked not to be contacted, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
 
 ## Diagram
 
@@ -133,15 +133,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Illustrative chart, effort against rework. This is a shape to think with, not measured data:
-
-```mermaid
-xychart-beta
-    title "Structure early vs rework late (illustrative)"
-    x-axis ["Skip steps", "Some steps", "Full method"]
-    y-axis "Relative cost" 0 --> 10
-    bar [9, 5, 2]
-```
+Checklist items to pass: 3. Description length: 484 characters, written to trigger this skill and not its neighbours.
 
 Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
 

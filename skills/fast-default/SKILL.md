@@ -28,7 +28,7 @@ Speed is a feature users feel before they see anything else.
 
 ## When to use this
 
-Use fast-default when when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+Use fast-default when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
 
 ## What, why, who, how
@@ -37,17 +37,17 @@ Use fast-default when when building pages, adding images or scripts, or when loa
 
 **Why:** Speed is a feature users feel before they see anything else. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
 
-**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+**Who:** Anyone doing this work with an AI agent, especially when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Follow the method in order: **Ship less; Compress and size images for their display size; lazy-load below the fold; Cache static assets hard, version file names, keep HTML fresh; Render the main content first; defer everything the first screen does not need; Measure on a mid-range phone on real network, not your desk machine; Set a budget and check it in CI; regressions need a named reason; **Ship less; Compress and size images for their display size; lazy-load below the fold; Cache static assets hard, version file names, keep HTML fresh; Render the main content first; defer everything the first screen does not need; Measure on a mid-range phone on real network, not your desk machine; Set a budget and check it in CI; regressions need a named reason. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+**How:** Work the 12 method steps below in order, starting with: **Ship less:** every script, font and image must earn its bytes. Keep the evidence each step produces; the next step depends on it.
 
-**When:** Use it when when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+**When:** Use it when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
 
-**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+**Why yes:** Because a fast page on fibre can be unusable on the connection your users have, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
 
 ## Diagram
 
@@ -99,15 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Illustrative chart, effort against rework. This is a shape to think with, not measured data:
-
-```mermaid
-xychart-beta
-    title "Structure early vs rework late (illustrative)"
-    x-axis ["Skip steps", "Some steps", "Full method"]
-    y-axis "Relative cost" 0 --> 10
-    bar [9, 5, 2]
-```
+Checklist items to pass: 15. Description length: 561 characters, written to trigger this skill and not its neighbours.
 
 Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
 

@@ -33,7 +33,7 @@ Launching to silence: no indexable page, no metadata, no directory or registry p
 
 ## When to use this
 
-Use distribute-first when when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+Use distribute-first when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
 
 ## What, why, who, how
@@ -42,17 +42,17 @@ Use distribute-first when when launching anything public, when good work gets no
 
 **Why:** Building is half the work. Undiscovered quality and nonexistent quality look identical from outside. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
 
-**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+**Who:** Anyone doing this work with an AI agent, especially when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Follow the method in order: **One canonical home; **Answer-engine surface (AEO/GEO); **Search indexing; **Registries and directories; **Launch channels in order; **Metadata everywhere; **Maintenance signal; **One canonical home; **Answer-engine surface (AEO/GEO); **Search indexing; **Registries and directories; **Launch channels in order; **Metadata everywhere; **Maintenance signal. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+**How:** Work the 14 method steps below in order, starting with: **One canonical home:** a public page with a clear title, meta description, canonical URL and structured data describing what it is, who made it and who it is for. Keep the evidence each step produces; the next step depends on it.
 
-**When:** Use it when when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+**When:** Use it when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
 
-**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+**Why yes:** Because submitted is not listed, listed is not indexed, indexed is not ranking. Verify each state separately, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
 
 ## Diagram
 
@@ -106,15 +106,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Illustrative chart, effort against rework. This is a shape to think with, not measured data:
-
-```mermaid
-xychart-beta
-    title "Structure early vs rework late (illustrative)"
-    x-axis ["Skip steps", "Some steps", "Full method"]
-    y-axis "Relative cost" 0 --> 10
-    bar [9, 5, 2]
-```
+Checklist items to pass: 17. Description length: 552 characters, written to trigger this skill and not its neighbours.
 
 Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
 

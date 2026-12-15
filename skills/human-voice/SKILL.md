@@ -49,17 +49,17 @@ Use human-voice when for writing in the user's name once the brief, audience and
 
 **Why:** Too polished is a failure. Writing that could belong to anyone convinces no one, and writing that sounds like a template makes the sender look smaller. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
 
-**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+**Who:** Anyone doing this work with an AI agent, especially when for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Follow the method in order: **Start from their real material; **Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth; **Match length and energy.** A short message gets a short reply. A detailed one can carry more. Match the language they used; **Use plain words and contractions.** Short sentences where they fit. Cut every sentence that exists only to sound professional; **Vary the structure.** Read drafts side by side when writing to several people; near-identical lines read as mass outreach even when each looks fine alone; **End with something real; **Start from their real material; **Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth; **Match length and energy.** A short message gets a short reply. A detailed one can carry more. Match the language they used; **Use plain words and contractions.** Short sentences where they fit. Cut every sentence that exists only to sound professional; **Vary the structure.** Read drafts side by side when writing to several people; near-identical lines read as mass outreach even when each looks fine alone; **End with something real. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+**How:** Work the 12 method steps below in order, starting with: **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them. Keep the evidence each step produces; the next step depends on it.
 
-**When:** Use it when for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+**When:** Use it when for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
 
-**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+**Why yes:** Because corporate filler, generic praise and motivational endings, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
 
 ## Diagram
 
@@ -118,15 +118,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Illustrative chart, effort against rework. This is a shape to think with, not measured data:
-
-```mermaid
-xychart-beta
-    title "Structure early vs rework late (illustrative)"
-    x-axis ["Skip steps", "Some steps", "Full method"]
-    y-axis "Relative cost" 0 --> 10
-    bar [9, 5, 2]
-```
+Checklist items to pass: 15. Description length: 815 characters, written to trigger this skill and not its neighbours.
 
 Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
 
