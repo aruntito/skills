@@ -1,10 +1,10 @@
 ---
 name: brief-your-ai
-description: Turn a vague request into a clear brief before starting work, so the AI does the right task first time. Use at the start of any non-trivial task, when a request is underspecified, or when a beginner does not know what context, constraints or examples to give an AI.
+description: Turn a vague request into a clear brief before starting work, so the AI does the right task first time. Use FIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill.
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Brief Your AI

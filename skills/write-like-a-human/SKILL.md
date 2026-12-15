@@ -1,10 +1,10 @@
 ---
 name: write-like-a-human
-description: Write messages, posts and documents in a real person's voice instead of generic AI style. Use for any writing in the user's name, especially messages and social posts, when output sounds templated, corporate, over-polished or identical across recipients.
+description: Write messages, posts and documents in a real person's voice instead of generic AI style. Use for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first.
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Write Like a Human
@@ -20,6 +20,8 @@ Too polished is a failure. Writing that could belong to anyone convinces no one,
 - Sounding more senior, more junior, more salesy or more desperate than the person really is.
 
 ## Write from the person, not the prompt
+
+If the request gives no audience, facts or purpose ("write a post about our launch"), do not invent them to fill the draft. Get the brief first, in one short round, then write.
 
 1. **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them.
 2. **Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth.
