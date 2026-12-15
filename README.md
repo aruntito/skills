@@ -77,6 +77,19 @@ Start here if you are new to working with AI. Each one prevents a class of mista
 | [secure-code-review](skills/secure-code-review/SKILL.md) | Review code for security flaws, not just correctness. Use when reviewing pull requests, AI-generated code, auth or payment changes, or before release. | [aruntito/secure-code-review](https://github.com/aruntito/secure-code-review) |
 | [rate-limit-abuse](skills/rate-limit-abuse/SKILL.md) | Stop abuse, spam and brute force with rate limits and friction. Use when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. | [aruntito/rate-limit-abuse](https://github.com/aruntito/rate-limit-abuse) |
 
+## Planning skills
+
+| Skill | What it does | Dedicated repo |
+| --- | --- | --- |
+| [plan-backwards](skills/plan-backwards/SKILL.md) | Plan backwards from the outcome and deadline. Use when starting projects, launches, events or goals where the path is unclear and forward planning keeps drifting. | [aruntito/plan-backwards](https://github.com/aruntito/plan-backwards) |
+| [roadmap-honest](skills/roadmap-honest/SKILL.md) | Build roadmaps that survive contact with reality. Use when planning product quarters, sharing roadmaps publicly, or when dates keep slipping and trust is dropping. | [aruntito/roadmap-honest](https://github.com/aruntito/roadmap-honest) |
+| [estimate-honestly](skills/estimate-honestly/SKILL.md) | Estimate work with ranges and evidence instead of single fake numbers. Use when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. | [aruntito/estimate-honestly](https://github.com/aruntito/estimate-honestly) |
+| [risk-register](skills/risk-register/SKILL.md) | Track project risks before they become incidents. Use when planning launches, migrations, partnerships or anything where one failure can sink the outcome. | [aruntito/risk-register](https://github.com/aruntito/risk-register) |
+| [decision-log](skills/decision-log/SKILL.md) | Record decisions so teams and AIs stop relitigating them. Use when choices keep reopening, handovers lose context, or architecture and product calls need a trail. | [aruntito/decision-log](https://github.com/aruntito/decision-log) |
+| [goals-that-work](skills/goals-that-work/SKILL.md) | Set goals and OKRs that change behaviour instead of decorating slides. Use when setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. | [aruntito/goals-that-work](https://github.com/aruntito/goals-that-work) |
+| [stakeholder-updates](skills/stakeholder-updates/SKILL.md) | Write updates stakeholders actually read and trust. Use for weekly reports, investor updates, client status, launch comms or bad-news delivery. | [aruntito/stakeholder-updates](https://github.com/aruntito/stakeholder-updates) |
+| [scope-creep-guard](skills/scope-creep-guard/SKILL.md) | Guard scope against silent growth that kills deadlines. Use when requests keep arriving mid-project, clients add just-one-more, or AI keeps expanding the task. | [aruntito/scope-creep-guard](https://github.com/aruntito/scope-creep-guard) |
+
 Each skill also has its own dedicated repository for people who want just one. This repository is the source of truth; dedicated repos mirror the same `SKILL.md` and references, synced and checked for drift with `scripts/sync_dedicated.py`.
 
 ## Install: per AI, not one global process
