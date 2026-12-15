@@ -41,6 +41,10 @@ The skill content is the same everywhere. Installation is not: each AI has its o
 - Trigger and behaviour evals under `evals/` for every skill.
 - Dedicated repos are mirrors, never edited independently. Edit here, run the sync check, then publish both.
 
+## Maintenance
+
+Actively maintained. Every fix lands as a pull request in this repo, updates [CHANGELOG.md](CHANGELOG.md), syncs the dedicated mirrors, and publishes as a GitHub Release. Eval runs are recorded under `evals/`. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a wrong routing or a mistake a skill should prevent.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
