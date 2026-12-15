@@ -1,6 +1,6 @@
 # aruntito/skills — Agent Skills Kit
 
-> 14 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
+> 26 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
 
 ## Skills
 - [brief-your-ai](https://github.com/aruntito/brief-your-ai): vague request to clear brief before work starts
@@ -18,6 +18,19 @@
 - [distribute-before-you-launch](https://github.com/aruntito/distribute-before-you-launch): SEO AEO GEO distribution before launch
 - [content-without-repeating](https://github.com/aruntito/content-without-repeating): content rotation without repetition
 - [backup-before-you-delete](https://github.com/aruntito/backup-before-you-delete): proven backup before destructive ops
+
+- [ui-states](https://github.com/aruntito/ui-states)
+- [api-contracts](https://github.com/aruntito/api-contracts)
+- [auth-basics](https://github.com/aruntito/auth-basics)
+- [readable-code](https://github.com/aruntito/readable-code)
+- [edit-hard](https://github.com/aruntito/edit-hard)
+- [publish-checklist](https://github.com/aruntito/publish-checklist)
+- [test-what-matters](https://github.com/aruntito/test-what-matters)
+- [fast-by-default](https://github.com/aruntito/fast-by-default)
+- [accessible-by-default](https://github.com/aruntito/accessible-by-default)
+- [ship-small](https://github.com/aruntito/ship-small)
+- [clean-commits](https://github.com/aruntito/clean-commits)
+- [docs-people-read](https://github.com/aruntito/docs-people-read)
 
 ## Docs
 - [Kit repo](https://github.com/aruntito/skills)

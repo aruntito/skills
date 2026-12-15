@@ -32,6 +32,23 @@ Start here if you are new to working with AI. Each one prevents a class of mista
 | [content-without-repeating](skills/content-without-repeating/SKILL.md) | Audit the queue, rotate fields and formats, one new angle per piece, platform-unique. | [aruntito/content-without-repeating](https://github.com/aruntito/content-without-repeating) |
 | [backup-before-you-delete](skills/backup-before-you-delete/SKILL.md) | Exact scope, proven backup and restore, reversible first, before any destructive operation. | [aruntito/backup-before-you-delete](https://github.com/aruntito/backup-before-you-delete) |
 
+## Craft skills: frontend, backend, code, writing, publishing
+
+| Skill | What it does | Dedicated repo |
+| --- | --- | --- |
+| [ui-states](skills/ui-states/SKILL.md) | Design every interface state, not just the happy path. Use when building frontend screens, forms, lists, dashboards or any UI that loads data, can be empty, or can fail. | [aruntito/ui-states](https://github.com/aruntito/ui-states) |
+| [api-contracts](skills/api-contracts/SKILL.md) | Design and change APIs without breaking consumers. Use when creating endpoints, changing request or response shapes, versioning, or integrating a third-party API. | [aruntito/api-contracts](https://github.com/aruntito/api-contracts) |
+| [auth-basics](skills/auth-basics/SKILL.md) | Get authentication and authorisation right without inventing your own. Use when adding login, sessions, tokens, roles, permissions or password flows to an app. | [aruntito/auth-basics](https://github.com/aruntito/auth-basics) |
+| [readable-code](skills/readable-code/SKILL.md) | Write code the next person can change safely. Use when writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. | [aruntito/readable-code](https://github.com/aruntito/readable-code) |
+| [edit-hard](skills/edit-hard/SKILL.md) | Edit writing down to what earns its place. Use when a draft is long, soft, repetitive or corporate, before publishing posts, pages, emails or documents. | [aruntito/edit-hard](https://github.com/aruntito/edit-hard) |
+| [publish-checklist](skills/publish-checklist/SKILL.md) | Publish posts, articles, videos and pages without the usual misses. Use before hitting publish on any platform, scheduling content, or releasing a page. | [aruntito/publish-checklist](https://github.com/aruntito/publish-checklist) |
+| [test-what-matters](skills/test-what-matters/SKILL.md) | Write tests that catch real failures instead of chasing coverage. Use when adding tests, fixing bugs, refactoring, or deciding what an AI-generated test suite actually proves. | [aruntito/test-what-matters](https://github.com/aruntito/test-what-matters) |
+| [fast-by-default](skills/fast-by-default/SKILL.md) | Make websites and apps fast by default instead of optimising later. Use when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. | [aruntito/fast-by-default](https://github.com/aruntito/fast-by-default) |
+| [accessible-by-default](skills/accessible-by-default/SKILL.md) | Build accessible interfaces from the start. Use when creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. | [aruntito/accessible-by-default](https://github.com/aruntito/accessible-by-default) |
+| [ship-small](skills/ship-small/SKILL.md) | Scope work into the smallest shippable slice that proves value. Use when a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. | [aruntito/ship-small](https://github.com/aruntito/ship-small) |
+| [clean-commits](skills/clean-commits/SKILL.md) | Make git history readable and safe to review. Use when committing, branching, opening pull requests, or untangling messy history before merge. | [aruntito/clean-commits](https://github.com/aruntito/clean-commits) |
+| [docs-people-read](skills/docs-people-read/SKILL.md) | Write documentation people actually use. Use for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. | [aruntito/docs-people-read](https://github.com/aruntito/docs-people-read) |
+
 Each skill also has its own dedicated repository for people who want just one. This repository is the source of truth; dedicated repos mirror the same `SKILL.md` and references, synced and checked for drift with `scripts/sync_dedicated.py`.
 
 ## Install: per AI, not one global process
