@@ -2,6 +2,11 @@
 
 All notable changes to this kit and its dedicated mirror repos are recorded here and published as GitHub Releases. Fixes land through pull requests, never silent edits.
 
+## v0.2.0 - 2026-12-16
+
+- 6 new skills, kit now 14: handover-without-loss, debug-with-evidence, fix-the-system-not-the-page, distribute-before-you-launch, content-without-repeating, backup-before-you-delete. Each with evals and a dedicated mirror repo.
+- README, Pages landing, llms.txt and marketplace manifests updated to 14 skills, version 0.2.0.
+
 ## v0.1.1 - 2026-12-16
 
 - brief-your-ai and write-like-a-human bumped to 0.1.1: brief-first routing fix. Underspecified writing, post, website and document requests now route to brief-your-ai first; write-like-a-human requires brief, audience and facts known. Found by evals, re-tested after the fix.

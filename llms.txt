@@ -1,6 +1,6 @@
 # aruntito/skills — Agent Skills Kit
 
-> 8 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
+> 14 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
 
 ## Skills
 - [brief-your-ai](https://github.com/aruntito/brief-your-ai): vague request to clear brief before work starts
@@ -11,6 +11,13 @@
 - [verified-release-work](https://github.com/aruntito/verified-release-work): end-to-end release verification
 - [verified-web-account-work](https://github.com/aruntito/verified-web-account-work): separate account/submission states with evidence
 - [batch-message-replies](https://github.com/aruntito/batch-message-replies): human inbox reply batches with approval gates
+
+- [handover-without-loss](https://github.com/aruntito/handover-without-loss): switch AI/agent without losing decisions
+- [debug-with-evidence](https://github.com/aruntito/debug-with-evidence): reproduce first, prove the fix
+- [fix-the-system-not-the-page](https://github.com/aruntito/fix-the-system-not-the-page): shared-layer UI consistency
+- [distribute-before-you-launch](https://github.com/aruntito/distribute-before-you-launch): SEO AEO GEO distribution before launch
+- [content-without-repeating](https://github.com/aruntito/content-without-repeating): content rotation without repetition
+- [backup-before-you-delete](https://github.com/aruntito/backup-before-you-delete): proven backup before destructive ops
 
 ## Docs
 - [Kit repo](https://github.com/aruntito/skills)
