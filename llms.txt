@@ -3,112 +3,112 @@
 > 99 open-source Agent Skills (SKILL.md) by Arun Dharavath that prevent common AI mistakes. Same content for every AI agent (Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots); installation is per AI. MIT license, actively maintained with changelog, evals and GitHub Releases.
 
 ## Skills
-- [brief-your-ai](https://github.com/aruntito/brief-your-ai): vague request to clear brief before work starts
-- [think-before-you-act](https://github.com/aruntito/think-before-you-act): right person, latest message, proven facts before acting
-- [verify-before-you-claim](https://github.com/aruntito/verify-before-you-claim): primary evidence before claims
-- [write-like-a-human](https://github.com/aruntito/write-like-a-human): real voice, not templated AI style
-- [stay-safe-with-ai](https://github.com/aruntito/stay-safe-with-ai): secrets, scams, false claims, hidden instructions
-- [verified-release-work](https://github.com/aruntito/verified-release-work): end-to-end release verification
-- [verified-web-account-work](https://github.com/aruntito/verified-web-account-work): separate account/submission states with evidence
-- [batch-message-replies](https://github.com/aruntito/batch-message-replies): human inbox reply batches with approval gates
+- [brief-first](https://github.com/aruntito/brief-first): vague request to clear brief before work starts
+- [think-first](https://github.com/aruntito/think-first): right person, latest message, proven facts before acting
+- [verify-first](https://github.com/aruntito/verify-first): primary evidence before claims
+- [human-voice](https://github.com/aruntito/human-voice): real voice, not templated AI style
+- [stay-safe](https://github.com/aruntito/stay-safe): secrets, scams, false claims, hidden instructions
+- [ship-verified](https://github.com/aruntito/ship-verified): end-to-end release verification
+- [account-truth](https://github.com/aruntito/account-truth): separate account/submission states with evidence
+- [reply-batch](https://github.com/aruntito/reply-batch): human inbox reply batches with approval gates
 
-- [handover-without-loss](https://github.com/aruntito/handover-without-loss): switch AI/agent without losing decisions
-- [debug-with-evidence](https://github.com/aruntito/debug-with-evidence): reproduce first, prove the fix
-- [fix-the-system-not-the-page](https://github.com/aruntito/fix-the-system-not-the-page): shared-layer UI consistency
-- [distribute-before-you-launch](https://github.com/aruntito/distribute-before-you-launch): SEO AEO GEO distribution before launch
-- [content-without-repeating](https://github.com/aruntito/content-without-repeating): content rotation without repetition
-- [backup-before-you-delete](https://github.com/aruntito/backup-before-you-delete): proven backup before destructive ops
+- [handover-clean](https://github.com/aruntito/handover-clean): switch AI/agent without losing decisions
+- [debug-evidence](https://github.com/aruntito/debug-evidence): reproduce first, prove the fix
+- [fix-system](https://github.com/aruntito/fix-system): shared-layer UI consistency
+- [distribute-first](https://github.com/aruntito/distribute-first): SEO AEO GEO distribution before launch
+- [content-fresh](https://github.com/aruntito/content-fresh): content rotation without repetition
+- [backup-first](https://github.com/aruntito/backup-first): proven backup before destructive ops
 
 - [ui-states](https://github.com/aruntito/ui-states)
 - [api-contracts](https://github.com/aruntito/api-contracts)
 - [auth-basics](https://github.com/aruntito/auth-basics)
 - [readable-code](https://github.com/aruntito/readable-code)
 - [edit-hard](https://github.com/aruntito/edit-hard)
-- [publish-checklist](https://github.com/aruntito/publish-checklist)
-- [test-what-matters](https://github.com/aruntito/test-what-matters)
-- [fast-by-default](https://github.com/aruntito/fast-by-default)
-- [accessible-by-default](https://github.com/aruntito/accessible-by-default)
+- [publish-check](https://github.com/aruntito/publish-check)
+- [test-matters](https://github.com/aruntito/test-matters)
+- [fast-default](https://github.com/aruntito/fast-default)
+- [a11y-default](https://github.com/aruntito/a11y-default)
 - [ship-small](https://github.com/aruntito/ship-small)
 - [clean-commits](https://github.com/aruntito/clean-commits)
-- [docs-people-read](https://github.com/aruntito/docs-people-read)
+- [docs-clear](https://github.com/aruntito/docs-clear)
 
-- [price-on-value](https://github.com/aruntito/price-on-value)
-- [sell-without-spam](https://github.com/aruntito/sell-without-spam)
-- [support-that-calms](https://github.com/aruntito/support-that-calms)
-- [numbers-that-matter](https://github.com/aruntito/numbers-that-matter)
-- [charts-that-dont-lie](https://github.com/aruntito/charts-that-dont-lie)
-- [eval-your-ai](https://github.com/aruntito/eval-your-ai)
-- [agent-guardrails](https://github.com/aruntito/agent-guardrails)
-- [learn-by-building](https://github.com/aruntito/learn-by-building)
-- [focus-one-thing](https://github.com/aruntito/focus-one-thing)
+- [price-value](https://github.com/aruntito/price-value)
+- [sell-clean](https://github.com/aruntito/sell-clean)
+- [support-calm](https://github.com/aruntito/support-calm)
+- [metrics-matter](https://github.com/aruntito/metrics-matter)
+- [honest-charts](https://github.com/aruntito/honest-charts)
+- [eval-ai](https://github.com/aruntito/eval-ai)
+- [agent-guards](https://github.com/aruntito/agent-guards)
+- [learn-building](https://github.com/aruntito/learn-building)
+- [focus-one](https://github.com/aruntito/focus-one)
 - [cashflow-first](https://github.com/aruntito/cashflow-first)
 
 - [threat-model](https://github.com/aruntito/threat-model)
-- [secrets-hygiene](https://github.com/aruntito/secrets-hygiene)
-- [input-validation](https://github.com/aruntito/input-validation)
-- [dependency-audit](https://github.com/aruntito/dependency-audit)
-- [incident-response](https://github.com/aruntito/incident-response)
-- [privacy-by-design](https://github.com/aruntito/privacy-by-design)
-- [secure-code-review](https://github.com/aruntito/secure-code-review)
-- [rate-limit-abuse](https://github.com/aruntito/rate-limit-abuse)
+- [secrets-safe](https://github.com/aruntito/secrets-safe)
+- [validate-input](https://github.com/aruntito/validate-input)
+- [deps-audit](https://github.com/aruntito/deps-audit)
+- [incident-ready](https://github.com/aruntito/incident-ready)
+- [privacy-first](https://github.com/aruntito/privacy-first)
+- [secure-review](https://github.com/aruntito/secure-review)
+- [rate-limits](https://github.com/aruntito/rate-limits)
 
 - [plan-backwards](https://github.com/aruntito/plan-backwards)
-- [roadmap-honest](https://github.com/aruntito/roadmap-honest)
-- [estimate-honestly](https://github.com/aruntito/estimate-honestly)
-- [risk-register](https://github.com/aruntito/risk-register)
+- [honest-roadmap](https://github.com/aruntito/honest-roadmap)
+- [honest-estimates](https://github.com/aruntito/honest-estimates)
+- [risk-list](https://github.com/aruntito/risk-list)
 - [decision-log](https://github.com/aruntito/decision-log)
-- [goals-that-work](https://github.com/aruntito/goals-that-work)
-- [stakeholder-updates](https://github.com/aruntito/stakeholder-updates)
-- [scope-creep-guard](https://github.com/aruntito/scope-creep-guard)
+- [goals-work](https://github.com/aruntito/goals-work)
+- [status-updates](https://github.com/aruntito/status-updates)
+- [scope-guard](https://github.com/aruntito/scope-guard)
 
 - [design-system](https://github.com/aruntito/design-system)
 - [brand-identity](https://github.com/aruntito/brand-identity)
-- [database-design](https://github.com/aruntito/database-design)
-- [observability-basics](https://github.com/aruntito/observability-basics)
+- [db-design](https://github.com/aruntito/db-design)
+- [observability](https://github.com/aruntito/observability)
 - [seo-basics](https://github.com/aruntito/seo-basics)
 - [landing-pages](https://github.com/aruntito/landing-pages)
-- [email-marketing-honest](https://github.com/aruntito/email-marketing-honest)
+- [email-honest](https://github.com/aruntito/email-honest)
 - [user-interviews](https://github.com/aruntito/user-interviews)
 - [portfolio-proof](https://github.com/aruntito/portfolio-proof)
 - [interview-prep](https://github.com/aruntito/interview-prep)
-- [meetings-that-end](https://github.com/aruntito/meetings-that-end)
-- [feedback-that-lands](https://github.com/aruntito/feedback-that-lands)
+- [meetings-end](https://github.com/aruntito/meetings-end)
+- [feedback-lands](https://github.com/aruntito/feedback-lands)
 - [negotiate-fair](https://github.com/aruntito/negotiate-fair)
-- [contracts-plain](https://github.com/aruntito/contracts-plain)
-- [store-that-converts](https://github.com/aruntito/store-that-converts)
-- [community-building](https://github.com/aruntito/community-building)
+- [plain-contracts](https://github.com/aruntito/plain-contracts)
+- [store-converts](https://github.com/aruntito/store-converts)
+- [community](https://github.com/aruntito/community)
 - [prompt-patterns](https://github.com/aruntito/prompt-patterns)
 - [rag-basics](https://github.com/aruntito/rag-basics)
 
-- [mobile-app-basics](https://github.com/aruntito/mobile-app-basics)
-- [app-store-ready](https://github.com/aruntito/app-store-ready)
+- [mobile-basics](https://github.com/aruntito/mobile-basics)
+- [store-ready](https://github.com/aruntito/store-ready)
 - [devops-basics](https://github.com/aruntito/devops-basics)
-- [ci-that-helps](https://github.com/aruntito/ci-that-helps)
-- [migrations-safe](https://github.com/aruntito/migrations-safe)
-- [queues-and-jobs](https://github.com/aruntito/queues-and-jobs)
-- [realtime-features](https://github.com/aruntito/realtime-features)
-- [search-that-works](https://github.com/aruntito/search-that-works)
-- [payments-integrate](https://github.com/aruntito/payments-integrate)
-- [analytics-setup](https://github.com/aruntito/analytics-setup)
-- [ab-testing](https://github.com/aruntito/ab-testing)
-- [onboarding-flow](https://github.com/aruntito/onboarding-flow)
-- [retention-loops](https://github.com/aruntito/retention-loops)
-- [hiring-well](https://github.com/aruntito/hiring-well)
+- [ci-helps](https://github.com/aruntito/ci-helps)
+- [safe-migrations](https://github.com/aruntito/safe-migrations)
+- [queues-jobs](https://github.com/aruntito/queues-jobs)
+- [realtime](https://github.com/aruntito/realtime)
+- [search-works](https://github.com/aruntito/search-works)
+- [payments](https://github.com/aruntito/payments)
+- [analytics](https://github.com/aruntito/analytics)
+- [ab-tests](https://github.com/aruntito/ab-tests)
+- [onboarding](https://github.com/aruntito/onboarding)
+- [retention](https://github.com/aruntito/retention)
+- [hiring](https://github.com/aruntito/hiring)
 - [remote-work](https://github.com/aruntito/remote-work)
 - [deep-work](https://github.com/aruntito/deep-work)
 - [memory-system](https://github.com/aruntito/memory-system)
-- [research-deep](https://github.com/aruntito/research-deep)
-- [data-cleaning](https://github.com/aruntito/data-cleaning)
-- [spreadsheet-clean](https://github.com/aruntito/spreadsheet-clean)
-- [automation-first](https://github.com/aruntito/automation-first)
-- [naming-things](https://github.com/aruntito/naming-things)
-- [code-architecture](https://github.com/aruntito/code-architecture)
-- [refactoring-safe](https://github.com/aruntito/refactoring-safe)
+- [deep-research](https://github.com/aruntito/deep-research)
+- [clean-data](https://github.com/aruntito/clean-data)
+- [clean-sheets](https://github.com/aruntito/clean-sheets)
+- [automate](https://github.com/aruntito/automate)
+- [naming](https://github.com/aruntito/naming)
+- [architecture](https://github.com/aruntito/architecture)
+- [refactor-safe](https://github.com/aruntito/refactor-safe)
 - [legacy-code](https://github.com/aruntito/legacy-code)
-- [open-source-maintain](https://github.com/aruntito/open-source-maintain)
+- [oss-maintain](https://github.com/aruntito/oss-maintain)
 - [sales-calls](https://github.com/aruntito/sales-calls)
 - [team-rituals](https://github.com/aruntito/team-rituals)
-- [personal-finance](https://github.com/aruntito/personal-finance)
+- [money-basics](https://github.com/aruntito/money-basics)
 
 ## Docs
 - [Kit repo](https://github.com/aruntito/skills)

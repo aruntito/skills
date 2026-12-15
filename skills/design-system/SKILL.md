@@ -1,6 +1,6 @@
 ---
 name: design-system
-description: Build a design system with tokens and shared components. Use when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift.
+description: Build a design system with tokens and shared components. Use when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Covers: tokens first; one shared header, footer, button, card, form set; light and dark from the same tokens; document usage with do and do-not examples beside each component. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 license: MIT
 metadata:
   author: Arun Dharavath

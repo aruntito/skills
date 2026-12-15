@@ -1,6 +1,6 @@
 ---
 name: brand-identity
-description: Build a brand identity people recognise and trust. Use when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable.
+description: Build a brand identity people recognise and trust. Use when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Covers: position first; name short, ownable, spellable aloud, checked for trademark and; visual identity from a named thesis, not trend copies; voice defined with examples. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 license: MIT
 metadata:
   author: Arun Dharavath
