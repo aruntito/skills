@@ -2,6 +2,10 @@
 
 All notable changes to this kit and its dedicated mirror repos are recorded here and published as GitHub Releases. Fixes land through pull requests, never silent edits.
 
+## v0.4.0 - 2026-12-16
+
+- 10 business, data and AI skills, kit now 36: price-on-value, sell-without-spam, support-that-calms, numbers-that-matter, charts-that-dont-lie, eval-your-ai, agent-guardrails, learn-by-building, focus-one-thing, cashflow-first. Each with evals and a dedicated mirror repo.
+
 ## v0.3.0 - 2026-12-16
 
 - 12 craft skills with short direct names, kit now 26: ui-states, api-contracts, auth-basics, readable-code, edit-hard, publish-checklist, test-what-matters, fast-by-default, accessible-by-default, ship-small, clean-commits, docs-people-read. Frontend, backend, syntax/code, writing, publishing, testing, performance, accessibility, product, git and docs. Each with evals and a dedicated mirror repo.

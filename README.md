@@ -49,6 +49,21 @@ Start here if you are new to working with AI. Each one prevents a class of mista
 | [clean-commits](skills/clean-commits/SKILL.md) | Make git history readable and safe to review. Use when committing, branching, opening pull requests, or untangling messy history before merge. | [aruntito/clean-commits](https://github.com/aruntito/clean-commits) |
 | [docs-people-read](skills/docs-people-read/SKILL.md) | Write documentation people actually use. Use for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. | [aruntito/docs-people-read](https://github.com/aruntito/docs-people-read) |
 
+## Business, data and AI skills
+
+| Skill | What it does | Dedicated repo |
+| --- | --- | --- |
+| [price-on-value](skills/price-on-value/SKILL.md) | Price products and services on value and costs, not fear. Use when setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. | [aruntito/price-on-value](https://github.com/aruntito/price-on-value) |
+| [sell-without-spam](skills/sell-without-spam/SKILL.md) | Sell and do outreach without spam, fake urgency or burned trust. Use when writing outreach, follow-ups, launch posts or sales pages, or when growth tactics feel dirty. | [aruntito/sell-without-spam](https://github.com/aruntito/sell-without-spam) |
+| [support-that-calms](skills/support-that-calms/SKILL.md) | Handle customer support that calms people and fixes root causes. Use when replying to angry customers, refunds, outages, complaints or repeated tickets. | [aruntito/support-that-calms](https://github.com/aruntito/support-that-calms) |
+| [numbers-that-matter](skills/numbers-that-matter/SKILL.md) | Choose and read business and product metrics without vanity numbers. Use when building dashboards, reporting growth, setting goals or deciding from data. | [aruntito/numbers-that-matter](https://github.com/aruntito/numbers-that-matter) |
+| [charts-that-dont-lie](skills/charts-that-dont-lie/SKILL.md) | Make charts and dashboards that tell the truth clearly. Use when visualising data, building reports, or when a chart looks impressive but misleads. | [aruntito/charts-that-dont-lie](https://github.com/aruntito/charts-that-dont-lie) |
+| [eval-your-ai](skills/eval-your-ai/SKILL.md) | Evaluate AI output and agents with tests instead of vibes. Use when adopting a model, skill, prompt or agent, comparing tools, or before trusting AI on important work. | [aruntito/eval-your-ai](https://github.com/aruntito/eval-your-ai) |
+| [agent-guardrails](skills/agent-guardrails/SKILL.md) | Set guardrails for AI agents that act in the real world. Use when giving an agent tools, accounts, money, messaging or production access, or designing approval flows. | [aruntito/agent-guardrails](https://github.com/aruntito/agent-guardrails) |
+| [learn-by-building](skills/learn-by-building/SKILL.md) | Learn skills by building real things instead of consuming courses. Use when starting a new field, planning study, or stuck in tutorial loops without output. | [aruntito/learn-by-building](https://github.com/aruntito/learn-by-building) |
+| [focus-one-thing](skills/focus-one-thing/SKILL.md) | Choose and protect one priority when everything feels urgent. Use when overloaded, context-switching, running many projects, or when progress is spread thin everywhere. | [aruntito/focus-one-thing](https://github.com/aruntito/focus-one-thing) |
+| [cashflow-first](skills/cashflow-first/SKILL.md) | Run business money by cashflow, not just profit on paper. Use when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. | [aruntito/cashflow-first](https://github.com/aruntito/cashflow-first) |
+
 Each skill also has its own dedicated repository for people who want just one. This repository is the source of truth; dedicated repos mirror the same `SKILL.md` and references, synced and checked for drift with `scripts/sync_dedicated.py`.
 
 ## Install: per AI, not one global process
