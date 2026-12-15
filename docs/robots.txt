@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://aruntito.github.io/skills/sitemap.xml
+Sitemap: https://aruntito.is-a.dev/skills/sitemap.xml
