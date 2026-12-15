@@ -1,6 +1,6 @@
 ---
 name: focus-one
-description: Choose and protect one priority when everything feels urgent. Use when overloaded, context-switching, running many projects, or when progress is spread thin everywhere. Covers: list everything, then rank by consequence of delay, not loudness; one main thing per day and per week; say no or later explicitly; protect a daily block for the main thing before messages and meetings. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Choose and protect one priority when everything feels urgent. Use when overloaded, context-switching, running many projects, or when progress is spread thin everywhere. Covers list everything, then rank by consequence of delay, not loudness; one main thing per day and per week; say no or later explicitly; protect a daily block for the main thing before messages and meetings. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

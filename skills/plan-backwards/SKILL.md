@@ -1,6 +1,6 @@
 ---
 name: plan-backwards
-description: Plan backwards from the outcome and deadline. Use when starting projects, launches, events or goals where the path is unclear and forward planning keeps drifting. Covers: write the finished state in one sentence, with date and evidence it; list the last step before done, then the step before that, back to; mark dependencies, owners and waiting time; find the critical path. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Plan backwards from the outcome and deadline. Use when starting projects, launches, events or goals where the path is unclear and forward planning keeps drifting. Covers write the finished state in one sentence, with date and evidence it; list the last step before done, then the step before that, back to; mark dependencies, owners and waiting time; find the critical path. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

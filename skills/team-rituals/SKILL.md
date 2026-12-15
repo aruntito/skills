@@ -1,6 +1,6 @@
 ---
 name: team-rituals
-description: Set team rituals that create alignment without meeting overload. Use when starting teams, weekly planning, standups, retros or reviews that feel useless. Covers: weekly planning; daily async update; live standup only when blockers need it; retro monthly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Set team rituals that create alignment without meeting overload. Use when starting teams, weekly planning, standups, retros or reviews that feel useless. Covers weekly planning; daily async update; live standup only when blockers need it; retro monthly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

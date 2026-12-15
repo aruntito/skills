@@ -1,6 +1,6 @@
 ---
 name: reply-batch
-description: Draft and send batches of inbox replies in the owner's own voice, with exact-draft approval before any send. Use when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Covers: . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Draft and send batches of inbox replies in the owner's own voice, with exact-draft approval before any send. Use when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Covers . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

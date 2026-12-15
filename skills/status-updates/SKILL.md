@@ -1,6 +1,6 @@
 ---
 name: status-updates
-description: Write updates stakeholders actually read and trust. Use for weekly reports, investor updates, client status, launch comms or bad-news delivery. Covers: lead with status in one line; progress with evidence, then risks, then decisions needed with; bad news early and plain, with impact and the plan; numbers consistent with last update. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Write updates stakeholders actually read and trust. Use for weekly reports, investor updates, client status, launch comms or bad-news delivery. Covers lead with status in one line; progress with evidence, then risks, then decisions needed with; bad news early and plain, with impact and the plan; numbers consistent with last update. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

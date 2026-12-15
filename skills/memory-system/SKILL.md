@@ -1,6 +1,6 @@
 ---
 name: memory-system
-description: Build a personal or team memory system that resurfaces what matters. Use when notes pile up unused, context is lost between tools or AI sessions, or decisions get forgotten. Covers: capture fast in one inbox; process weekly into projects and references; notes titled by future search terms, linked to decisions and people; decisions, preferences and corrections stored separately from raw. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Build a personal or team memory system that resurfaces what matters. Use when notes pile up unused, context is lost between tools or AI sessions, or decisions get forgotten. Covers capture fast in one inbox; process weekly into projects and references; notes titled by future search terms, linked to decisions and people; decisions, preferences and corrections stored separately from raw. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

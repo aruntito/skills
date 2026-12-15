@@ -1,6 +1,6 @@
 ---
 name: seo-basics
-description: Do SEO that earns search traffic honestly. Use when launching pages, fixing indexing, writing for search, or when traffic depends on Google and AI answers. Covers: one page, one intent, title and heading matching the query people type; technical basics; answer the question in the first screen; internal links from relevant pages with descriptive anchors. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Do SEO that earns search traffic honestly. Use when launching pages, fixing indexing, writing for search, or when traffic depends on Google and AI answers. Covers one page, one intent, title and heading matching the query people type; technical basics; answer the question in the first screen; internal links from relevant pages with descriptive anchors. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

@@ -1,6 +1,6 @@
 ---
 name: remote-work
-description: Work remotely with clarity across timezones. Use when running distributed teams, async communication, or when remote work feels like endless meetings. Covers: async first; overlap hours protected for live discussion; rest is deep work; over-communicate status. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Work remotely with clarity across timezones. Use when running distributed teams, async communication, or when remote work feels like endless meetings. Covers async first; overlap hours protected for live discussion; rest is deep work; over-communicate status. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

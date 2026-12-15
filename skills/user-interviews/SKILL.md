@@ -1,6 +1,6 @@
 ---
 name: user-interviews
-description: Interview users to learn truth instead of collecting compliments. Use when validating ideas, researching problems, or when feedback is polite and useless. Covers: ask about specific recent behaviour; never pitch during research; follow pain and money; five honest interviews beat fifty survey maybes for direction. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Interview users to learn truth instead of collecting compliments. Use when validating ideas, researching problems, or when feedback is polite and useless. Covers ask about specific recent behaviour; never pitch during research; follow pain and money; five honest interviews beat fifty survey maybes for direction. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

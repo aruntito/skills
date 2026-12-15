@@ -1,6 +1,6 @@
 ---
 name: architecture
-description: Design software architecture that stays changeable. Use when starting systems, splitting services, choosing patterns or untangling coupled code. Covers: boundaries around business capabilities, not technical layers alone; dependencies point one way; cycles are future incidents; start modular monolith. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Design software architecture that stays changeable. Use when starting systems, splitting services, choosing patterns or untangling coupled code. Covers boundaries around business capabilities, not technical layers alone; dependencies point one way; cycles are future incidents; start modular monolith. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

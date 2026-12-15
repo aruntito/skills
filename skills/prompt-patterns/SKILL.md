@@ -1,6 +1,6 @@
 ---
 name: prompt-patterns
-description: Use proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. Covers: role, task, context, constraints, format, examples; few-shot examples beat long explanations of style or format; ask for structured output when software consumes it; chain big tasks into steps with checks between, not one mega prompt. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Use proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. Covers role, task, context, constraints, format, examples; few-shot examples beat long explanations of style or format; ask for structured output when software consumes it; chain big tasks into steps with checks between, not one mega prompt. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

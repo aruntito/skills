@@ -1,6 +1,6 @@
 ---
 name: store-ready
-description: Prepare app store listings and submissions that pass review. Use when submitting to App Store or Play Store, fixing rejections, or writing store pages that convert. Covers: screenshots show real value in first two frames; title and subtitle carry keywords honestly; privacy labels match actual data collection exactly; test account and review notes ready for reviewers. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Prepare app store listings and submissions that pass review. Use when submitting to App Store or Play Store, fixing rejections, or writing store pages that convert. Covers screenshots show real value in first two frames; title and subtitle carry keywords honestly; privacy labels match actual data collection exactly; test account and review notes ready for reviewers. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

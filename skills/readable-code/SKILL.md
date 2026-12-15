@@ -1,6 +1,6 @@
 ---
 name: readable-code
-description: Write code the next person can change safely. Use when writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. Covers: name things by what they mean in the domain, not how they are; small functions, one job each, early returns over deep nesting; delete dead code and commented-out blocks; comments explain why, never restate what the code already says. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Write code the next person can change safely. Use when writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. Covers name things by what they mean in the domain, not how they are; small functions, one job each, early returns over deep nesting; delete dead code and commented-out blocks; comments explain why, never restate what the code already says. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

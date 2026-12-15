@@ -1,6 +1,6 @@
 ---
 name: ci-helps
-description: Set up CI that catches real problems fast. Use when builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. Covers: fast checks first; slow suites parallelised; flaky tests quarantined and fixed on a clock, never retried into green; required checks protect main. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Set up CI that catches real problems fast. Use when builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. Covers fast checks first; slow suites parallelised; flaky tests quarantined and fixed on a clock, never retried into green; required checks protect main. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

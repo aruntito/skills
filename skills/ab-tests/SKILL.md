@@ -1,6 +1,6 @@
 ---
 name: ab-tests
-description: Run A/B tests that produce decisions, not noise. Use when testing pricing, pages, onboarding or features, or when results look too good. Covers: hypothesis, primary metric and minimum effect written before launch; sample size and duration calculated; no peeking and stopping early on luck; one change per test. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Run A/B tests that produce decisions, not noise. Use when testing pricing, pages, onboarding or features, or when results look too good. Covers hypothesis, primary metric and minimum effect written before launch; sample size and duration calculated; no peeking and stopping early on luck; one change per test. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

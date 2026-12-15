@@ -1,6 +1,6 @@
 ---
 name: legacy-code
-description: Work safely in legacy codebases. Use when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. Covers: map entry points, data flows and who depends on what before changing; characterisation tests around the area you must touch; strangle fig; document surprises as you find them for the next person. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Work safely in legacy codebases. Use when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. Covers map entry points, data flows and who depends on what before changing; characterisation tests around the area you must touch; strangle fig; document surprises as you find them for the next person. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

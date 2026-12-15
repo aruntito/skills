@@ -1,6 +1,6 @@
 ---
 name: landing-pages
-description: Build landing pages that convert without lying. Use when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Covers: headline states outcome for a named audience; one primary action, repeated, impossible to miss on mobile; proof near claims; remove navigation and distractions that leak the one action. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Build landing pages that convert without lying. Use when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Covers headline states outcome for a named audience; one primary action, repeated, impossible to miss on mobile; proof near claims; remove navigation and distractions that leak the one action. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

@@ -1,6 +1,6 @@
 ---
 name: risk-list
-description: Track project risks before they become incidents. Use when planning launches, migrations, partnerships or anything where one failure can sink the outcome. Covers: list risks as cause, event, impact; score likelihood and impact; for each top risk; review weekly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Track project risks before they become incidents. Use when planning launches, migrations, partnerships or anything where one failure can sink the outcome. Covers list risks as cause, event, impact; score likelihood and impact; for each top risk; review weekly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

@@ -1,6 +1,6 @@
 ---
 name: decision-log
-description: Record decisions so teams and AIs stop relitigating them. Use when choices keep reopening, handovers lose context, or architecture and product calls need a trail. Covers: one entry per decision; record what would change the decision; link evidence; keep it where the work lives, searchable, one canonical place. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Record decisions so teams and AIs stop relitigating them. Use when choices keep reopening, handovers lose context, or architecture and product calls need a trail. Covers one entry per decision; record what would change the decision; link evidence; keep it where the work lives, searchable, one canonical place. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

@@ -1,6 +1,6 @@
 ---
 name: metrics-matter
-description: Choose and read business and product metrics without vanity numbers. Use when building dashboards, reporting growth, setting goals or deciding from data. Covers: every metric answers a decision; pair growth with quality; rates over raw counts, cohorts over totals, trends over single days; define each metric in writing. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Choose and read business and product metrics without vanity numbers. Use when building dashboards, reporting growth, setting goals or deciding from data. Covers every metric answers a decision; pair growth with quality; rates over raw counts, cohorts over totals, trends over single days; define each metric in writing. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

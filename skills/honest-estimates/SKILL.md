@@ -1,6 +1,6 @@
 ---
 name: honest-estimates
-description: Estimate work with ranges and evidence instead of single fake numbers. Use when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Covers: break work into pieces you have done before; give a range with confidence; name unknowns explicitly; use past actuals from similar work over gut feel, including review. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Estimate work with ranges and evidence instead of single fake numbers. Use when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Covers break work into pieces you have done before; give a range with confidence; name unknowns explicitly; use past actuals from similar work over gut feel, including review. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

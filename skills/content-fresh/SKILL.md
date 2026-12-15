@@ -1,6 +1,6 @@
 ---
 name: content-fresh
-description: Create content across platforms without repeating the same angle, phrase or format. Use when planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words. Covers: Audit the queue first.** Read scheduled and recent posts together.; Rotate fields; Rotate formats; One angle per piece.** If a draft repeats a recent angle, change. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Create content across platforms without repeating the same angle, phrase or format. Use when planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words. Covers Audit the queue first.** Read scheduled and recent posts together.; Rotate fields; Rotate formats; One angle per piece.** If a draft repeats a recent angle, change. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

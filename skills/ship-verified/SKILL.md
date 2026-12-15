@@ -1,6 +1,6 @@
 ---
 name: ship-verified
-description: Verify a code release end to end before claiming it shipped. Use for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's "done" report against source, CI and the live system. Covers: . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Verify a code release end to end before claiming it shipped. Use for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's \"done\" report against source, CI and the live system. Covers . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

@@ -1,6 +1,6 @@
 ---
 name: publish-check
-description: Publish posts, articles, videos and pages without the usual misses. Use before hitting publish on any platform, scheduling content, or releasing a page. Covers: Facts checked; title and first line carry the point; platform-unique version, correct account, correct audience, correct; alt text, captions and accessibility basics in place. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Publish posts, articles, videos and pages without the usual misses. Use before hitting publish on any platform, scheduling content, or releasing a page. Covers Facts checked; title and first line carry the point; platform-unique version, correct account, correct audience, correct; alt text, captions and accessibility basics in place. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

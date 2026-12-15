@@ -1,6 +1,6 @@
 ---
 name: account-truth
-description: Align profiles and track publishing or submission state across web platforms without overstating progress. Use for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Covers: . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Align profiles and track publishing or submission state across web platforms without overstating progress. Use for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Covers . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

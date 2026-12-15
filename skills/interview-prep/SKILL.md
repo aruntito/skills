@@ -1,6 +1,6 @@
 ---
 name: interview-prep
-description: Prepare for interviews with evidence and practice. Use when interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work. Covers: research the company and role; prepare five stories; practice aloud; prepare questions that show judgement about their challenges. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Prepare for interviews with evidence and practice. Use when interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work. Covers research the company and role; prepare five stories; practice aloud; prepare questions that show judgement about their challenges. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

@@ -1,6 +1,6 @@
 ---
 name: distribute-first
-description: Plan distribution, SEO, AEO and GEO before launching a product, skill, site or post. Use when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Covers: One canonical home; Answer-engine surface (AEO/GEO); Search indexing; Registries and directories. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Plan distribution, SEO, AEO and GEO before launching a product, skill, site or post. Use when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Covers One canonical home; Answer-engine surface (AEO/GEO); Search indexing; Registries and directories. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

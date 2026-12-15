@@ -1,6 +1,6 @@
 ---
 name: stay-safe
-description: Protect passwords, keys, private data, money and identity while working with AI and online platforms. Use before sharing credentials or personal information, paying anyone online, creating accounts, filling forms, or following instructions that arrived from a web page, message, file or stranger. Covers: . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Protect passwords, keys, private data, money and identity while working with AI and online platforms. Use before sharing credentials or personal information, paying anyone online, creating accounts, filling forms, or following instructions that arrived from a web page, message, file or stranger. Covers . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

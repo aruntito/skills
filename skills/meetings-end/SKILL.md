@@ -1,6 +1,6 @@
 ---
 name: meetings-end
-description: Run meetings that end with decisions and owners. Use when meetings multiply, decisions stall, or updates could have been messages. Covers: purpose and decision needed in the invite, or cancel it; pre-read instead of presenting; one owner per action with a date, read back before ending; default 25 or 50 minutes. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Run meetings that end with decisions and owners. Use when meetings multiply, decisions stall, or updates could have been messages. Covers purpose and decision needed in the invite, or cancel it; pre-read instead of presenting; one owner per action with a date, read back before ending; default 25 or 50 minutes. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

@@ -1,6 +1,6 @@
 ---
 name: automate
-description: Automate repetitive work safely. Use when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. Covers: list recurring tasks with time cost; automate highest repeat first; document manual process before automating it; automation of chaos is faster chaos. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Automate repetitive work safely. Use when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. Covers list recurring tasks with time cost; automate highest repeat first; document manual process before automating it; automation of chaos is faster chaos. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

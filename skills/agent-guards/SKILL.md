@@ -1,6 +1,6 @@
 ---
 name: agent-guards
-description: Set guardrails for AI agents that act in the real world. Use when giving an agent tools, accounts, money, messaging or production access, or designing approval flows. Covers: least privilege; approval gates before irreversible, public, paid or in-your-name; read before write; budgets and rate limits on money, messages and API calls, with hard. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Set guardrails for AI agents that act in the real world. Use when giving an agent tools, accounts, money, messaging or production access, or designing approval flows. Covers least privilege; approval gates before irreversible, public, paid or in-your-name; read before write; budgets and rate limits on money, messages and API calls, with hard. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

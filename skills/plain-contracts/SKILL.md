@@ -1,6 +1,6 @@
 ---
 name: plain-contracts
-description: Understand and write plain-language agreements. Use when signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. Covers: scope, deliverables, payment, timeline, ownership and exit; read every clause that survives termination; unlimited revisions, liability and IP transfer hide in boring; ambiguity favours whoever wrote it. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Understand and write plain-language agreements. Use when signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. Covers scope, deliverables, payment, timeline, ownership and exit; read every clause that survives termination; unlimited revisions, liability and IP transfer hide in boring; ambiguity favours whoever wrote it. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

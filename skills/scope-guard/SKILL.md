@@ -1,6 +1,6 @@
 ---
 name: scope-guard
-description: Guard scope against silent growth that kills deadlines. Use when requests keep arriving mid-project, clients add just-one-more, or AI keeps expanding the task. Covers: write scope in and out explicitly before work starts; every addition trades; park good ideas in a later list visibly, so saying not now is not; watch AI expansion too. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Guard scope against silent growth that kills deadlines. Use when requests keep arriving mid-project, clients add just-one-more, or AI keeps expanding the task. Covers write scope in and out explicitly before work starts; every addition trades; park good ideas in a later list visibly, so saying not now is not; watch AI expansion too. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

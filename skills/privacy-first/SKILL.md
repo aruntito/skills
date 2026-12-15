@@ -1,6 +1,6 @@
 ---
 name: privacy-first
-description: Build privacy into products instead of bolting on a policy. Use when collecting user data, adding analytics or tracking, sharing data with vendors, or writing privacy terms. Covers: collect the minimum for a named purpose; consent is specific and revocable; know every vendor that touches data and what they do with it; users can export and delete their data without begging support. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Build privacy into products instead of bolting on a policy. Use when collecting user data, adding analytics or tracking, sharing data with vendors, or writing privacy terms. Covers collect the minimum for a named purpose; consent is specific and revocable; know every vendor that touches data and what they do with it; users can export and delete their data without begging support. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath

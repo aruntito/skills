@@ -1,6 +1,6 @@
 ---
 name: honest-roadmap
-description: Build roadmaps that survive contact with reality. Use when planning product quarters, sharing roadmaps publicly, or when dates keep slipping and trust is dropping. Covers: now, next, later horizons; every item names the problem and outcome, not just the feature; show dependencies and capacity; mark confidence per item and what would change it. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+description: "Build roadmaps that survive contact with reality. Use when planning product quarters, sharing roadmaps publicly, or when dates keep slipping and trust is dropping. Covers now, next, later horizons; every item names the problem and outcome, not just the feature; show dependencies and capacity; mark confidence per item and what would change it. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath
