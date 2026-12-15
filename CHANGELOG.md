@@ -2,6 +2,10 @@
 
 All notable changes to this kit and its dedicated mirror repos are recorded here and published as GitHub Releases. Fixes land through pull requests, never silent edits.
 
+## v0.3.0 - 2026-12-16
+
+- 12 craft skills with short direct names, kit now 26: ui-states, api-contracts, auth-basics, readable-code, edit-hard, publish-checklist, test-what-matters, fast-by-default, accessible-by-default, ship-small, clean-commits, docs-people-read. Frontend, backend, syntax/code, writing, publishing, testing, performance, accessibility, product, git and docs. Each with evals and a dedicated mirror repo.
+
 ## v0.2.0 - 2026-12-16
 
 - 6 new skills, kit now 14: handover-without-loss, debug-with-evidence, fix-the-system-not-the-page, distribute-before-you-launch, content-without-repeating, backup-before-you-delete. Each with evals and a dedicated mirror repo.
