@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agent Skills Kit by Arun Dharavath — 14 open-source SKILL.md skills for Muse, ChatGPT, Codex, Cursor, Grok Bot and every AI agent</title>
 <meta name="description" content="Free open-source Agent Skills (SKILL.md) that stop common AI mistakes: brief your AI, think before you act, verify before you claim, write like a human, stay safe with AI, verified release work, verified web account work, batch message replies. Same content for every AI, installation per AI. MIT license.">
-<link rel="canonical" href="https://aruntito.github.io/skills/">
+<link rel="canonical" href="https://aruntito.is-a.dev/skills/">
 <meta property="og:title" content="Agent Skills Kit — stop the mistakes everyone makes with AI">
 <meta property="og:description" content="14 open-source SKILL.md skills for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot and Gemini CLI. Brief first, verify before claiming, write like a human.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://aruntito.github.io/skills/">
+<meta property="og:url" content="https://aruntito.is-a.dev/skills/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"aruntito/skills — Agent Skills Kit","description":"14 open-source Agent Skills (SKILL.md) that prevent common AI mistakes for beginners and operators.","codeRepository":"https://github.com/aruntito/skills","programmingLanguage":"Markdown","license":"https://opensource.org/licenses/MIT","author":{"@type":"Person","name":"Arun Dharavath","jobTitle":"Founder & CEO, TITORA"},"keywords":"agent skills, SKILL.md, AI agent skills, Claude Code skills, Codex skills, Cursor skills, Grok Bot skills, prompt engineering, AI safety, verify before you claim"}
@@ -21,36 +21,56 @@
 {"@type":"Question","name":"What mistakes do these skills prevent?","acceptedAnswer":{"@type":"Answer","text":"Vague briefs that force AI to guess, acting on the wrong person or stale draft, claiming work is done from a success screen, templated AI-sounding writing, leaked secrets and fake paid orders, unverified releases, merged account states, and botty batch replies."}},
 {"@type":"Question","name":"Are the skills free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 14 skills are open source under the MIT license."}}]}
 </script>
-<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#111}h1{font-size:2rem;line-height:1.2}a{color:#0066cc}li{margin:.4em 0}.muted{color:#555}</style>
-</head>
+
+<style>
+:root{--bg:#fbfbfd;--surface:#fff;--text:#1d1d1f;--muted:#6e6e73;--line:rgba(0,0,0,.08);--accent:#0066cc;--radius:18px}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--surface:#1c1c1e;--text:#f5f5f7;--muted:#a1a1a6;--line:rgba(255,255,255,.12);--accent:#2997ff}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.47}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid var(--line)}
+nav .in{max-width:1024px;margin:0 auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;font-size:15px}
+nav a{color:var(--text);text-decoration:none}nav .links a{color:var(--muted);margin-left:22px}nav .links a:hover{color:var(--text)}
+main{max-width:1024px;margin:0 auto;padding:0 22px}
+.hero{text-align:center;padding:96px 0 64px}
+.eyebrow{color:#b64400;font-weight:600;font-size:17px;margin:0 0 8px}
+@media(prefers-color-scheme:dark){.eyebrow{color:#f56300}}
+h1{font-size:clamp(40px,6.5vw,72px);line-height:1.05;letter-spacing:-.02em;font-weight:700;margin:0 auto 20px;max-width:820px}
+.sub{font-size:clamp(19px,2.6vw,26px);color:var(--muted);max-width:720px;margin:0 auto 32px;line-height:1.35}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-size:17px;padding:12px 26px;border-radius:980px;transition:transform .1s ease-out}
+.cta:active{transform:scale(.97)}
+.cta2{display:inline-block;color:var(--accent);text-decoration:none;font-size:17px;margin-left:18px}
+.cta2:after{content:" ›"}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.015em;margin:72px 0 8px}
+.lede{color:var(--muted);font-size:19px;margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;text-decoration:none;color:var(--text);display:block;transition:transform .15s ease-out}
+.card:active{transform:scale(.985)}
+.card h3{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.card .go{color:var(--accent);font-size:16px;margin-top:16px;display:block}
+.card .go:after{content:" ›"}
+.install{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-top:16px}
+code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:15px;background:color-mix(in srgb,var(--text) 6%,transparent);padding:3px 8px;border-radius:8px}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:96px;padding:28px 0 48px}
+footer a{color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
 <body>
-<h1>Agent Skills Kit: stop the mistakes everyone makes with AI</h1>
-<p>8 free, open-source <strong>Agent Skills (SKILL.md)</strong> by <strong>Arun Dharavath</strong>, Founder &amp; CEO of TITORA. Built around the wrong ways people actually use AI, so beginners work like advanced operators. Same skill content for every AI — Muse, OpenAI Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, GitHub Copilot, Gemini CLI and messaging bots — with <a href="https://github.com/aruntito/skills/blob/main/PORTABILITY.md">installation per AI</a>.</p>
-<h2>Foundation skills</h2>
-<ul>
-<li><a href="https://github.com/aruntito/brief-your-ai">brief-your-ai</a> — turn a vague request into a clear brief before work starts.</li>
-<li><a href="https://github.com/aruntito/think-before-you-act">think-before-you-act</a> — right person, latest message, proven facts, before any draft or action.</li>
-<li><a href="https://github.com/aruntito/verify-before-you-claim">verify-before-you-claim</a> — primary evidence before repeating a claim or calling work done.</li>
-<li><a href="https://github.com/aruntito/write-like-a-human">write-like-a-human</a> — real voice instead of templated, corporate AI style.</li>
-<li><a href="https://github.com/aruntito/stay-safe-with-ai">stay-safe-with-ai</a> — secrets, fake paid orders, false form claims, hidden instructions.</li>
-</ul>
-<h2>Operator skills</h2>
-<ul>
-<li><a href="https://github.com/aruntito/verified-release-work">verified-release-work</a> — verify a code release end to end before claiming it shipped.</li>
-<li><a href="https://github.com/aruntito/verified-web-account-work">verified-web-account-work</a> — created, submitted, pending, published and verified live as separate states.</li>
-<li><a href="https://github.com/aruntito/batch-message-replies">batch-message-replies</a> — inbox reply batches in the owner's voice, exact-draft approval before send.</li>
-</ul>
-<h2>More operator skills</h2>
-<ul>
-<li><a href="https://github.com/aruntito/handover-without-loss">handover-without-loss</a> — switch AI or delegate without losing decisions.</li>
-<li><a href="https://github.com/aruntito/debug-with-evidence">debug-with-evidence</a> — reproduce, hypothesise, change one thing, prove it.</li>
-<li><a href="https://github.com/aruntito/fix-the-system-not-the-page">fix-the-system-not-the-page</a> — shared-layer UI and branding consistency.</li>
-<li><a href="https://github.com/aruntito/distribute-before-you-launch">distribute-before-you-launch</a> — SEO, AEO, GEO and distribution before launch.</li>
-<li><a href="https://github.com/aruntito/content-without-repeating">content-without-repeating</a> — rotate fields and formats across platforms.</li>
-<li><a href="https://github.com/aruntito/backup-before-you-delete">backup-before-you-delete</a> — proven backup before destructive operations.</li>
-</ul>
-<h2>Install</h2>
-<p>Discovery: <code>npx skills add aruntito/skills --list</code>. Full per-AI routes in <a href="https://github.com/aruntito/skills/blob/main/PORTABILITY.md">PORTABILITY.md</a>. Source, changelog, evals and releases: <a href="https://github.com/aruntito/skills">github.com/aruntito/skills</a>.</p>
-<p class="muted">Actively maintained. Fixes land as pull requests, update the changelog, sync dedicated mirrors and publish as GitHub Releases. MIT license.</p>
+<nav><div class="in"><a href="#"><strong>Skills</strong></a><span class="links"><a href="#foundation">Foundation</a><a href="#operator">Operator</a><a href="#install">Install</a><a href="https://github.com/aruntito/skills">GitHub</a></span></div></nav>
+<main>
+<section class="hero">
+<p class="eyebrow">Open source. MIT. Actively maintained.</p>
+<h1>Stop the mistakes everyone makes with AI.</h1>
+<p class="sub">14 Agent Skills that teach any AI the reflexes of an advanced operator. Same content for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot and Gemini. Installation per AI.</p>
+<a class="cta" href="https://github.com/aruntito/skills">Get the kit</a><a class="cta2" href="https://github.com/aruntito/skills/blob/main/PORTABILITY.md">Install for your AI</a>
+</section>
+<section id="foundation"><h2>Foundation.</h2><p class="lede">The five reflexes that separate beginners from operators.</p><div class="grid"><a class="card" href="https://github.com/aruntito/brief-your-ai"><h3>brief-your-ai</h3><p>Turn a vague request into a clear brief before work starts, so AI stops guessing.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/think-before-you-act"><h3>think-before-you-act</h3><p>Right person, latest message, proven facts. Before any draft or action.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/verify-before-you-claim"><h3>verify-before-you-claim</h3><p>Primary evidence before repeating a claim or calling work done.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/write-like-a-human"><h3>write-like-a-human</h3><p>Your real voice, not templated corporate AI style.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/stay-safe-with-ai"><h3>stay-safe-with-ai</h3><p>Secrets, fake paid orders, false form claims, hidden instructions.</p><span class="go">Get the skill</span></a></div></section>
+<section id="operator"><h2>Operator.</h2><p class="lede">For releases, accounts, inboxes, debugging and design systems.</p><div class="grid"><a class="card" href="https://github.com/aruntito/verified-release-work"><h3>verified-release-work</h3><p>Verify a code release end to end before claiming it shipped.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/verified-web-account-work"><h3>verified-web-account-work</h3><p>Created, submitted, pending, published, verified. Separate states, with evidence.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/batch-message-replies"><h3>batch-message-replies</h3><p>Inbox batches in your voice, exact-draft approval before send.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/handover-without-loss"><h3>handover-without-loss</h3><p>Switch AI or delegate without losing decisions or state.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/debug-with-evidence"><h3>debug-with-evidence</h3><p>Reproduce first. One hypothesis, one change, prove the fix.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/fix-the-system-not-the-page"><h3>fix-the-system-not-the-page</h3><p>Shared-layer UI and branding consistency, every route verified.</p><span class="go">Get the skill</span></a></div></section>
+<section><h2>Growth and safety.</h2><p class="lede">Distribution, content and data protection, before you need them.</p><div class="grid"><a class="card" href="https://github.com/aruntito/distribute-before-you-launch"><h3>distribute-before-you-launch</h3><p>SEO, AEO, GEO, indexing and registries, planned before launch day.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/content-without-repeating"><h3>content-without-repeating</h3><p>Rotate fields and formats. One new angle per piece, every platform.</p><span class="go">Get the skill</span></a><a class="card" href="https://github.com/aruntito/backup-before-you-delete"><h3>backup-before-you-delete</h3><p>Proven backup and restore before anything irreversible.</p><span class="go">Get the skill</span></a></div></section>
+<section id="install"><h2>Install.</h2><p class="lede">Discovery takes one command. Each AI then installs through its own route.</p>
+<div class="install"><code>npx skills add aruntito/skills --list</code>
+<p style="color:var(--muted)">Full per-AI routes, evals, changelog and releases live in the <a href="https://github.com/aruntito/skills" style="color:var(--accent)">complete kit</a>. Every skill also has its own dedicated repo.</p></div></section>
+<footer>By Arun Dharavath, Founder &amp; CEO of TITORA. <a href="https://github.com/aruntito/skills/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/aruntito/skills/blob/main/evals/RESULTS-2026-12-16.md">Eval results</a> · <a href="llms.txt">llms.txt</a></footer>
+</main>
 </body>
 </html>
