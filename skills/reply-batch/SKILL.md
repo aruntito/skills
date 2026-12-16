@@ -1,6 +1,6 @@
 ---
 name: reply-batch
-description: "Draft and send batches of inbox replies in the owner's own voice, with exact-draft approval before any send. Use when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Covers . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Draft and send batches of inbox replies in the owner's own voice, with exact-draft approval before any send. Use when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Covers read every thread fully; varied human drafts; exact approval before send; verify each thread. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -133,7 +133,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 483 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 3. Description length: 575 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for reply batch: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 

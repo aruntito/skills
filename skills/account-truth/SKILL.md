@@ -1,6 +1,6 @@
 ---
 name: account-truth
-description: "Align profiles and track publishing or submission state across web platforms without overstating progress. Use for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Covers . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Align profiles and track publishing or submission state across web platforms without overstating progress. Use for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Covers state ledger per platform; evidence for every state change; never resubmit unverified work. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -129,7 +129,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 530 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 3. Description length: 620 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for account truth: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
