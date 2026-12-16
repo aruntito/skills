@@ -16,10 +16,10 @@ Names are user interface. Confusing names tax every future conversation.
 1. Product names: short, spellable, ownable, conflict-checked.
 2. Feature names describe user outcome, not internal implementation.
 3. Code names reveal intent and units.
-4. no abbreviations only you know.
+4. No abbreviations only you know.
 5. Consistent vocabulary across product, docs and support.
 6. Rename early when wrong.
-7. cost only grows.
+7. Cost only grows.
 
 ## Rules
 
@@ -40,7 +40,7 @@ Use naming when naming anything users or teammates must understand, remember or 
 
 **Who:** Anyone doing this work with an AI agent, especially when naming anything users or teammates must understand, remember or search for, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Product names: short, spellable, ownable, conflict-checked. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Product names: short, spellable, ownable, conflict-checked. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when naming anything users or teammates must understand, remember or search for. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -61,33 +61,33 @@ Read it top to bottom. Each box in naming must leave evidence the next box can t
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are naming anything users or teammates must understand, remember or search for. A careful run:
 
-1. Product names: short, spellable, ownable, conflict-checked.
-2. Feature names describe user outcome, not internal implementation.
-3. Code names reveal intent and units.
-4. no abbreviations only you know.
-5. Consistent vocabulary across product, docs and support.
-6. Rename early when wrong.
-7. cost only grows.
+1. Product names: short, spellable, ownable, conflict-checked.. Evidence noted before moving on.
+2. Feature names describe user outcome, not internal implementation.. Evidence noted before moving on.
+3. Code names reveal intent and units.. Evidence noted before moving on.
+4. No abbreviations only you know.. Evidence noted before moving on.
+5. Consistent vocabulary across product, docs and support.. Evidence noted before moving on.
+6. Rename early when wrong.. Evidence noted before moving on.
+7. Cost only grows.. Evidence noted before moving on.
 
 The output is the naming result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Clever names that need explaining are not clever.
-- Searchability is part of naming.
-- Teach the reflex: outcome names, consistent, conflict-checked.
+- Ignoring this rule: clever names that need explaining are not clever.
+- Ignoring this rule: searchability is part of naming.
+- Ignoring this rule: teach the reflex: outcome names, consistent, conflict-checked.
 
 ## Finish checklist
 
 - [ ] Product names
 - [ ] Feature names describe user outcome not in
 - [ ] Code names reveal intent and units
-- [ ] no abbreviations only you know
+- [ ] No abbreviations only you know
 - [ ] Consistent vocabulary across product docs
 - [ ] Rename early when wrong
-- [ ] cost only grows
+- [ ] Cost only grows
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -96,13 +96,13 @@ The output is the naming result plus its evidence trail: checked, changed, still
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 507 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 506 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for naming: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -127,9 +127,9 @@ You get at the end: the naming work finished, proof it was checked live, open ri
 
 ## Common mistakes
 
-- Clever names that need explaining are not clever.
-- Searchability is part of naming.
-- Teach the reflex: outcome names, consistent, conflict-checked.
+- Rushing past step 1 (product names: short, spellable, ownable, conflict-checked.) because the output already looks finished.
+- Rushing past step 2 (feature names describe user outcome, not internal implementation.) because the output already looks finished.
+- Rushing past step 3 (code names reveal intent and units.) because the output already looks finished.
 
 ## If it goes wrong
 

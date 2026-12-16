@@ -39,7 +39,7 @@ Use landing-pages when launching a product, campaign page, waitlist or pricing p
 
 **Who:** Anyone doing this work with an AI agent, especially when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Headline states outcome for a named audience; subhead explains how. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Headline states outcome for a named audience; subhead explains how. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in landing pages must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. A careful run:
 
-1. Headline states outcome for a named audience; subhead explains how.
-2. One primary action, repeated, impossible to miss on mobile.
-3. Proof near claims: real numbers, real users, real screenshots, or no claim.
-4. Remove navigation and distractions that leak the one action.
-5. Answer top objections on the page: price, effort, risk, alternatives.
-6. Test one change at a time against conversion, not opinions.
+1. Headline states outcome for a named audience; subhead explains how.. Evidence noted before moving on.
+2. One primary action, repeated, impossible to miss on mobile.. Evidence noted before moving on.
+3. Proof near claims: real numbers, real users, real screenshots, or no claim.. Evidence noted before moving on.
+4. Remove navigation and distractions that leak the one action.. Evidence noted before moving on.
+5. Answer top objections on the page: price, effort, risk, alternatives.. Evidence noted before moving on.
+6. Test one change at a time against conversion, not opinions.. Evidence noted before moving on.
 
-The output is the landing pages result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the landing-pages result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Fake urgency and fake proof convert once and poison the brand.
-- If visitors cannot say what it is in five seconds, rewrite the headline.
-- Teach the reflex: outcome headline, one action, honest proof.
+- Ignoring this rule: fake urgency and fake proof convert once and poison the brand.
+- Ignoring this rule: if visitors cannot say what it is in five seconds, rewrite the headline.
+- Ignoring this rule: teach the reflex: outcome headline, one action, honest proof.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the landing pages result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 557 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 556 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for landing pages: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the landing pages work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Fake urgency and fake proof convert once and poison the brand.
-- If visitors cannot say what it is in five seconds, rewrite the headline.
-- Teach the reflex: outcome headline, one action, honest proof.
+- Rushing past step 1 (headline states outcome for a named audience; subhead explains how.) because the output already looks finished.
+- Rushing past step 2 (one primary action, repeated, impossible to miss on mobile.) because the output already looks finished.
+- Rushing past step 3 (proof near claims: real numbers, real users, real screenshots, or no claim.) because the output already looks finished.
 
 ## If it goes wrong
 

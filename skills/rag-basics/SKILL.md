@@ -39,7 +39,7 @@ Use rag-basics when adding chat over documents, support bots, search answers or 
 
 **Who:** Anyone doing this work with an AI agent, especially when adding chat over documents, support bots, search answers or evaluating RAG quality, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Chunk by meaning, keep source metadata, test retrieval separately from answers. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Chunk by meaning, keep source metadata, test retrieval separately from answers. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding chat over documents, support bots, search answers or evaluating RAG quality. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in rag basics must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding chat over documents, support bots, search answers or evaluating RAG quality. A careful run:
 
-1. Chunk by meaning, keep source metadata, test retrieval separately from answers.
-2. Retrieve more, rerank, then generate with citations to retrieved passages.
-3. Answer only from sources; say not found instead of inventing.
-4. Evaluate with real questions: recall of right passage, answer faithfulness.
-5. Refresh index on source change; stale retrieval is confident wrongness.
-6. Log questions with no good retrieval; they are your content roadmap.
+1. Chunk by meaning, keep source metadata, test retrieval separately from answers.. Evidence noted before moving on.
+2. Retrieve more, rerank, then generate with citations to retrieved passages.. Evidence noted before moving on.
+3. Answer only from sources; say not found instead of inventing.. Evidence noted before moving on.
+4. Evaluate with real questions: recall of right passage, answer faithfulness.. Evidence noted before moving on.
+5. Refresh index on source change; stale retrieval is confident wrongness.. Evidence noted before moving on.
+6. Log questions with no good retrieval; they are your content roadmap.. Evidence noted before moving on.
 
-The output is the rag basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the rag-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A bigger model cannot cite documents it never retrieved.
-- No citation, no trust, especially for support and legal content.
-- Teach the reflex: retrieval first, citations always, eval both.
+- Ignoring this rule: a bigger model cannot cite documents it never retrieved.
+- Ignoring this rule: no citation, no trust, especially for support and legal content.
+- Ignoring this rule: teach the reflex: retrieval first, citations always, eval both.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the rag basics result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 576 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 575 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for rag basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the rag basics work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- A bigger model cannot cite documents it never retrieved.
-- No citation, no trust, especially for support and legal content.
-- Teach the reflex: retrieval first, citations always, eval both.
+- Rushing past step 1 (chunk by meaning, keep source metadata, test retrieval separately from answers.) because the output already looks finished.
+- Rushing past step 2 (retrieve more, rerank, then generate with citations to retrieved passages.) because the output already looks finished.
+- Rushing past step 3 (answer only from sources; say not found instead of inventing.) because the output already looks finished.
 
 ## If it goes wrong
 

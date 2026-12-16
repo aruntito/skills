@@ -38,7 +38,7 @@ Use queues-jobs when adding async processing, emails, webhooks, retries or sched
 
 **Who:** Anyone doing this work with an AI agent, especially when adding async processing, emails, webhooks, retries or scheduled tasks, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 10 method steps below in order, starting with: Jobs idempotent: running twice causes no double charge or double email. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 5 method steps below in order, starting with: Jobs idempotent: running twice causes no double charge or double email. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding async processing, emails, webhooks, retries or scheduled tasks. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -59,21 +59,21 @@ Read it top to bottom. Each box in queues jobs must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding async processing, emails, webhooks, retries or scheduled tasks. A careful run:
 
-1. Jobs idempotent: running twice causes no double charge or double email.
-2. Retries with backoff and a dead-letter queue someone actually checks.
-3. Payloads carry IDs, not stale copies of data.
-4. Timeouts and concurrency limits per job type.
-5. Dashboard: queue depth, failures, oldest job age, alerted.
+1. Jobs idempotent: running twice causes no double charge or double email.. Evidence noted before moving on.
+2. Retries with backoff and a dead-letter queue someone actually checks.. Evidence noted before moving on.
+3. Payloads carry IDs, not stale copies of data.. Evidence noted before moving on.
+4. Timeouts and concurrency limits per job type.. Evidence noted before moving on.
+5. Dashboard: queue depth, failures, oldest job age, alerted.. Evidence noted before moving on.
 
-The output is the queues jobs result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the queues-jobs result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Fire-and-forget is lose-and-apologise.
-- Every job needs an owner and a failure path.
-- Teach the reflex: idempotent, retry bounded, dead-letter watched.
+- Ignoring this rule: fire-and-forget is lose-and-apologise.
+- Ignoring this rule: every job needs an owner and a failure path.
+- Ignoring this rule: teach the reflex: idempotent, retry bounded, dead-letter watched.
 
 ## Finish checklist
 
@@ -90,13 +90,13 @@ The output is the queues jobs result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 10. Skipping one is a named decision, not a shortcut.
+- Method steps: 5. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 13. Description length: 535 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 534 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for queues jobs: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -121,9 +121,9 @@ You get at the end: the queues jobs work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Fire-and-forget is lose-and-apologise.
-- Every job needs an owner and a failure path.
-- Teach the reflex: idempotent, retry bounded, dead-letter watched.
+- Rushing past step 1 (jobs idempotent: running twice causes no double charge or double email.) because the output already looks finished.
+- Rushing past step 2 (retries with backoff and a dead-letter queue someone actually checks.) because the output already looks finished.
+- Rushing past step 3 (payloads carry IDs, not stale copies of data.) because the output already looks finished.
 
 ## If it goes wrong
 

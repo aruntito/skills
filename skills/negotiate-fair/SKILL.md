@@ -39,7 +39,7 @@ Use negotiate-fair when pricing work, offers, partnerships, refunds or any agree
 
 **Who:** Anyone doing this work with an AI agent, especially when pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Know your walk-away point and alternative before the conversation. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Know your walk-away point and alternative before the conversation. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in negotiate fair must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result. A careful run:
 
-1. Know your walk-away point and alternative before the conversation.
-2. Trade, never concede free: every move exchanges value.
-3. Ask why behind positions; interests unlock options positions hide.
-4. Put numbers and terms in writing the same day; memory negotiates later.
-5. Silence after your number is a tool; do not bid against yourself.
-6. Never lie about alternatives, deadlines or other offers.
+1. Know your walk-away point and alternative before the conversation.. Evidence noted before moving on.
+2. Trade, never concede free: every move exchanges value.. Evidence noted before moving on.
+3. Ask why behind positions; interests unlock options positions hide.. Evidence noted before moving on.
+4. Put numbers and terms in writing the same day; memory negotiates later.. Evidence noted before moving on.
+5. Silence after your number is a tool; do not bid against yourself.. Evidence noted before moving on.
+6. Never lie about alternatives, deadlines or other offers.. Evidence noted before moving on.
 
-The output is the negotiate fair result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the negotiate-fair result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A deal that humiliates one side gets renegotiated by behaviour.
-- Get it in writing while goodwill is warm.
-- Teach the reflex: alternative known, trade value, write it down.
+- Ignoring this rule: a deal that humiliates one side gets renegotiated by behaviour.
+- Ignoring this rule: get it in writing while goodwill is warm.
+- Ignoring this rule: teach the reflex: alternative known, trade value, write it down.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the negotiate fair result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 557 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 556 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for negotiate fair: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the negotiate fair work finished, proof it was checked live,
 
 ## Common mistakes
 
-- A deal that humiliates one side gets renegotiated by behaviour.
-- Get it in writing while goodwill is warm.
-- Teach the reflex: alternative known, trade value, write it down.
+- Rushing past step 1 (know your walk-away point and alternative before the conversation.) because the output already looks finished.
+- Rushing past step 2 (trade, never concede free: every move exchanges value.) because the output already looks finished.
+- Rushing past step 3 (ask why behind positions; interests unlock options positions hide.) because the output already looks finished.
 
 ## If it goes wrong
 

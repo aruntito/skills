@@ -39,7 +39,7 @@ Use honest-charts when visualising data, building reports, or when a chart looks
 
 **Who:** Anyone doing this work with an AI agent, especially when visualising data, building reports, or when a chart looks impressive but misleads, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Start bar charts at zero; if you truncate, say so loudly. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Start bar charts at zero; if you truncate, say so loudly. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when visualising data, building reports, or when a chart looks impressive but misleads. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in honest charts must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are visualising data, building reports, or when a chart looks impressive but misleads. A careful run:
 
-1. Start bar charts at zero; if you truncate, say so loudly.
-2. Label axes with units, source and date range on the chart itself.
-3. One message per chart; title states the takeaway, not the topic.
-4. Colour means something consistent; never rainbow for decoration.
-5. Show uncertainty and sample size where decisions depend on them.
-6. Sort, group and annotate the point that matters instead of decorating all of them.
+1. Start bar charts at zero; if you truncate, say so loudly.. Evidence noted before moving on.
+2. Label axes with units, source and date range on the chart itself.. Evidence noted before moving on.
+3. One message per chart; title states the takeaway, not the topic.. Evidence noted before moving on.
+4. Colour means something consistent; never rainbow for decoration.. Evidence noted before moving on.
+5. Show uncertainty and sample size where decisions depend on them.. Evidence noted before moving on.
+6. Sort, group and annotate the point that matters instead of decorating all of them.. Evidence noted before moving on.
 
-The output is the honest charts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the honest-charts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- If removing the chart loses nothing, the table was better.
-- Cherry-picked ranges are lying with true numbers.
-- Teach the reflex: honest scale, labelled source, one message.
+- Ignoring this rule: if removing the chart loses nothing, the table was better.
+- Ignoring this rule: cherry-picked ranges are lying with true numbers.
+- Ignoring this rule: teach the reflex: honest scale, labelled source, one message.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the honest charts result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 517 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 516 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for honest charts: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the honest charts work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- If removing the chart loses nothing, the table was better.
-- Cherry-picked ranges are lying with true numbers.
-- Teach the reflex: honest scale, labelled source, one message.
+- Rushing past step 1 (start bar charts at zero; if you truncate, say so loudly.) because the output already looks finished.
+- Rushing past step 2 (label axes with units, source and date range on the chart itself.) because the output already looks finished.
+- Rushing past step 3 (one message per chart; title states the takeaway, not the topic.) because the output already looks finished.
 
 ## If it goes wrong
 

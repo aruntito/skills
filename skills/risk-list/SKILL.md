@@ -39,7 +39,7 @@ Use risk-list when planning launches, migrations, partnerships or anything where
 
 **Who:** Anyone doing this work with an AI agent, especially when planning launches, migrations, partnerships or anything where one failure can sink the outcome, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: List risks as cause, event, impact: if X happens, Y breaks, costing Z. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: List risks as cause, event, impact: if X happens, Y breaks, costing Z. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when planning launches, migrations, partnerships or anything where one failure can sink the outcome. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in risk list must leave evidence the next box ca
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are planning launches, migrations, partnerships or anything where one failure can sink the outcome. A careful run:
 
-1. List risks as cause, event, impact: if X happens, Y breaks, costing Z.
-2. Score likelihood and impact; own the top five with named mitigations.
-3. For each top risk: prevention, detection signal, and response if it lands.
-4. Review weekly; risks expire, grow and change owners.
-5. Include people and vendor risks, not only technical ones.
-6. Accept some risks in writing; unowned acceptance is just hope.
+1. List risks as cause, event, impact: if X happens, Y breaks, costing Z.. Evidence noted before moving on.
+2. Score likelihood and impact; own the top five with named mitigations.. Evidence noted before moving on.
+3. For each top risk: prevention, detection signal, and response if it lands.. Evidence noted before moving on.
+4. Review weekly; risks expire, grow and change owners.. Evidence noted before moving on.
+5. Include people and vendor risks, not only technical ones.. Evidence noted before moving on.
+6. Accept some risks in writing; unowned acceptance is just hope.. Evidence noted before moving on.
 
-The output is the risk list result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the risk-list result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A risk with no owner and no signal is a surprise scheduled.
-- Mitigation cheaper than the incident is the whole point.
-- Teach the reflex: named, scored, owned, signalled.
+- Ignoring this rule: a risk with no owner and no signal is a surprise scheduled.
+- Ignoring this rule: mitigation cheaper than the incident is the whole point.
+- Ignoring this rule: teach the reflex: named, scored, owned, signalled.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the risk list result plus its evidence trail: checked, changed, st
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 473 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 472 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for risk list: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the risk list work finished, proof it was checked live, open
 
 ## Common mistakes
 
-- A risk with no owner and no signal is a surprise scheduled.
-- Mitigation cheaper than the incident is the whole point.
-- Teach the reflex: named, scored, owned, signalled.
+- Rushing past step 1 (list risks as cause, event, impact: if X happens, Y breaks, costing Z.) because the output already looks finished.
+- Rushing past step 2 (score likelihood and impact; own the top five with named mitigations.) because the output already looks finished.
+- Rushing past step 3 (for each top risk: prevention, detection signal, and response if it lands.) because the output already looks finished.
 
 ## If it goes wrong
 

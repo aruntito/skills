@@ -39,7 +39,7 @@ Use cashflow-first when planning spending, hiring, inventory, ads, or when reven
 
 **Who:** Anyone doing this work with an AI agent, especially when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Know runway in weeks at current burn; update it monthly. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Know runway in weeks at current burn; update it monthly. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in cashflow first must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. A careful run:
 
-1. Know runway in weeks at current burn; update it monthly.
-2. Separate business and personal money completely, from day one.
-3. Collect faster than you pay where honestly possible; deposits for custom work.
-4. Fixed costs are commitments; keep them low until revenue is boringly reliable.
-5. Every spend names its expected return and review date.
-6. Keep a tax and emergency reserve untouched by growth plans.
+1. Know runway in weeks at current burn; update it monthly.. Evidence noted before moving on.
+2. Separate business and personal money completely, from day one.. Evidence noted before moving on.
+3. Collect faster than you pay where honestly possible; deposits for custom work.. Evidence noted before moving on.
+4. Fixed costs are commitments; keep them low until revenue is boringly reliable.. Evidence noted before moving on.
+5. Every spend names its expected return and review date.. Evidence noted before moving on.
+6. Keep a tax and emergency reserve untouched by growth plans.. Evidence noted before moving on.
 
-The output is the cashflow first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the cashflow-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Revenue growth with shrinking cash is a warning, not a win.
-- Never spend money that is collected but not yet earned.
-- Teach the reflex: runway known, reserves untouched.
+- Ignoring this rule: revenue growth with shrinking cash is a warning, not a win.
+- Ignoring this rule: never spend money that is collected but not yet earned.
+- Ignoring this rule: teach the reflex: runway known, reserves untouched.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the cashflow first result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 565 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 564 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for cashflow first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the cashflow first work finished, proof it was checked live,
 
 ## Common mistakes
 
-- Revenue growth with shrinking cash is a warning, not a win.
-- Never spend money that is collected but not yet earned.
-- Teach the reflex: runway known, reserves untouched.
+- Rushing past step 1 (know runway in weeks at current burn; update it monthly.) because the output already looks finished.
+- Rushing past step 2 (separate business and personal money completely, from day one.) because the output already looks finished.
+- Rushing past step 3 (collect faster than you pay where honestly possible; deposits for custom work.) because the output already looks finished.
 
 ## If it goes wrong
 

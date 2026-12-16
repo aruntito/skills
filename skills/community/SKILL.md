@@ -39,7 +39,7 @@ Use community when launching Discord, forum, group or audience community, or whe
 
 **Who:** Anyone doing this work with an AI agent, especially when launching Discord, forum, group or audience community, or when members join and never speak, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Start with a clear who and why; niche beats broad at the beginning. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Start with a clear who and why; niche beats broad at the beginning. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when launching Discord, forum, group or audience community, or when members join and never speak. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in community must leave evidence the next box ca
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are launching Discord, forum, group or audience community, or when members join and never speak. A careful run:
 
-1. Start with a clear who and why; niche beats broad at the beginning.
-2. Seed conversations yourself; empty rooms stay empty.
-3. Recognise contributors publicly; status is the currency.
-4. Rules few, enforced consistently, spam removed fast.
-5. Rituals: weekly thread, showcase, office hours people can predict.
-6. Measure active contributors, not total members.
+1. Start with a clear who and why; niche beats broad at the beginning.. Evidence noted before moving on.
+2. Seed conversations yourself; empty rooms stay empty.. Evidence noted before moving on.
+3. Recognise contributors publicly; status is the currency.. Evidence noted before moving on.
+4. Rules few, enforced consistently, spam removed fast.. Evidence noted before moving on.
+5. Rituals: weekly thread, showcase, office hours people can predict.. Evidence noted before moving on.
+6. Measure active contributors, not total members.. Evidence noted before moving on.
 
 The output is the community result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A community is a product with people as the feature; it needs tending daily.
-- Growth hacks fill rooms with people who never return.
-- Teach the reflex: niche, rituals, recognition, moderation.
+- Ignoring this rule: a community is a product with people as the feature; it needs tending daily.
+- Ignoring this rule: growth hacks fill rooms with people who never return.
+- Ignoring this rule: teach the reflex: niche, rituals, recognition, moderation.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the community result plus its evidence trail: checked, changed, st
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 502 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 501 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for community: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the community work finished, proof it was checked live, open
 
 ## Common mistakes
 
-- A community is a product with people as the feature; it needs tending daily.
-- Growth hacks fill rooms with people who never return.
-- Teach the reflex: niche, rituals, recognition, moderation.
+- Rushing past step 1 (start with a clear who and why; niche beats broad at the beginning.) because the output already looks finished.
+- Rushing past step 2 (seed conversations yourself; empty rooms stay empty.) because the output already looks finished.
+- Rushing past step 3 (recognise contributors publicly; status is the currency.) because the output already looks finished.
 
 ## If it goes wrong
 

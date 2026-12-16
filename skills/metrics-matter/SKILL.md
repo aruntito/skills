@@ -39,7 +39,7 @@ Use metrics-matter when building dashboards, reporting growth, setting goals or 
 
 **Who:** Anyone doing this work with an AI agent, especially when building dashboards, reporting growth, setting goals or deciding from data, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Every metric answers a decision: if it moves, what do we do differently?. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Every metric answers a decision: if it moves, what do we do differently?. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when building dashboards, reporting growth, setting goals or deciding from data. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in metrics matter must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are building dashboards, reporting growth, setting goals or deciding from data. A careful run:
 
-1. Every metric answers a decision: if it moves, what do we do differently?
-2. Pair growth with quality: signups with activation, revenue with refunds, traffic with conversion.
-3. Rates over raw counts, cohorts over totals, trends over single days.
-4. Define each metric in writing; same name, same formula, everywhere.
-5. Segment before concluding; averages hide the group that is failing.
-6. Report the bad number in the same size as the good one.
+1. Every metric answers a decision: if it moves, what do we do differently?. Evidence noted before moving on.
+2. Pair growth with quality: signups with activation, revenue with refunds, traffic with conversion.. Evidence noted before moving on.
+3. Rates over raw counts, cohorts over totals, trends over single days.. Evidence noted before moving on.
+4. Define each metric in writing; same name, same formula, everywhere.. Evidence noted before moving on.
+5. Segment before concluding; averages hide the group that is failing.. Evidence noted before moving on.
+6. Report the bad number in the same size as the good one.. Evidence noted before moving on.
 
-The output is the metrics matter result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the metrics-matter result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- If a metric cannot embarrass you, it is decoration.
-- Never invent or round-trip numbers you cannot source.
-- Teach the reflex: decision first, metric second.
+- Ignoring this rule: if a metric cannot embarrass you, it is decoration.
+- Ignoring this rule: never invent or round-trip numbers you cannot source.
+- Ignoring this rule: teach the reflex: decision first, metric second.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the metrics matter result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 532 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 531 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for metrics matter: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the metrics matter work finished, proof it was checked live,
 
 ## Common mistakes
 
-- If a metric cannot embarrass you, it is decoration.
-- Never invent or round-trip numbers you cannot source.
-- Teach the reflex: decision first, metric second.
+- Rushing past step 1 (every metric answers a decision: if it moves, what do we do differently?) because the output already looks finished.
+- Rushing past step 2 (pair growth with quality: signups with activation, revenue with refunds, traffic with conversion.) because the output already looks finished.
+- Rushing past step 3 (rates over raw counts, cohorts over totals, trends over single days.) because the output already looks finished.
 
 ## If it goes wrong
 

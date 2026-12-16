@@ -39,7 +39,7 @@ Use feedback-lands when reviewing work, managing, mentoring, or when feedback ke
 
 **Who:** Anyone doing this work with an AI agent, especially when reviewing work, managing, mentoring, or when feedback keeps causing defensiveness, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Specific observation, impact, then request: what happened, why it matters, what to change. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Specific observation, impact, then request: what happened, why it matters, what to change. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when reviewing work, managing, mentoring, or when feedback keeps causing defensiveness. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in feedback lands must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are reviewing work, managing, mentoring, or when feedback keeps causing defensiveness. A careful run:
 
-1. Specific observation, impact, then request: what happened, why it matters, what to change.
-2. Timely and private for correction; public for credit.
-3. Ask for their view first; context changes conclusions.
-4. One or two points per conversation; a list of ten is a verdict.
-5. Receiving: listen fully, clarify, thank, decide later what to act on.
-6. Follow up on agreed changes; feedback without follow-up is commentary.
+1. Specific observation, impact, then request: what happened, why it matters, what to change.. Evidence noted before moving on.
+2. Timely and private for correction; public for credit.. Evidence noted before moving on.
+3. Ask for their view first; context changes conclusions.. Evidence noted before moving on.
+4. One or two points per conversation; a list of ten is a verdict.. Evidence noted before moving on.
+5. Receiving: listen fully, clarify, thank, decide later what to act on.. Evidence noted before moving on.
+6. Follow up on agreed changes; feedback without follow-up is commentary.. Evidence noted before moving on.
 
-The output is the feedback lands result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the feedback-lands result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Vague praise and vague criticism teach nothing.
-- Never deliver feedback angry; schedule it calm.
-- Teach the reflex: observation, impact, request, follow up.
+- Ignoring this rule: vague praise and vague criticism teach nothing.
+- Ignoring this rule: never deliver feedback angry; schedule it calm.
+- Ignoring this rule: teach the reflex: observation, impact, request, follow up.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the feedback lands result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 522 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 521 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for feedback lands: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the feedback lands work finished, proof it was checked live,
 
 ## Common mistakes
 
-- Vague praise and vague criticism teach nothing.
-- Never deliver feedback angry; schedule it calm.
-- Teach the reflex: observation, impact, request, follow up.
+- Rushing past step 1 (specific observation, impact, then request: what happened, why it matters, what to change.) because the output already looks finished.
+- Rushing past step 2 (timely and private for correction; public for credit.) because the output already looks finished.
+- Rushing past step 3 (ask for their view first; context changes conclusions.) because the output already looks finished.
 
 ## If it goes wrong
 

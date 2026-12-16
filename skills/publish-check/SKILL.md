@@ -39,7 +39,7 @@ Use publish-check when before hitting publish on any platform, scheduling conten
 
 **Who:** Anyone doing this work with an AI agent, especially when before hitting publish on any platform, scheduling content, or releasing a page, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Facts checked:** names, numbers, dates, links clicked and working. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Facts checked:** names, numbers, dates, links clicked and working. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when before hitting publish on any platform, scheduling content, or releasing a page. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in publish check must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are before hitting publish on any platform, scheduling content, or releasing a page. A careful run:
 
-1. **Facts checked:** names, numbers, dates, links clicked and working.
-2. Title and first line carry the point; preview image and description set deliberately.
-3. Platform-unique version, correct account, correct audience, correct time zone.
-4. Alt text, captions and accessibility basics in place.
-5. Canonical URL set when cross-posting; original home gets the credit.
-6. Scheduled is not published. Verify live after the scheduled time and keep the URL.
+1. **Facts checked:** names, numbers, dates, links clicked and working.. Evidence noted before moving on.
+2. Title and first line carry the point; preview image and description set deliberately.. Evidence noted before moving on.
+3. Platform-unique version, correct account, correct audience, correct time zone.. Evidence noted before moving on.
+4. Alt text, captions and accessibility basics in place.. Evidence noted before moving on.
+5. Canonical URL set when cross-posting; original home gets the credit.. Evidence noted before moving on.
+6. Scheduled is not published. Verify live after the scheduled time and keep the URL.. Evidence noted before moving on.
 
-The output is the publish check result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the publish-check result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Read the final version in the platform preview, not your draft tool.
-- One last check for private details that should never have been public.
-- Teach the reflex: preview, verify live, keep the URL.
+- Ignoring this rule: read the final version in the platform preview, not your draft tool.
+- Ignoring this rule: one last check for private details that should never have been public.
+- Ignoring this rule: teach the reflex: preview, verify live, keep the URL.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the publish check result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 548 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 547 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for publish check: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the publish check work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Read the final version in the platform preview, not your draft tool.
-- One last check for private details that should never have been public.
-- Teach the reflex: preview, verify live, keep the URL.
+- Rushing past step 1 (**Facts checked:** names, numbers, dates, links clicked and working.) because the output already looks finished.
+- Rushing past step 2 (title and first line carry the point; preview image and description set deliberately.) because the output already looks finished.
+- Rushing past step 3 (platform-unique version, correct account, correct audience, correct time zone.) because the output already looks finished.
 
 ## If it goes wrong
 

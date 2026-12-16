@@ -39,7 +39,7 @@ Use rate-limits when endpoints, forms, login, OTP or APIs are being hammered, sc
 
 **Who:** Anyone doing this work with an AI agent, especially when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Limit by account, IP and action; login, OTP and password reset get the strictest budgets. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Limit by account, IP and action; login, OTP and password reset get the strictest budgets. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in rate limits must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. A careful run:
 
-1. Limit by account, IP and action; login, OTP and password reset get the strictest budgets.
-2. Slow down before blocking: progressive delays beat hard bans for real users.
-3. CAPTCHA or proof-of-work only where abuse is proven; friction costs real users too.
-4. Watch for distributed patterns; per-IP limits alone miss botnets.
-5. Alert on limit hits; abuse spikes are signal, not noise.
-6. Make limits configurable; attacks change faster than deploys.
+1. Limit by account, IP and action; login, OTP and password reset get the strictest budgets.. Evidence noted before moving on.
+2. Slow down before blocking: progressive delays beat hard bans for real users.. Evidence noted before moving on.
+3. CAPTCHA or proof-of-work only where abuse is proven; friction costs real users too.. Evidence noted before moving on.
+4. Watch for distributed patterns; per-IP limits alone miss botnets.. Evidence noted before moving on.
+5. Alert on limit hits; abuse spikes are signal, not noise.. Evidence noted before moving on.
+6. Make limits configurable; attacks change faster than deploys.. Evidence noted before moving on.
 
-The output is the rate limits result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the rate-limits result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Rate limits protect money and reputation, not just servers.
-- Never let retry logic amplify an attack into a self-DoS.
-- Teach the reflex: budget every public action, alert on hits.
+- Ignoring this rule: rate limits protect money and reputation, not just servers.
+- Ignoring this rule: never let retry logic amplify an attack into a self-DoS.
+- Ignoring this rule: teach the reflex: budget every public action, alert on hits.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the rate limits result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 514 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 513 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for rate limits: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the rate limits work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Rate limits protect money and reputation, not just servers.
-- Never let retry logic amplify an attack into a self-DoS.
-- Teach the reflex: budget every public action, alert on hits.
+- Rushing past step 1 (limit by account, IP and action; login, OTP and password reset get the strictest budgets.) because the output already looks finished.
+- Rushing past step 2 (slow down before blocking: progressive delays beat hard bans for real users.) because the output already looks finished.
+- Rushing past step 3 (cAPTCHA or proof-of-work only where abuse is proven; friction costs real users too.) because the output already looks finished.
 
 ## If it goes wrong
 

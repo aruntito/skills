@@ -39,7 +39,7 @@ Use a11y-default when creating UI, forms, content or documents, checking contras
 
 **Who:** Anyone doing this work with an AI agent, especially when creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Semantic HTML first:** buttons are buttons, links are links, headings in order. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Semantic HTML first:** buttons are buttons, links are links, headings in order. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in a11y default must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. A careful run:
 
-1. **Semantic HTML first:** buttons are buttons, links are links, headings in order.
-2. Every input has a visible label; errors are text, not colour alone.
-3. Contrast passes WCAG AA; focus is visible and order makes sense.
-4. **Full keyboard path:** everything reachable, operable and escapable without a mouse.
-5. Alt text describes purpose; decorative images are marked decorative.
-6. Touch targets at least 44px; text survives 200 percent zoom.
+1. **Semantic HTML first:** buttons are buttons, links are links, headings in order.. Evidence noted before moving on.
+2. Every input has a visible label; errors are text, not colour alone.. Evidence noted before moving on.
+3. Contrast passes WCAG AA; focus is visible and order makes sense.. Evidence noted before moving on.
+4. **Full keyboard path:** everything reachable, operable and escapable without a mouse.. Evidence noted before moving on.
+5. Alt text describes purpose; decorative images are marked decorative.. Evidence noted before moving on.
+6. Touch targets at least 44px; text survives 200 percent zoom.. Evidence noted before moving on.
 
-The output is the a11y default result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the a11y-default result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Test with keyboard only and a screen reader pass before calling UI done.
-- Accessibility and SEO read the same structure; both win.
-- Teach the reflex: semantics, labels, contrast, keyboard.
+- Ignoring this rule: test with keyboard only and a screen reader pass before calling UI done.
+- Ignoring this rule: accessibility and SEO read the same structure; both win.
+- Ignoring this rule: teach the reflex: semantics, labels, contrast, keyboard.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the a11y default result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 482 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 481 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for a11y default: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the a11y default work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Test with keyboard only and a screen reader pass before calling UI done.
-- Accessibility and SEO read the same structure; both win.
-- Teach the reflex: semantics, labels, contrast, keyboard.
+- Rushing past step 1 (**Semantic HTML first:** buttons are buttons, links are links, headings in order.) because the output already looks finished.
+- Rushing past step 2 (every input has a visible label; errors are text, not colour alone.) because the output already looks finished.
+- Rushing past step 3 (contrast passes WCAG AA; focus is visible and order makes sense.) because the output already looks finished.
 
 ## If it goes wrong
 

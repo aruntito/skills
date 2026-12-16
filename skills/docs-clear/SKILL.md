@@ -39,7 +39,7 @@ Use docs-clear when for READMEs, guides, help pages, API docs and internal runbo
 
 **Who:** Anyone doing this work with an AI agent, especially when for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **First screen answers:** what is this, who is it for, how do I start in one command. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **First screen answers:** what is this, who is it for, how do I start in one command. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in docs clear must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. A careful run:
 
-1. **First screen answers:** what is this, who is it for, how do I start in one command.
-2. Examples before explanations; working code people can copy and run.
-3. Headings are questions or tasks, not internal team names.
-4. Date or version anything that can go stale; delete what is wrong.
-5. One canonical home per topic, linked from everywhere else.
-6. Test docs by following them literally on a clean setup.
+1. **First screen answers:** what is this, who is it for, how do I start in one command.. Evidence noted before moving on.
+2. Examples before explanations; working code people can copy and run.. Evidence noted before moving on.
+3. Headings are questions or tasks, not internal team names.. Evidence noted before moving on.
+4. Date or version anything that can go stale; delete what is wrong.. Evidence noted before moving on.
+5. One canonical home per topic, linked from everywhere else.. Evidence noted before moving on.
+6. Test docs by following them literally on a clean setup.. Evidence noted before moving on.
 
-The output is the docs clear result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the docs-clear result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- If setup takes more than five minutes from the README, the README is the bug.
-- Write for the reader's next action, not your architecture.
-- Teach the reflex: start fast, examples first, tested literally.
+- Ignoring this rule: if setup takes more than five minutes from the README, the README is the bug.
+- Ignoring this rule: write for the reader's next action, not your architecture.
+- Ignoring this rule: teach the reflex: start fast, examples first, tested literally.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the docs clear result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 511 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 510 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for docs clear: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the docs clear work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- If setup takes more than five minutes from the README, the README is the bug.
-- Write for the reader's next action, not your architecture.
-- Teach the reflex: start fast, examples first, tested literally.
+- Rushing past step 1 (**First screen answers:** what is this, who is it for, how do I start in one command.) because the output already looks finished.
+- Rushing past step 2 (examples before explanations; working code people can copy and run.) because the output already looks finished.
+- Rushing past step 3 (headings are questions or tasks, not internal team names.) because the output already looks finished.
 
 ## If it goes wrong
 

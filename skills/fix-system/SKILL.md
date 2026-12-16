@@ -43,7 +43,7 @@ Use fix-system when pages look inconsistent, theme or branding differs across sc
 
 **Who:** Anyone doing this work with an AI agent, especially when pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Name the system:** design tokens, shared layout, components, theme state, brand assets. One source for each. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Name the system:** design tokens, shared layout, components, theme state, brand assets. One source for each. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -64,22 +64,22 @@ Read it top to bottom. Each box in fix system must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages. A careful run:
 
-1. **Name the system:** design tokens, shared layout, components, theme state, brand assets. One source for each.
-2. **Audit every surface:** all routes, desktop and mobile, signed in and out, light and dark. List each inconsistency with its route; do not sample three pages and declare consistency.
-3. **Fix in the shared layer:** token, component or layout change that fixes every page at once. Page-level overrides are a smell; justify each one or remove it.
-4. **Never substitute brand assets.** Use the owner's designed logo, icons and fonts as provided. A redrawn approximation is a regression, not a fix.
-5. **Make it configurable:** business-facing values (name, links, prices, toggles) come from settings, not hardcoded strings scattered across pages.
-6. **Verify rendered, everywhere:** re-audit the same route list after the fix and report any route still differing by name.
+1. **Name the system:** design tokens, shared layout, components, theme state, brand assets. One source for each.. Evidence noted before moving on.
+2. **Audit every surface:** all routes, desktop and mobile, signed in and out, light and dark. List each inconsistency with its route; do not sample three pages and declare consistency.. Evidence noted before moving on.
+3. **Fix in the shared layer:** token, component or layout change that fixes every page at once. Page-level overrides are a smell; justify each one or remove it.. Evidence noted before moving on.
+4. **Never substitute brand assets.** Use the owner's designed logo, icons and fonts as provided. A redrawn approximation is a regression, not a fix.. Evidence noted before moving on.
+5. **Make it configurable:** business-facing values (name, links, prices, toggles) come from settings, not hardcoded strings scattered across pages.. Evidence noted before moving on.
+6. **Verify rendered, everywhere:** re-audit the same route list after the fix and report any route still differing by name.. Evidence noted before moving on.
 
-The output is the fix system result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the fix-system result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Consistency is proven by the full route list, not by the pages you happened to open.
-- If two pages disagree, the shared layer is wrong until proven otherwise.
-- Teach the reflex in one line: one system, every surface, verified rendered.
+- Ignoring this rule: consistency is proven by the full route list, not by the pages you happened to open.
+- Ignoring this rule: if two pages disagree, the shared layer is wrong until proven otherwise.
+- Ignoring this rule: teach the reflex in one line: one system, every surface, verified rendered.
 
 ## Finish checklist
 
@@ -97,13 +97,13 @@ The output is the fix system result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 597 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 596 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for fix system: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -128,9 +128,9 @@ You get at the end: the fix system work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- Consistency is proven by the full route list, not by the pages you happened to open.
-- If two pages disagree, the shared layer is wrong until proven otherwise.
-- Teach the reflex in one line: one system, every surface, verified rendered.
+- Rushing past step 1 (**Name the system:** design tokens, shared layout, components, theme state, brand assets. One source for each.) because the output already looks finished.
+- Rushing past step 2 (**Audit every surface:** all routes, desktop and mobile, signed in and out, light and dark. List each inconsistency with its route; do not sample three pages and declare consistency.) because the output already looks finished.
+- Rushing past step 3 (**Fix in the shared layer:** token, component or layout change that fixes every page at once. Page-level overrides are a smell; justify each one or remove it.) because the output already looks finished.
 
 ## If it goes wrong
 

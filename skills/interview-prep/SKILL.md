@@ -39,7 +39,7 @@ Use interview-prep when interviewing for jobs, freelancing calls, podcasts or an
 
 **Who:** Anyone doing this work with an AI agent, especially when interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Research the company and role; connect your proof to their problems. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Research the company and role; connect your proof to their problems. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in interview prep must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work. A careful run:
 
-1. Research the company and role; connect your proof to their problems.
-2. Prepare five stories: problem, action, result, lesson, with numbers.
-3. Practice aloud; written answers collapse when spoken first time.
-4. Prepare questions that show judgement about their challenges.
-5. Be honest about gaps with a plan; bluffing gets found in round two.
-6. Follow up once, specific and brief, referencing the conversation.
+1. Research the company and role; connect your proof to their problems.. Evidence noted before moving on.
+2. Prepare five stories: problem, action, result, lesson, with numbers.. Evidence noted before moving on.
+3. Practice aloud; written answers collapse when spoken first time.. Evidence noted before moving on.
+4. Prepare questions that show judgement about their challenges.. Evidence noted before moving on.
+5. Be honest about gaps with a plan; bluffing gets found in round two.. Evidence noted before moving on.
+6. Follow up once, specific and brief, referencing the conversation.. Evidence noted before moving on.
 
-The output is the interview prep result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the interview-prep result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Memorised scripts sound memorised. Stories sound like experience.
-- Never misrepresent history; verification is one search away.
-- Teach the reflex: proof stories, practice aloud, honest gaps.
+- Ignoring this rule: memorised scripts sound memorised. Stories sound like experience.
+- Ignoring this rule: never misrepresent history; verification is one search away.
+- Ignoring this rule: teach the reflex: proof stories, practice aloud, honest gaps.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the interview prep result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 510 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 509 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for interview prep: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the interview prep work finished, proof it was checked live,
 
 ## Common mistakes
 
-- Memorised scripts sound memorised. Stories sound like experience.
-- Never misrepresent history; verification is one search away.
-- Teach the reflex: proof stories, practice aloud, honest gaps.
+- Rushing past step 1 (research the company and role; connect your proof to their problems.) because the output already looks finished.
+- Rushing past step 2 (prepare five stories: problem, action, result, lesson, with numbers.) because the output already looks finished.
+- Rushing past step 3 (practice aloud; written answers collapse when spoken first time.) because the output already looks finished.
 
 ## If it goes wrong
 

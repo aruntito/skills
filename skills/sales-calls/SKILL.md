@@ -18,7 +18,7 @@ People buy understood problems, not feature tours.
 3. Demo only what maps to their stated pain.
 4. Objections answered with evidence and trade-offs, never pressure.
 5. Next step agreed with date before hanging up.
-6. notes sent same day.
+6. Notes sent same day.
 
 ## Rules
 
@@ -39,7 +39,7 @@ Use sales-calls when selling services or products live, discovery calls, demos o
 
 **Who:** Anyone doing this work with an AI agent, especially when selling services or products live, discovery calls, demos or handling objections, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Research before: their business, likely pain, proof you can show. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Research before: their business, likely pain, proof you can show. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when selling services or products live, discovery calls, demos or handling objections. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in sales calls must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are selling services or products live, discovery calls, demos or handling objections. A careful run:
 
-1. Research before: their business, likely pain, proof you can show.
-2. Questions first: current process, cost of problem, decision process.
-3. Demo only what maps to their stated pain.
-4. Objections answered with evidence and trade-offs, never pressure.
-5. Next step agreed with date before hanging up.
-6. notes sent same day.
+1. Research before: their business, likely pain, proof you can show.. Evidence noted before moving on.
+2. Questions first: current process, cost of problem, decision process.. Evidence noted before moving on.
+3. Demo only what maps to their stated pain.. Evidence noted before moving on.
+4. Objections answered with evidence and trade-offs, never pressure.. Evidence noted before moving on.
+5. Next step agreed with date before hanging up.. Evidence noted before moving on.
+6. Notes sent same day.. Evidence noted before moving on.
 
-The output is the sales calls result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the sales-calls result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Talking most of the call means losing it.
-- Never invent customers, results or deadlines.
-- Teach the reflex: diagnose, map proof, next step dated.
+- Ignoring this rule: talking most of the call means losing it.
+- Ignoring this rule: never invent customers, results or deadlines.
+- Ignoring this rule: teach the reflex: diagnose, map proof, next step dated.
 
 ## Finish checklist
 
@@ -84,7 +84,7 @@ The output is the sales calls result plus its evidence trail: checked, changed, 
 - [ ] Demo only what maps to their stated pain
 - [ ] Objections answered with evidence and trad
 - [ ] Next step agreed with date before hanging
-- [ ] notes sent same day
+- [ ] Notes sent same day
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -93,13 +93,13 @@ The output is the sales calls result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 499 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 498 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for sales calls: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the sales calls work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Talking most of the call means losing it.
-- Never invent customers, results or deadlines.
-- Teach the reflex: diagnose, map proof, next step dated.
+- Rushing past step 1 (research before: their business, likely pain, proof you can show.) because the output already looks finished.
+- Rushing past step 2 (questions first: current process, cost of problem, decision process.) because the output already looks finished.
+- Rushing past step 3 (demo only what maps to their stated pain.) because the output already looks finished.
 
 ## If it goes wrong
 

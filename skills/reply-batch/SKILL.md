@@ -82,11 +82,11 @@ Read it top to bottom. Each box in reply batch must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. A careful run:
 
 
 
-The output is the reply batch result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the reply-batch result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
@@ -133,7 +133,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 484 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 3. Description length: 483 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for reply batch: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 

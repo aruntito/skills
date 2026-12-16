@@ -39,7 +39,7 @@ Use plan-backwards when starting projects, launches, events or goals where the p
 
 **Who:** Anyone doing this work with an AI agent, especially when starting projects, launches, events or goals where the path is unclear and forward planning keeps drifting, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Write the finished state in one sentence, with date and evidence it is done. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Write the finished state in one sentence, with date and evidence it is done. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when starting projects, launches, events or goals where the path is unclear and forward planning keeps drifting. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in plan backwards must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are starting projects, launches, events or goals where the path is unclear and forward planning keeps drifting. A careful run:
 
-1. Write the finished state in one sentence, with date and evidence it is done.
-2. List the last step before done, then the step before that, back to today.
-3. Mark dependencies, owners and waiting time; most delays are queues, not work.
-4. Find the critical path; protect it, parallelise everything else.
-5. Add buffer where uncertainty is real, named per risk, not padded everywhere.
-6. Check weekly against the backward chain; re-plan the path, never move the outcome silently.
+1. Write the finished state in one sentence, with date and evidence it is done.. Evidence noted before moving on.
+2. List the last step before done, then the step before that, back to today.. Evidence noted before moving on.
+3. Mark dependencies, owners and waiting time; most delays are queues, not work.. Evidence noted before moving on.
+4. Find the critical path; protect it, parallelise everything else.. Evidence noted before moving on.
+5. Add buffer where uncertainty is real, named per risk, not padded everywhere.. Evidence noted before moving on.
+6. Check weekly against the backward chain; re-plan the path, never move the outcome silently.. Evidence noted before moving on.
 
-The output is the plan backwards result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the plan-backwards result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A plan without dependencies is a wish list with dates.
-- If the backward chain does not fit, cut scope early, not quality late.
-- Teach the reflex: outcome first, steps backwards, critical path protected.
+- Ignoring this rule: a plan without dependencies is a wish list with dates.
+- Ignoring this rule: if the backward chain does not fit, cut scope early, not quality late.
+- Ignoring this rule: teach the reflex: outcome first, steps backwards, critical path protected.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the plan backwards result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 587 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 586 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for plan backwards: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the plan backwards work finished, proof it was checked live,
 
 ## Common mistakes
 
-- A plan without dependencies is a wish list with dates.
-- If the backward chain does not fit, cut scope early, not quality late.
-- Teach the reflex: outcome first, steps backwards, critical path protected.
+- Rushing past step 1 (write the finished state in one sentence, with date and evidence it is done.) because the output already looks finished.
+- Rushing past step 2 (list the last step before done, then the step before that, back to today.) because the output already looks finished.
+- Rushing past step 3 (mark dependencies, owners and waiting time; most delays are queues, not work.) because the output already looks finished.
 
 ## If it goes wrong
 

@@ -14,13 +14,13 @@ Retention is product-market fit measured over time. Tricks borrow from trust.
 ## The method
 
 1. Cohort retention curves before tactics.
-2. find where value drops.
+2. Find where value drops.
 3. Trigger, action, reward, investment loop tied to real user benefit.
 4. Notifications useful, timed, controllable.
-5. never guilt-based.
+5. Never guilt-based.
 6. Win-back honest: what changed, easy return, easy leave.
 7. Talk to churned users.
-8. reasons recorded and ranked.
+8. Reasons recorded and ranked.
 
 ## Rules
 
@@ -41,7 +41,7 @@ Use retention when churn is high, engagement fades after signup, or designing no
 
 **Who:** Anyone doing this work with an AI agent, especially when churn is high, engagement fades after signup, or designing notifications and streaks, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 16 method steps below in order, starting with: Cohort retention curves before tactics. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Cohort retention curves before tactics. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when churn is high, engagement fades after signup, or designing notifications and streaks. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -62,35 +62,34 @@ Read it top to bottom. Each box in retention must leave evidence the next box ca
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are churn is high, engagement fades after signup, or designing notifications and streaks. A careful run:
 
-1. Cohort retention curves before tactics.
-2. find where value drops.
-3. Trigger, action, reward, investment loop tied to real user benefit.
-4. Notifications useful, timed, controllable.
-5. never guilt-based.
-6. Win-back honest: what changed, easy return, easy leave.
-7. Talk to churned users.
-8. reasons recorded and ranked.
+1. Cohort retention curves before tactics.. Evidence noted before moving on.
+2. Find where value drops.. Evidence noted before moving on.
+3. Trigger, action, reward, investment loop tied to real user benefit.. Evidence noted before moving on.
+4. Notifications useful, timed, controllable.. Evidence noted before moving on.
+5. Never guilt-based.. Evidence noted before moving on.
+6. Win-back honest: what changed, easy return, easy leave.. Evidence noted before moving on.
+7. Talk to churned users.. Evidence noted before moving on.
 
 The output is the retention result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Dark patterns retain accounts and lose people.
-- If value is weekly, do not force daily habits.
-- Teach the reflex: cohorts first, value loop, honest notifications.
+- Ignoring this rule: dark patterns retain accounts and lose people.
+- Ignoring this rule: if value is weekly, do not force daily habits.
+- Ignoring this rule: teach the reflex: cohorts first, value loop, honest notifications.
 
 ## Finish checklist
 
 - [ ] Cohort retention curves before tactics
-- [ ] find where value drops
+- [ ] Find where value drops
 - [ ] Trigger action reward investment loop tied
 - [ ] Notifications useful timed controllable
-- [ ] never guiltbased
+- [ ] Never guiltbased
 - [ ] Winback honest
 - [ ] Talk to churned users
-- [ ] reasons recorded and ranked
+- [ ] Reasons recorded and ranked
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,13 +98,13 @@ The output is the retention result plus its evidence trail: checked, changed, st
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 16. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 19. Description length: 549 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 548 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for retention: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -130,9 +129,9 @@ You get at the end: the retention work finished, proof it was checked live, open
 
 ## Common mistakes
 
-- Dark patterns retain accounts and lose people.
-- If value is weekly, do not force daily habits.
-- Teach the reflex: cohorts first, value loop, honest notifications.
+- Rushing past step 1 (cohort retention curves before tactics.) because the output already looks finished.
+- Rushing past step 2 (find where value drops.) because the output already looks finished.
+- Rushing past step 3 (trigger, action, reward, investment loop tied to real user benefit.) because the output already looks finished.
 
 ## If it goes wrong
 

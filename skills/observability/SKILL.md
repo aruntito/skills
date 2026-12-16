@@ -39,7 +39,7 @@ Use observability when launching, debugging blind, setting alerts, or after an i
 
 **Who:** Anyone doing this work with an AI agent, especially when launching, debugging blind, setting alerts, or after an incident nobody saw coming, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Structured logs with request IDs; never log secrets or personal data. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Structured logs with request IDs; never log secrets or personal data. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when launching, debugging blind, setting alerts, or after an incident nobody saw coming. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in observability must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are launching, debugging blind, setting alerts, or after an incident nobody saw coming. A careful run:
 
-1. Structured logs with request IDs; never log secrets or personal data.
-2. Golden signals: latency, traffic, errors, saturation, per key flow.
-3. Alerts on user impact, not noise; every alert has an owner and a runbook.
-4. Dashboards answer: is it broken, for whom, since when, what changed.
-5. Track deploys on graphs; most incidents start at a change.
-6. Review alerts monthly; delete the ones nobody acts on.
+1. Structured logs with request IDs; never log secrets or personal data.. Evidence noted before moving on.
+2. Golden signals: latency, traffic, errors, saturation, per key flow.. Evidence noted before moving on.
+3. Alerts on user impact, not noise; every alert has an owner and a runbook.. Evidence noted before moving on.
+4. Dashboards answer: is it broken, for whom, since when, what changed.. Evidence noted before moving on.
+5. Track deploys on graphs; most incidents start at a change.. Evidence noted before moving on.
+6. Review alerts monthly; delete the ones nobody acts on.. Evidence noted before moving on.
 
 The output is the observability result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- An alert without a runbook is just anxiety delivered faster.
-- Logs you never read are storage bills, not observability.
-- Teach the reflex: golden signals, impact alerts, runbooks.
+- Ignoring this rule: an alert without a runbook is just anxiety delivered faster.
+- Ignoring this rule: logs you never read are storage bills, not observability.
+- Ignoring this rule: teach the reflex: golden signals, impact alerts, runbooks.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the observability result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 482 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 481 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for observability: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the observability work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- An alert without a runbook is just anxiety delivered faster.
-- Logs you never read are storage bills, not observability.
-- Teach the reflex: golden signals, impact alerts, runbooks.
+- Rushing past step 1 (structured logs with request IDs; never log secrets or personal data.) because the output already looks finished.
+- Rushing past step 2 (golden signals: latency, traffic, errors, saturation, per key flow.) because the output already looks finished.
+- Rushing past step 3 (alerts on user impact, not noise; every alert has an owner and a runbook.) because the output already looks finished.
 
 ## If it goes wrong
 

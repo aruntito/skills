@@ -39,7 +39,7 @@ Use readable-code when writing or reviewing code, naming things, structuring fun
 
 **Who:** Anyone doing this work with an AI agent, especially when writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Name things by what they mean in the domain, not how they are implemented. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Name things by what they mean in the domain, not how they are implemented. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in readable code must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. A careful run:
 
-1. Name things by what they mean in the domain, not how they are implemented.
-2. Small functions, one job each, early returns over deep nesting.
-3. Delete dead code and commented-out blocks; version control remembers.
-4. Comments explain why, never restate what the code already says.
-5. Match the codebase's existing patterns before inventing new ones.
-6. If a function needs a paragraph to explain, split it until it does not.
+1. Name things by what they mean in the domain, not how they are implemented.. Evidence noted before moving on.
+2. Small functions, one job each, early returns over deep nesting.. Evidence noted before moving on.
+3. Delete dead code and commented-out blocks; version control remembers.. Evidence noted before moving on.
+4. Comments explain why, never restate what the code already says.. Evidence noted before moving on.
+5. Match the codebase's existing patterns before inventing new ones.. Evidence noted before moving on.
+6. If a function needs a paragraph to explain, split it until it does not.. Evidence noted before moving on.
 
-The output is the readable code result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the readable-code result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Working code nobody dares to touch is technical debt with interest.
-- Review for readability with the same seriousness as correctness.
-- Teach the reflex: names carry meaning, functions stay small.
+- Ignoring this rule: working code nobody dares to touch is technical debt with interest.
+- Ignoring this rule: review for readability with the same seriousness as correctness.
+- Ignoring this rule: teach the reflex: names carry meaning, functions stay small.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the readable code result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 633 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 632 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for readable code: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the readable code work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Working code nobody dares to touch is technical debt with interest.
-- Review for readability with the same seriousness as correctness.
-- Teach the reflex: names carry meaning, functions stay small.
+- Rushing past step 1 (name things by what they mean in the domain, not how they are implemented.) because the output already looks finished.
+- Rushing past step 2 (small functions, one job each, early returns over deep nesting.) because the output already looks finished.
+- Rushing past step 3 (delete dead code and commented-out blocks; version control remembers.) because the output already looks finished.
 
 ## If it goes wrong
 

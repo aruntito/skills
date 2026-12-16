@@ -39,7 +39,7 @@ Use store-converts when launching e-commerce, fixing checkout drop-off, product 
 
 **Who:** Anyone doing this work with an AI agent, especially when launching e-commerce, fixing checkout drop-off, product pages, shipping or returns, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Product page answers: what, for whom, price total, delivery time, returns. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Product page answers: what, for whom, price total, delivery time, returns. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when launching e-commerce, fixing checkout drop-off, product pages, shipping or returns. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in store converts must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are launching e-commerce, fixing checkout drop-off, product pages, shipping or returns. A careful run:
 
-1. Product page answers: what, for whom, price total, delivery time, returns.
-2. Checkout shortest possible: guest option, wallets, no surprise fees at the end.
-3. Trust signals real: reviews with names, clear contact, honest stock.
-4. Shipping and returns policy plain before purchase, not after complaint.
-5. Mobile first; most traffic and most abandonment live there.
-6. Measure funnel step by step; fix the biggest leak first.
+1. Product page answers: what, for whom, price total, delivery time, returns.. Evidence noted before moving on.
+2. Checkout shortest possible: guest option, wallets, no surprise fees at the end.. Evidence noted before moving on.
+3. Trust signals real: reviews with names, clear contact, honest stock.. Evidence noted before moving on.
+4. Shipping and returns policy plain before purchase, not after complaint.. Evidence noted before moving on.
+5. Mobile first; most traffic and most abandonment live there.. Evidence noted before moving on.
+6. Measure funnel step by step; fix the biggest leak first.. Evidence noted before moving on.
 
-The output is the store converts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the store-converts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Surprise costs at checkout are the fastest way to lose a sale and a customer.
-- Fake discounts and fake scarcity get found and shared.
-- Teach the reflex: total price early, checkout short, trust real.
+- Ignoring this rule: surprise costs at checkout are the fastest way to lose a sale and a customer.
+- Ignoring this rule: fake discounts and fake scarcity get found and shared.
+- Ignoring this rule: teach the reflex: total price early, checkout short, trust real.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the store converts result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 505 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 504 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for store converts: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the store converts work finished, proof it was checked live,
 
 ## Common mistakes
 
-- Surprise costs at checkout are the fastest way to lose a sale and a customer.
-- Fake discounts and fake scarcity get found and shared.
-- Teach the reflex: total price early, checkout short, trust real.
+- Rushing past step 1 (product page answers: what, for whom, price total, delivery time, returns.) because the output already looks finished.
+- Rushing past step 2 (checkout shortest possible: guest option, wallets, no surprise fees at the end.) because the output already looks finished.
+- Rushing past step 3 (trust signals real: reviews with names, clear contact, honest stock.) because the output already looks finished.
 
 ## If it goes wrong
 

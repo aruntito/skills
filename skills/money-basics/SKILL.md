@@ -17,15 +17,15 @@ Personal finance is behaviour with arithmetic attached. Systems beat motivation.
 2. Emergency fund before risky investing.
 3. High-interest debt cleared before chasing returns.
 4. Automate savings on income day.
-5. separate accounts by purpose.
+5. Separate accounts by purpose.
 6. Review quarterly.
-7. avoid products you cannot explain simply.
+7. Avoid products you cannot explain simply.
 
 ## Rules
 
 - Lifestyle creep eats raises silently.
 - This is education, not financial advice.
-- big decisions get a professional.
+- Big decisions get a professional.
 - Teach the reflex: burn known, buffer first, automate.
 
 ## When to use this
@@ -41,7 +41,7 @@ Use money-basics when budgeting, saving, debt, investing basics or separating fo
 
 **Who:** Anyone doing this work with an AI agent, especially when budgeting, saving, debt, investing basics or separating founder and personal finances, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Know monthly burn and runway like a business. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Know monthly burn and runway like a business. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when budgeting, saving, debt, investing basics or separating founder and personal finances. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -62,24 +62,24 @@ Read it top to bottom. Each box in money basics must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are budgeting, saving, debt, investing basics or separating founder and personal finances. A careful run:
 
-1. Know monthly burn and runway like a business.
-2. Emergency fund before risky investing.
-3. High-interest debt cleared before chasing returns.
-4. Automate savings on income day.
-5. separate accounts by purpose.
-6. Review quarterly.
-7. avoid products you cannot explain simply.
+1. Know monthly burn and runway like a business.. Evidence noted before moving on.
+2. Emergency fund before risky investing.. Evidence noted before moving on.
+3. High-interest debt cleared before chasing returns.. Evidence noted before moving on.
+4. Automate savings on income day.. Evidence noted before moving on.
+5. Separate accounts by purpose.. Evidence noted before moving on.
+6. Review quarterly.. Evidence noted before moving on.
+7. Avoid products you cannot explain simply.. Evidence noted before moving on.
 
-The output is the money basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the money-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Lifestyle creep eats raises silently.
-- This is education, not financial advice.
-- big decisions get a professional.
-- Teach the reflex: burn known, buffer first, automate.
+- Ignoring this rule: lifestyle creep eats raises silently.
+- Ignoring this rule: this is education, not financial advice.
+- Ignoring this rule: big decisions get a professional.
+- Ignoring this rule: teach the reflex: burn known, buffer first, automate.
 
 ## Finish checklist
 
@@ -87,9 +87,9 @@ The output is the money basics result plus its evidence trail: checked, changed,
 - [ ] Emergency fund before risky investing
 - [ ] Highinterest debt cleared before chasing r
 - [ ] Automate savings on income day
-- [ ] separate accounts by purpose
+- [ ] Separate accounts by purpose
 - [ ] Review quarterly
-- [ ] avoid products you cannot explain simply
+- [ ] Avoid products you cannot explain simply
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -98,13 +98,13 @@ The output is the money basics result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 526 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 525 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for money basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -129,9 +129,9 @@ You get at the end: the money basics work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Lifestyle creep eats raises silently.
-- This is education, not financial advice.
-- big decisions get a professional.
+- Rushing past step 1 (know monthly burn and runway like a business.) because the output already looks finished.
+- Rushing past step 2 (emergency fund before risky investing.) because the output already looks finished.
+- Rushing past step 3 (high-interest debt cleared before chasing returns.) because the output already looks finished.
 
 ## If it goes wrong
 

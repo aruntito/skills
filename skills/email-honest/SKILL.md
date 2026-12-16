@@ -39,7 +39,7 @@ Use email-honest when building lists, newsletters, launch emails, sequences or f
 
 **Who:** Anyone doing this work with an AI agent, especially when building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Permission first: clear opt-in, double where it matters, easy unsubscribe always. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Permission first: clear opt-in, double where it matters, easy unsubscribe always. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in email honest must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. A careful run:
 
-1. Permission first: clear opt-in, double where it matters, easy unsubscribe always.
-2. One email, one idea, subject line honest about the content.
-3. Segment by behaviour; relevance beats frequency every time.
-4. Plain, readable design; test on mobile, dark mode and images off.
-5. Watch bounces, complaints and unsubscribes as health metrics, not vanity opens.
-6. Never buy lists; they burn domain reputation permanently.
+1. Permission first: clear opt-in, double where it matters, easy unsubscribe always.. Evidence noted before moving on.
+2. One email, one idea, subject line honest about the content.. Evidence noted before moving on.
+3. Segment by behaviour; relevance beats frequency every time.. Evidence noted before moving on.
+4. Plain, readable design; test on mobile, dark mode and images off.. Evidence noted before moving on.
+5. Watch bounces, complaints and unsubscribes as health metrics, not vanity opens.. Evidence noted before moving on.
+6. Never buy lists; they burn domain reputation permanently.. Evidence noted before moving on.
 
-The output is the email honest result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the email-honest result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Clickbait subjects train people to ignore or report you.
-- Deliverability is reputation accumulated per send.
-- Teach the reflex: permission, relevance, honest subject.
+- Ignoring this rule: clickbait subjects train people to ignore or report you.
+- Ignoring this rule: deliverability is reputation accumulated per send.
+- Ignoring this rule: teach the reflex: permission, relevance, honest subject.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the email honest result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 502 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 501 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for email honest: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the email honest work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Clickbait subjects train people to ignore or report you.
-- Deliverability is reputation accumulated per send.
-- Teach the reflex: permission, relevance, honest subject.
+- Rushing past step 1 (permission first: clear opt-in, double where it matters, easy unsubscribe always.) because the output already looks finished.
+- Rushing past step 2 (one email, one idea, subject line honest about the content.) because the output already looks finished.
+- Rushing past step 3 (segment by behaviour; relevance beats frequency every time.) because the output already looks finished.
 
 ## If it goes wrong
 

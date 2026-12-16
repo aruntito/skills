@@ -15,7 +15,7 @@ Rituals are operating system for teams. Few, purposeful, kept.
 
 1. Weekly planning: priorities, owners, blockers, thirty minutes.
 2. Daily async update.
-3. live standup only when blockers need it.
+3. Live standup only when blockers need it.
 4. Retro monthly: one improvement owned and dated, not a complaint list.
 5. Demo or show-and-tell to keep work visible.
 6. Kill rituals that stop producing decisions.
@@ -39,7 +39,7 @@ Use team-rituals when starting teams, weekly planning, standups, retros or revie
 
 **Who:** Anyone doing this work with an AI agent, especially when starting teams, weekly planning, standups, retros or reviews that feel useless, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Weekly planning: priorities, owners, blockers, thirty minutes. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Weekly planning: priorities, owners, blockers, thirty minutes. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when starting teams, weekly planning, standups, retros or reviews that feel useless. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,28 +60,28 @@ Read it top to bottom. Each box in team rituals must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are starting teams, weekly planning, standups, retros or reviews that feel useless. A careful run:
 
-1. Weekly planning: priorities, owners, blockers, thirty minutes.
-2. Daily async update.
-3. live standup only when blockers need it.
-4. Retro monthly: one improvement owned and dated, not a complaint list.
-5. Demo or show-and-tell to keep work visible.
-6. Kill rituals that stop producing decisions.
+1. Weekly planning: priorities, owners, blockers, thirty minutes.. Evidence noted before moving on.
+2. Daily async update.. Evidence noted before moving on.
+3. Live standup only when blockers need it.. Evidence noted before moving on.
+4. Retro monthly: one improvement owned and dated, not a complaint list.. Evidence noted before moving on.
+5. Demo or show-and-tell to keep work visible.. Evidence noted before moving on.
+6. Kill rituals that stop producing decisions.. Evidence noted before moving on.
 
-The output is the team rituals result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the team-rituals result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Rituals without outputs become theatre.
-- Consistency beats intensity.
-- Teach the reflex: few rituals, outputs named, dead ones killed.
+- Ignoring this rule: rituals without outputs become theatre.
+- Ignoring this rule: consistency beats intensity.
+- Ignoring this rule: teach the reflex: few rituals, outputs named, dead ones killed.
 
 ## Finish checklist
 
 - [ ] Weekly planning
 - [ ] Daily async update
-- [ ] live standup only when blockers need it
+- [ ] Live standup only when blockers need it
 - [ ] Retro monthly
 - [ ] Demo or showandtell to keep work visible
 - [ ] Kill rituals that stop producing decisions
@@ -93,13 +93,13 @@ The output is the team rituals result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 466 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 465 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for team rituals: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the team rituals work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Rituals without outputs become theatre.
-- Consistency beats intensity.
-- Teach the reflex: few rituals, outputs named, dead ones killed.
+- Rushing past step 1 (weekly planning: priorities, owners, blockers, thirty minutes.) because the output already looks finished.
+- Rushing past step 2 (daily async update.) because the output already looks finished.
+- Rushing past step 3 (live standup only when blockers need it.) because the output already looks finished.
 
 ## If it goes wrong
 

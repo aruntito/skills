@@ -38,7 +38,7 @@ Use hiring when writing job posts, screening, interviewing candidates or buildin
 
 **Who:** Anyone doing this work with an AI agent, especially when writing job posts, screening, interviewing candidates or building a small team, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 10 method steps below in order, starting with: Role outcomes and must-have skills written before posting. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 5 method steps below in order, starting with: Role outcomes and must-have skills written before posting. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when writing job posts, screening, interviewing candidates or building a small team. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -59,21 +59,21 @@ Read it top to bottom. Each box in hiring must leave evidence the next box can t
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are writing job posts, screening, interviewing candidates or building a small team. A careful run:
 
-1. Role outcomes and must-have skills written before posting.
-2. Work sample or paid trial over puzzle interviews.
-3. Same core questions, scored independently before discussion.
-4. Reference checks ask about weaknesses and context.
-5. Decide fast, communicate honestly, never ghost candidates.
+1. Role outcomes and must-have skills written before posting.. Evidence noted before moving on.
+2. Work sample or paid trial over puzzle interviews.. Evidence noted before moving on.
+3. Same core questions, scored independently before discussion.. Evidence noted before moving on.
+4. Reference checks ask about weaknesses and context.. Evidence noted before moving on.
+5. Decide fast, communicate honestly, never ghost candidates.. Evidence noted before moving on.
 
 The output is the hiring result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Culture fit means values in action, not similarity.
-- Never promise what the role is not.
-- Teach the reflex: outcomes written, work sample, scored fairly.
+- Ignoring this rule: culture fit means values in action, not similarity.
+- Ignoring this rule: never promise what the role is not.
+- Ignoring this rule: teach the reflex: outcomes written, work sample, scored fairly.
 
 ## Finish checklist
 
@@ -90,13 +90,13 @@ The output is the hiring result plus its evidence trail: checked, changed, still
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 10. Skipping one is a named decision, not a shortcut.
+- Method steps: 5. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 13. Description length: 576 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 575 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for hiring: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -121,9 +121,9 @@ You get at the end: the hiring work finished, proof it was checked live, open ri
 
 ## Common mistakes
 
-- Culture fit means values in action, not similarity.
-- Never promise what the role is not.
-- Teach the reflex: outcomes written, work sample, scored fairly.
+- Rushing past step 1 (role outcomes and must-have skills written before posting.) because the output already looks finished.
+- Rushing past step 2 (work sample or paid trial over puzzle interviews.) because the output already looks finished.
+- Rushing past step 3 (same core questions, scored independently before discussion.) because the output already looks finished.
 
 ## If it goes wrong
 

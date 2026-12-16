@@ -39,7 +39,7 @@ Use focus-one when overloaded, context-switching, running many projects, or when
 
 **Who:** Anyone doing this work with an AI agent, especially when overloaded, context-switching, running many projects, or when progress is spread thin everywhere, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: List everything, then rank by consequence of delay, not loudness. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: List everything, then rank by consequence of delay, not loudness. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when overloaded, context-switching, running many projects, or when progress is spread thin everywhere. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in focus one must leave evidence the next box ca
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are overloaded, context-switching, running many projects, or when progress is spread thin everywhere. A careful run:
 
-1. List everything, then rank by consequence of delay, not loudness.
-2. One main thing per day and per week; the rest is maintenance or waiting.
-3. Say no or later explicitly; silent yeses become broken promises.
-4. Protect a daily block for the main thing before messages and meetings.
-5. Review weekly: what moved, what stalled, what gets killed.
-6. Killing a project cleanly beats starving five slowly.
+1. List everything, then rank by consequence of delay, not loudness.. Evidence noted before moving on.
+2. One main thing per day and per week; the rest is maintenance or waiting.. Evidence noted before moving on.
+3. Say no or later explicitly; silent yeses become broken promises.. Evidence noted before moving on.
+4. Protect a daily block for the main thing before messages and meetings.. Evidence noted before moving on.
+5. Review weekly: what moved, what stalled, what gets killed.. Evidence noted before moving on.
+6. Killing a project cleanly beats starving five slowly.. Evidence noted before moving on.
 
-The output is the focus one result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the focus-one result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Busy is not progress; shipped is progress.
-- If everything is urgent, the ranking is missing, not the effort.
-- Teach the reflex: rank by consequence, protect one block.
+- Ignoring this rule: busy is not progress; shipped is progress.
+- Ignoring this rule: if everything is urgent, the ranking is missing, not the effort.
+- Ignoring this rule: teach the reflex: rank by consequence, protect one block.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the focus one result plus its evidence trail: checked, changed, st
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 590 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 589 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for focus one: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the focus one work finished, proof it was checked live, open
 
 ## Common mistakes
 
-- Busy is not progress; shipped is progress.
-- If everything is urgent, the ranking is missing, not the effort.
-- Teach the reflex: rank by consequence, protect one block.
+- Rushing past step 1 (list everything, then rank by consequence of delay, not loudness.) because the output already looks finished.
+- Rushing past step 2 (one main thing per day and per week; the rest is maintenance or waiting.) because the output already looks finished.
+- Rushing past step 3 (say no or later explicitly; silent yeses become broken promises.) because the output already looks finished.
 
 ## If it goes wrong
 

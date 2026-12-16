@@ -15,11 +15,11 @@ Phones are slow, networks lie, screens vary. Design for the worst device your us
 
 1. Test on mid-range Android and older iPhone, not only flagship simulators.
 2. Offline first for core flows.
-3. sync conflicts resolved visibly, never silently.
+3. Sync conflicts resolved visibly, never silently.
 4. Respect platform patterns for navigation, gestures and permissions.
-5. ask permission in context.
+5. Ask permission in context.
 6. Crash reporting and staged rollout from v1.
-7. battery and data use measured.
+7. Battery and data use measured.
 
 ## Rules
 
@@ -40,7 +40,7 @@ Use mobile-basics when starting iOS/Android or cross-platform apps, or fixing ja
 
 **Who:** Anyone doing this work with an AI agent, especially when starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Test on mid-range Android and older iPhone, not only flagship simulators. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Test on mid-range Android and older iPhone, not only flagship simulators. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -61,33 +61,33 @@ Read it top to bottom. Each box in mobile basics must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. A careful run:
 
-1. Test on mid-range Android and older iPhone, not only flagship simulators.
-2. Offline first for core flows.
-3. sync conflicts resolved visibly, never silently.
-4. Respect platform patterns for navigation, gestures and permissions.
-5. ask permission in context.
-6. Crash reporting and staged rollout from v1.
-7. battery and data use measured.
+1. Test on mid-range Android and older iPhone, not only flagship simulators.. Evidence noted before moving on.
+2. Offline first for core flows.. Evidence noted before moving on.
+3. Sync conflicts resolved visibly, never silently.. Evidence noted before moving on.
+4. Respect platform patterns for navigation, gestures and permissions.. Evidence noted before moving on.
+5. Ask permission in context.. Evidence noted before moving on.
+6. Crash reporting and staged rollout from v1.. Evidence noted before moving on.
+7. Battery and data use measured.. Evidence noted before moving on.
 
-The output is the mobile basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the mobile-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- App size and startup time are features.
-- Review guidelines read before building, not before submitting.
-- Teach the reflex: worst device, offline core, staged rollout.
+- Ignoring this rule: app size and startup time are features.
+- Ignoring this rule: review guidelines read before building, not before submitting.
+- Ignoring this rule: teach the reflex: worst device, offline core, staged rollout.
 
 ## Finish checklist
 
 - [ ] Test on midrange Android and older iPhone
 - [ ] Offline first for core flows
-- [ ] sync conflicts resolved visibly never sile
+- [ ] Sync conflicts resolved visibly never sile
 - [ ] Respect platform patterns for navigation g
-- [ ] ask permission in context
+- [ ] Ask permission in context
 - [ ] Crash reporting and staged rollout from v1
-- [ ] battery and data use measured
+- [ ] Battery and data use measured
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -96,13 +96,13 @@ The output is the mobile basics result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 595 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 594 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for mobile basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -127,9 +127,9 @@ You get at the end: the mobile basics work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- App size and startup time are features.
-- Review guidelines read before building, not before submitting.
-- Teach the reflex: worst device, offline core, staged rollout.
+- Rushing past step 1 (test on mid-range Android and older iPhone, not only flagship simulators.) because the output already looks finished.
+- Rushing past step 2 (offline first for core flows.) because the output already looks finished.
+- Rushing past step 3 (sync conflicts resolved visibly, never silently.) because the output already looks finished.
 
 ## If it goes wrong
 

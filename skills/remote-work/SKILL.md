@@ -15,11 +15,11 @@ Remote fails on ambiguity, not distance. Write it down.
 
 1. Async first: decisions, updates and context in writing, searchable.
 2. Overlap hours protected for live discussion.
-3. rest is deep work.
+3. Rest is deep work.
 4. Over-communicate status.
-5. silence reads as absence.
+5. Silence reads as absence.
 6. Tools few and agreed.
-7. one place per type of information.
+7. One place per type of information.
 8. Trust measured by output, not online presence.
 
 ## Rules
@@ -41,7 +41,7 @@ Use remote-work when running distributed teams, async communication, or when rem
 
 **Who:** Anyone doing this work with an AI agent, especially when running distributed teams, async communication, or when remote work feels like endless meetings, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 16 method steps below in order, starting with: Async first: decisions, updates and context in writing, searchable. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Async first: decisions, updates and context in writing, searchable. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when running distributed teams, async communication, or when remote work feels like endless meetings. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -62,34 +62,33 @@ Read it top to bottom. Each box in remote work must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are running distributed teams, async communication, or when remote work feels like endless meetings. A careful run:
 
-1. Async first: decisions, updates and context in writing, searchable.
-2. Overlap hours protected for live discussion.
-3. rest is deep work.
-4. Over-communicate status.
-5. silence reads as absence.
-6. Tools few and agreed.
-7. one place per type of information.
-8. Trust measured by output, not online presence.
+1. Async first: decisions, updates and context in writing, searchable.. Evidence noted before moving on.
+2. Overlap hours protected for live discussion.. Evidence noted before moving on.
+3. Rest is deep work.. Evidence noted before moving on.
+4. Over-communicate status.. Evidence noted before moving on.
+5. Silence reads as absence.. Evidence noted before moving on.
+6. Tools few and agreed.. Evidence noted before moving on.
+7. One place per type of information.. Evidence noted before moving on.
 
-The output is the remote work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the remote-work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Meetings replace missing documentation.
-- Timezone respect is a retention feature.
-- Teach the reflex: async written, overlap protected, output trusted.
+- Ignoring this rule: meetings replace missing documentation.
+- Ignoring this rule: timezone respect is a retention feature.
+- Ignoring this rule: teach the reflex: async written, overlap protected, output trusted.
 
 ## Finish checklist
 
 - [ ] Async first
 - [ ] Overlap hours protected for live discussio
-- [ ] rest is deep work
+- [ ] Rest is deep work
 - [ ] Overcommunicate status
-- [ ] silence reads as absence
+- [ ] Silence reads as absence
 - [ ] Tools few and agreed
-- [ ] one place per type of information
+- [ ] One place per type of information
 - [ ] Trust measured by output not online presen
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -99,13 +98,13 @@ The output is the remote work result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 16. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 19. Description length: 472 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 471 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for remote work: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -130,9 +129,9 @@ You get at the end: the remote work work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Meetings replace missing documentation.
-- Timezone respect is a retention feature.
-- Teach the reflex: async written, overlap protected, output trusted.
+- Rushing past step 1 (async first: decisions, updates and context in writing, searchable.) because the output already looks finished.
+- Rushing past step 2 (overlap hours protected for live discussion.) because the output already looks finished.
+- Rushing past step 3 (rest is deep work.) because the output already looks finished.
 
 ## If it goes wrong
 

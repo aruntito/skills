@@ -39,7 +39,7 @@ Use db-design when modelling tables, relations, indexes, migrations or fixing sl
 
 **Who:** Anyone doing this work with an AI agent, especially when modelling tables, relations, indexes, migrations or fixing slow and inconsistent data, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Model entities and relations from real questions the app must answer. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Model entities and relations from real questions the app must answer. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in db design must leave evidence the next box ca
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. A careful run:
 
-1. Model entities and relations from real questions the app must answer.
-2. Constraints in the database, not only app code: unique, foreign keys, checks.
-3. Index for actual query patterns; measure before and after.
-4. Migrations reversible, backfills batched, never lock big tables blindly.
-5. Money and time in exact types; timezones stored in UTC, shown local.
-6. Soft delete only with a reason; deleted data still leaks and confuses.
+1. Model entities and relations from real questions the app must answer.. Evidence noted before moving on.
+2. Constraints in the database, not only app code: unique, foreign keys, checks.. Evidence noted before moving on.
+3. Index for actual query patterns; measure before and after.. Evidence noted before moving on.
+4. Migrations reversible, backfills batched, never lock big tables blindly.. Evidence noted before moving on.
+5. Money and time in exact types; timezones stored in UTC, shown local.. Evidence noted before moving on.
+6. Soft delete only with a reason; deleted data still leaks and confuses.. Evidence noted before moving on.
 
-The output is the db design result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the db-design result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- JSON blobs for everything is schema design postponed with interest.
-- The database is the last line of correctness; let it enforce.
-- Teach the reflex: model questions, constrain, index measured.
+- Ignoring this rule: jSON blobs for everything is schema design postponed with interest.
+- Ignoring this rule: the database is the last line of correctness; let it enforce.
+- Ignoring this rule: teach the reflex: model questions, constrain, index measured.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the db design result plus its evidence trail: checked, changed, st
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 588 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 587 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for db design: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the db design work finished, proof it was checked live, open
 
 ## Common mistakes
 
-- JSON blobs for everything is schema design postponed with interest.
-- The database is the last line of correctness; let it enforce.
-- Teach the reflex: model questions, constrain, index measured.
+- Rushing past step 1 (model entities and relations from real questions the app must answer.) because the output already looks finished.
+- Rushing past step 2 (constraints in the database, not only app code: unique, foreign keys, checks.) because the output already looks finished.
+- Rushing past step 3 (index for actual query patterns; measure before and after.) because the output already looks finished.
 
 ## If it goes wrong
 

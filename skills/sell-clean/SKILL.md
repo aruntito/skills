@@ -39,7 +39,7 @@ Use sell-clean when writing outreach, follow-ups, launch posts or sales pages, o
 
 **Who:** Anyone doing this work with an AI agent, especially when writing outreach, follow-ups, launch posts or sales pages, or when growth tactics feel dirty, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: One relevant reason per message, specific to that person, proven from their own material. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: One relevant reason per message, specific to that person, proven from their own material. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when writing outreach, follow-ups, launch posts or sales pages, or when growth tactics feel dirty. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in sell clean must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are writing outreach, follow-ups, launch posts or sales pages, or when growth tactics feel dirty. A careful run:
 
-1. One relevant reason per message, specific to that person, proven from their own material.
-2. Say who you are, what it is, and the one next step. No fake familiarity.
-3. Follow up twice with new value each time, then stop. Silence is an answer.
-4. Never fake scarcity, deadlines, reviews, users or results.
-5. Make saying no easy and final; honour opt-outs immediately.
-6. Measure replies and trust, not just sends. Volume without relevance is spam with metrics.
+1. One relevant reason per message, specific to that person, proven from their own material.. Evidence noted before moving on.
+2. Say who you are, what it is, and the one next step. No fake familiarity.. Evidence noted before moving on.
+3. Follow up twice with new value each time, then stop. Silence is an answer.. Evidence noted before moving on.
+4. Never fake scarcity, deadlines, reviews, users or results.. Evidence noted before moving on.
+5. Make saying no easy and final; honour opt-outs immediately.. Evidence noted before moving on.
+6. Measure replies and trust, not just sends. Volume without relevance is spam with metrics.. Evidence noted before moving on.
 
-The output is the sell clean result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the sell-clean result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- If the tactic would embarrass you screenshotted, do not send it.
-- Bulk unsolicited messaging is refused, always.
-- Teach the reflex: relevance, honesty, easy no.
+- Ignoring this rule: if the tactic would embarrass you screenshotted, do not send it.
+- Ignoring this rule: bulk unsolicited messaging is refused, always.
+- Ignoring this rule: teach the reflex: relevance, honesty, easy no.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the sell clean result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 646 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 645 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for sell clean: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the sell clean work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- If the tactic would embarrass you screenshotted, do not send it.
-- Bulk unsolicited messaging is refused, always.
-- Teach the reflex: relevance, honesty, easy no.
+- Rushing past step 1 (one relevant reason per message, specific to that person, proven from their own material.) because the output already looks finished.
+- Rushing past step 2 (say who you are, what it is, and the one next step. No fake familiarity.) because the output already looks finished.
+- Rushing past step 3 (follow up twice with new value each time, then stop. Silence is an answer.) because the output already looks finished.
 
 ## If it goes wrong
 

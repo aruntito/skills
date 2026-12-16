@@ -53,7 +53,7 @@ Use brief-first when fIRST at the start of any non-trivial or underspecified tas
 
 **Who:** Anyone doing this work with an AI agent, especially when fIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Outcome:** what finished looks like, and who it is for. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Outcome:** what finished looks like, and who it is for. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when fIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -74,27 +74,24 @@ Read it top to bottom. Each box in brief first must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are fIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. A careful run:
 
-1. **Outcome:** what finished looks like, and who it is for.
-2. **Context:** the real facts, background and prior decisions the work must respect. The user's own words and records outrank anything an AI said earlier.
-3. **Constraints:** budget, deadline, platform, length, language, what must not change.
-4. **Examples:** one good example to match, and if possible one bad example to avoid. Examples teach faster than adjectives.
-5. **Format:** structure, length and tone of the deliverable.
-6. **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name.
+1. **Outcome:** what finished looks like, and who it is for.. Evidence noted before moving on.
+2. **Context:** the real facts, background and prior decisions the work must respect. The user's own words and records outrank anything an AI said earlier.. Evidence noted before moving on.
+3. **Constraints:** budget, deadline, platform, length, language, what must not change.. Evidence noted before moving on.
+4. **Examples:** one good example to match, and if possible one bad example to avoid. Examples teach faster than adjectives.. Evidence noted before moving on.
+5. **Format:** structure, length and tone of the deliverable.. Evidence noted before moving on.
+6. **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name.. Evidence noted before moving on.
 
-The output is the brief first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the brief-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Restate the brief in a few lines and get a yes before large or irreversible work. For small reversible work, state your assumptions in one line and proceed.
-- Never invent facts to fill a gap in the brief: no made-up achievements, numbers, dates, history or credentials. Mark the gap and ask, or leave it out.
-- Separate facts, assumptions, proposals and decisions in everything you produce. A beginner should always be able to see which is which.
-- When the user corrects you, treat the correction as a permanent rule for the task, not a one-time fix. Restate it back so they can see it landed.
-- Teach as you go, in one line: name the part of the brief that made the difference, so the user briefs better next time without a lecture.
-- Beginner: outcome + context + one example.
-- Intermediate: add constraints, format and approval gates.
-- Advanced: add source material, prior decisions, anti-examples, success criteria and a verification step for the result.
+- Ignoring this rule: restate the brief in a few lines and get a yes before large or irreversible work. For small reversible work, state your assumptions in one line and proceed.
+- Ignoring this rule: never invent facts to fill a gap in the brief: no made-up achievements, numbers, dates, history or credentials. Mark the gap and ask, or leave it out.
+- Ignoring this rule: separate facts, assumptions, proposals and decisions in everything you produce. A beginner should always be able to see which is which.
+- Ignoring this rule: when the user corrects you, treat the correction as a permanent rule for the task, not a one-time fix. Restate it back so they can see it landed.
+- Ignoring this rule: teach as you go, in one line: name the part of the brief that made the difference, so the user briefs better next time without a lecture.
 
 ## Finish checklist
 
@@ -112,13 +109,13 @@ The output is the brief first result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 666 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 665 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for brief first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -143,9 +140,9 @@ You get at the end: the brief first work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Restate the brief in a few lines and get a yes before large or irreversible work. For small reversible work, state your assumptions in one line and proceed.
-- Never invent facts to fill a gap in the brief: no made-up achievements, numbers, dates, history or credentials. Mark the gap and ask, or leave it out.
-- Separate facts, assumptions, proposals and decisions in everything you produce. A beginner should always be able to see which is which.
+- Rushing past step 1 (**Outcome:** what finished looks like, and who it is for.) because the output already looks finished.
+- Rushing past step 2 (**Context:** the real facts, background and prior decisions the work must respect. The user's own words and records outrank anything an AI said earlier.) because the output already looks finished.
+- Rushing past step 3 (**Constraints:** budget, deadline, platform, length, language, what must not change.) because the output already looks finished.
 
 ## If it goes wrong
 

@@ -39,7 +39,7 @@ Use decision-log when choices keep reopening, handovers lose context, or archite
 
 **Who:** Anyone doing this work with an AI agent, especially when choices keep reopening, handovers lose context, or architecture and product calls need a trail, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: One entry per decision: date, decision, owner, alternatives considered, why. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: One entry per decision: date, decision, owner, alternatives considered, why. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when choices keep reopening, handovers lose context, or architecture and product calls need a trail. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in decision log must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are choices keep reopening, handovers lose context, or architecture and product calls need a trail. A careful run:
 
-1. One entry per decision: date, decision, owner, alternatives considered, why.
-2. Record what would change the decision; new evidence reopens, opinions do not.
-3. Link evidence: data, tests, customer quotes, not just conclusions.
-4. Keep it where the work lives, searchable, one canonical place.
-5. Mark superseded decisions, never delete them; history prevents repeats.
-6. Review quarterly for decisions whose assumptions expired.
+1. One entry per decision: date, decision, owner, alternatives considered, why.. Evidence noted before moving on.
+2. Record what would change the decision; new evidence reopens, opinions do not.. Evidence noted before moving on.
+3. Link evidence: data, tests, customer quotes, not just conclusions.. Evidence noted before moving on.
+4. Keep it where the work lives, searchable, one canonical place.. Evidence noted before moving on.
+5. Mark superseded decisions, never delete them; history prevents repeats.. Evidence noted before moving on.
+6. Review quarterly for decisions whose assumptions expired.. Evidence noted before moving on.
 
-The output is the decision log result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the decision-log result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- We decided that is not a record; the entry is.
-- Proposals and decisions live in separate lists, always.
-- Teach the reflex: date, owner, alternatives, revisit trigger.
+- Ignoring this rule: we decided that is not a record; the entry is.
+- Ignoring this rule: proposals and decisions live in separate lists, always.
+- Ignoring this rule: teach the reflex: date, owner, alternatives, revisit trigger.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the decision log result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 523 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 522 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for decision log: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the decision log work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- We decided that is not a record; the entry is.
-- Proposals and decisions live in separate lists, always.
-- Teach the reflex: date, owner, alternatives, revisit trigger.
+- Rushing past step 1 (one entry per decision: date, decision, owner, alternatives considered, why.) because the output already looks finished.
+- Rushing past step 2 (record what would change the decision; new evidence reopens, opinions do not.) because the output already looks finished.
+- Rushing past step 3 (link evidence: data, tests, customer quotes, not just conclusions.) because the output already looks finished.
 
 ## If it goes wrong
 

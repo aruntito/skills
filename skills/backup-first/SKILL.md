@@ -43,7 +43,7 @@ Use backup-first when before deleting files, dropping tables, migrating producti
 
 **Who:** Anyone doing this work with an AI agent, especially when before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -64,22 +64,22 @@ Read it top to bottom. Each box in backup first must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. A careful run:
 
-1. **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies.
-2. **Prove the backup exists and restores.** A backup never tested is a hope. Check size, date and a sample restore or checksum.
-3. **Confirm ownership and authority:** it is yours to delete, and the owner approved this exact scope, not a similar one.
-4. **Prefer reversible first:** move to trash, rename, archive, soft-delete, snapshot. Hard delete is the last step, days later if possible.
-5. **One batch, verified:** do a small first batch, verify the result, then continue. Bulk destructive runs amplify one mistake.
-6. **Record what was removed:** list, date, reason, backup location. Future you will ask.
+1. **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies.. Evidence noted before moving on.
+2. **Prove the backup exists and restores.** A backup never tested is a hope. Check size, date and a sample restore or checksum.. Evidence noted before moving on.
+3. **Confirm ownership and authority:** it is yours to delete, and the owner approved this exact scope, not a similar one.. Evidence noted before moving on.
+4. **Prefer reversible first:** move to trash, rename, archive, soft-delete, snapshot. Hard delete is the last step, days later if possible.. Evidence noted before moving on.
+5. **One batch, verified:** do a small first batch, verify the result, then continue. Bulk destructive runs amplify one mistake.. Evidence noted before moving on.
+6. **Record what was removed:** list, date, reason, backup location. Future you will ask.. Evidence noted before moving on.
 
-The output is the backup first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the backup-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- No backup, no delete. No exceptions for "it is probably fine".
-- A success message is not proof the right thing was deleted. Verify what remains and what is gone.
-- Teach the reflex in one line: scope it, back it up, prove restore, then delete.
+- Ignoring this rule: no backup, no delete. No exceptions for "it is probably fine".
+- Ignoring this rule: a success message is not proof the right thing was deleted. Verify what remains and what is gone.
+- Ignoring this rule: teach the reflex in one line: scope it, back it up, prove restore, then delete.
 
 ## Finish checklist
 
@@ -97,13 +97,13 @@ The output is the backup first result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 588 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 587 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for backup first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -128,9 +128,9 @@ You get at the end: the backup first work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- No backup, no delete. No exceptions for "it is probably fine".
-- A success message is not proof the right thing was deleted. Verify what remains and what is gone.
-- Teach the reflex in one line: scope it, back it up, prove restore, then delete.
+- Rushing past step 1 (**Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies.) because the output already looks finished.
+- Rushing past step 2 (**Prove the backup exists and restores.** A backup never tested is a hope. Check size, date and a sample restore or checksum.) because the output already looks finished.
+- Rushing past step 3 (**Confirm ownership and authority:** it is yours to delete, and the owner approved this exact scope, not a similar one.) because the output already looks finished.
 
 ## If it goes wrong
 

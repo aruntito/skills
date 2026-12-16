@@ -116,11 +116,11 @@ Read it top to bottom. Each box in ship verified must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's "done" report against source, CI and the live system. A careful run:
 
 
 
-The output is the ship verified result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the ship-verified result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
@@ -183,7 +183,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 493 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 3. Description length: 492 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ship verified: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 

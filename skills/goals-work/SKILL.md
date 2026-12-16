@@ -39,7 +39,7 @@ Use goals-work when setting quarterly goals, personal targets, or when goals are
 
 **Who:** Anyone doing this work with an AI agent, especially when setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: One objective, few key results, each measurable from a named source. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: One objective, few key results, each measurable from a named source. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in goals work must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. A careful run:
 
-1. One objective, few key results, each measurable from a named source.
-2. Key results are outcomes, not activities; shipped features are not results.
-3. Baseline first; a target without a starting number is a slogan.
-4. Review weekly in fifteen minutes: progress, blockers, next action.
-5. Stretch goals separate from committed goals; never grade both the same.
-6. Kill or revise goals when evidence changes; say so plainly.
+1. One objective, few key results, each measurable from a named source.. Evidence noted before moving on.
+2. Key results are outcomes, not activities; shipped features are not results.. Evidence noted before moving on.
+3. Baseline first; a target without a starting number is a slogan.. Evidence noted before moving on.
+4. Review weekly in fifteen minutes: progress, blockers, next action.. Evidence noted before moving on.
+5. Stretch goals separate from committed goals; never grade both the same.. Evidence noted before moving on.
+6. Kill or revise goals when evidence changes; say so plainly.. Evidence noted before moving on.
 
-The output is the goals work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the goals-work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- If hitting the goal would not change anything, it is the wrong goal.
-- Too many goals is focus-one failing at team scale.
-- Teach the reflex: few outcomes, baseline, weekly review.
+- Ignoring this rule: if hitting the goal would not change anything, it is the wrong goal.
+- Ignoring this rule: too many goals is focus-one failing at team scale.
+- Ignoring this rule: teach the reflex: few outcomes, baseline, weekly review.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the goals work result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 556 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 555 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for goals work: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the goals work work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- If hitting the goal would not change anything, it is the wrong goal.
-- Too many goals is focus-one failing at team scale.
-- Teach the reflex: few outcomes, baseline, weekly review.
+- Rushing past step 1 (one objective, few key results, each measurable from a named source.) because the output already looks finished.
+- Rushing past step 2 (key results are outcomes, not activities; shipped features are not results.) because the output already looks finished.
+- Rushing past step 3 (baseline first; a target without a starting number is a slogan.) because the output already looks finished.
 
 ## If it goes wrong
 
