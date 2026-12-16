@@ -147,6 +147,19 @@ Stop before the damage spreads. For debug-evidence, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: **Report honestly.** Cause, fix, evidence, and what remains untested. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use debug-evidence when the request sounds like: "a fix did not work, or when an AI proposes changing code it has not run", "help me with debug evidence", or any task where skipping **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For debug-evidence, the evidence must cover the final step: **Report honestly.** Cause, fix, evidence, and what remains untested.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After debug-evidence: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair debug-evidence with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

@@ -140,6 +140,19 @@ Stop before the damage spreads. For metrics-matter, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: report the bad number in the same size as the good one. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use metrics-matter when the request sounds like: "this work comes up", "help me with metrics matter", or any task where skipping every metric answers a decision: if it moves, what do we do differently? would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For metrics-matter, the evidence must cover the final step: report the bad number in the same size as the good one.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After metrics-matter: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair metrics-matter with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

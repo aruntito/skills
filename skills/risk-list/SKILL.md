@@ -140,6 +140,19 @@ Stop before the damage spreads. For risk-list, first protect what cannot be recr
 
 **How do I know it worked?** The last step is done and evidenced: accept some risks in writing; unowned acceptance is just hope. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use risk-list when the request sounds like: "this work comes up", "help me with risk list", or any task where skipping list risks as cause, event, impact: if X happens, Y breaks, costing Z would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For risk-list, the evidence must cover the final step: accept some risks in writing; unowned acceptance is just hope.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After risk-list: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair risk-list with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

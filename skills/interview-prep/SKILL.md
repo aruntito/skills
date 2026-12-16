@@ -140,6 +140,19 @@ Stop before the damage spreads. For interview-prep, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: follow up once, specific and brief, referencing the conversation. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use interview-prep when the request sounds like: "this work comes up", "help me with interview prep", or any task where skipping research the company and role; connect your proof to their problems would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For interview-prep, the evidence must cover the final step: follow up once, specific and brief, referencing the conversation.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After interview-prep: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair interview-prep with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

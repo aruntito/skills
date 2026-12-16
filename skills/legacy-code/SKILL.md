@@ -137,6 +137,19 @@ Stop before the damage spreads. For legacy-code, first protect what cannot be re
 
 **How do I know it worked?** The last step is done and evidenced: budget modernisation as risk reduction with measurable payoff. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use legacy-code when the request sounds like: "this work comes up", "help me with legacy code", or any task where skipping map entry points, data flows and who depends on what before changing would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For legacy-code, the evidence must cover the final step: budget modernisation as risk reduction with measurable payoff.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After legacy-code: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair legacy-code with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

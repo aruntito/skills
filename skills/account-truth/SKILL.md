@@ -170,6 +170,19 @@ Stop before the damage spreads. For account-truth, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: the result is verified. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use account-truth when the request sounds like: "created, submitted, pending, scheduled, published and verified must stay separate", "help me with account truth", or any task where skipping the first step would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For account-truth, the evidence must cover the final step: the verified result.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After account-truth: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair account-truth with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

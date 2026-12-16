@@ -144,6 +144,19 @@ Stop before the damage spreads. For content-fresh, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: **Write from real material:** actual decisions, numbers you can prove, mistakes you made. Invented milestones repeat fastest because there is nothing specific in them. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use content-fresh when the request sounds like: "a queue sounds repetitive, or when every post says the same thing in different words", "help me with content fresh", or any task where skipping **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For content-fresh, the evidence must cover the final step: **Write from real material:** actual decisions, numbers you can prove, mistakes you made. Invented milestones repeat fastest because there is nothing specific in them.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After content-fresh: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair content-fresh with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

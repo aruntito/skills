@@ -140,6 +140,19 @@ Stop before the damage spreads. For api-contracts, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: document with real examples and test the contract, not just the handler. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use api-contracts when the request sounds like: "this work comes up", "help me with api contracts", or any task where skipping **Define the contract first:** inputs, outputs, errors, status codes, examples for each would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For api-contracts, the evidence must cover the final step: document with real examples and test the contract, not just the handler.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After api-contracts: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair api-contracts with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

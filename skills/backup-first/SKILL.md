@@ -144,6 +144,19 @@ Stop before the damage spreads. For backup-first, first protect what cannot be r
 
 **How do I know it worked?** The last step is done and evidenced: **Record what was removed:** list, date, reason, backup location. Future you will ask. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use backup-first when the request sounds like: "this work comes up", "help me with backup first", or any task where skipping **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For backup-first, the evidence must cover the final step: **Record what was removed:** list, date, reason, backup location. Future you will ask.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After backup-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair backup-first with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

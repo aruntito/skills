@@ -145,6 +145,19 @@ Stop before the damage spreads. For memory-system, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: secrets never stored in notes. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use memory-system when the request sounds like: "this work comes up", "help me with memory system", or any task where skipping capture fast in one inbox would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For memory-system, the evidence must cover the final step: secrets never stored in notes.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After memory-system: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair memory-system with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

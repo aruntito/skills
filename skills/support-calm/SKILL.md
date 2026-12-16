@@ -140,6 +140,19 @@ Stop before the damage spreads. For support-calm, first protect what cannot be r
 
 **How do I know it worked?** The last step is done and evidenced: close the loop after resolution; check the fix worked for them. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use support-calm when the request sounds like: "this work comes up", "help me with support calm", or any task where skipping answer the actual problem first, in plain words, with what happens next and when would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For support-calm, the evidence must cover the final step: close the loop after resolution; check the fix worked for them.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After support-calm: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair support-calm with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

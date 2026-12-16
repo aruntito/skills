@@ -140,6 +140,19 @@ Stop before the damage spreads. For observability, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: review alerts monthly; delete the ones nobody acts on. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use observability when the request sounds like: "this work comes up", "help me with observability", or any task where skipping structured logs with request IDs; never log secrets or personal data would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For observability, the evidence must cover the final step: review alerts monthly; delete the ones nobody acts on.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After observability: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair observability with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

@@ -140,6 +140,19 @@ Stop before the damage spreads. For publish-check, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: scheduled is not published. Verify live after the scheduled time and keep the URL. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use publish-check when the request sounds like: "this work comes up", "help me with publish check", or any task where skipping **Facts checked:** names, numbers, dates, links clicked and working would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For publish-check, the evidence must cover the final step: scheduled is not published. Verify live after the scheduled time and keep the URL.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After publish-check: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair publish-check with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

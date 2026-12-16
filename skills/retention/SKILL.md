@@ -145,6 +145,19 @@ Stop before the damage spreads. For retention, first protect what cannot be recr
 
 **How do I know it worked?** The last step is done and evidenced: reasons recorded and ranked. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use retention when the request sounds like: "this work comes up", "help me with retention", or any task where skipping cohort retention curves before tactics would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For retention, the evidence must cover the final step: reasons recorded and ranked.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After retention: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair retention with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

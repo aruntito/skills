@@ -140,6 +140,19 @@ Stop before the damage spreads. For edit-hard, first protect what cannot be recr
 
 **How do I know it worked?** The last step is done and evidenced: end on the point, not a summary of the point. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use edit-hard when the request sounds like: "this work comes up", "help me with edit hard", or any task where skipping cut the first paragraph and see if anything is lost. Usually it was throat-clearing would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For edit-hard, the evidence must cover the final step: end on the point, not a summary of the point.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After edit-hard: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair edit-hard with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

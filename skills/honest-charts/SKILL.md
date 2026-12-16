@@ -140,6 +140,19 @@ Stop before the damage spreads. For honest-charts, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: sort, group and annotate the point that matters instead of decorating all of them. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use honest-charts when the request sounds like: "a chart looks impressive but misleads", "help me with honest charts", or any task where skipping start bar charts at zero; if you truncate, say so loudly would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For honest-charts, the evidence must cover the final step: sort, group and annotate the point that matters instead of decorating all of them.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After honest-charts: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair honest-charts with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

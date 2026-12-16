@@ -153,6 +153,19 @@ Stop before the damage spreads. For think-first, first protect what cannot be re
 
 **How do I know it worked?** The last step is done and evidenced: **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use think-first when the request sounds like: "this work comes up", "help me with think first", or any task where skipping **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For think-first, the evidence must cover the final step: **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After think-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair think-first with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

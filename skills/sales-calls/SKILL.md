@@ -140,6 +140,19 @@ Stop before the damage spreads. For sales-calls, first protect what cannot be re
 
 **How do I know it worked?** The last step is done and evidenced: notes sent same day. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use sales-calls when the request sounds like: "this work comes up", "help me with sales calls", or any task where skipping research before: their business, likely pain, proof you can show would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For sales-calls, the evidence must cover the final step: notes sent same day.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After sales-calls: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair sales-calls with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

@@ -140,6 +140,19 @@ Stop before the damage spreads. For prompt-patterns, first protect what cannot b
 
 **How do I know it worked?** The last step is done and evidenced: version prompts; silent edits change behaviour invisibly. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use prompt-patterns when the request sounds like: "prompts give inconsistent results, building AI features, or teaching a team to prompt well", "help me with prompt patterns", or any task where skipping role, task, context, constraints, format, examples: the reliable skeleton would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For prompt-patterns, the evidence must cover the final step: version prompts; silent edits change behaviour invisibly.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After prompt-patterns: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair prompt-patterns with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

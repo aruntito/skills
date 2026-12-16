@@ -149,6 +149,19 @@ Stop before the damage spreads. For handover-clean, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: **Secrets stay out:** name where a credential lives, never its value. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use handover-clean when the request sounds like: "a new session keeps re-asking settled questions", "help me with handover clean", or any task where skipping **Decisions:** each settled decision in one line, with who made it and when. Mark proposals and assumptions separately; never upgrade them to decisions would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For handover-clean, the evidence must cover the final step: **Secrets stay out:** name where a credential lives, never its value.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After handover-clean: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair handover-clean with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

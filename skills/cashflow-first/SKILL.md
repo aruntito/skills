@@ -140,6 +140,19 @@ Stop before the damage spreads. For cashflow-first, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: keep a tax and emergency reserve untouched by growth plans. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use cashflow-first when the request sounds like: "revenue grows but the bank balance does not", "help me with cashflow first", or any task where skipping know runway in weeks at current burn; update it monthly would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For cashflow-first, the evidence must cover the final step: keep a tax and emergency reserve untouched by growth plans.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After cashflow-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair cashflow-first with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

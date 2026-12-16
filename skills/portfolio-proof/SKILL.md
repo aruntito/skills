@@ -140,6 +140,19 @@ Stop before the damage spreads. For portfolio-proof, first protect what cannot b
 
 **How do I know it worked?** The last step is done and evidenced: never invent employers, metrics, degrees or testimonials. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use portfolio-proof when the request sounds like: "work exists but nobody can see or verify it", "help me with portfolio proof", or any task where skipping lead with outcomes and links: live product, repo, numbers with sources would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For portfolio-proof, the evidence must cover the final step: never invent employers, metrics, degrees or testimonials.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After portfolio-proof: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair portfolio-proof with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

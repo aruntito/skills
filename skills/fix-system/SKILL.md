@@ -144,6 +144,19 @@ Stop before the damage spreads. For fix-system, first protect what cannot be rec
 
 **How do I know it worked?** The last step is done and evidenced: **Verify rendered, everywhere:** re-audit the same route list after the fix and report any route still differing by name. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use fix-system when the request sounds like: "this work comes up", "help me with fix system", or any task where skipping **Name the system:** design tokens, shared layout, components, theme state, brand assets. One source for each would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For fix-system, the evidence must cover the final step: **Verify rendered, everywhere:** re-audit the same route list after the fix and report any route still differing by name.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After fix-system: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair fix-system with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

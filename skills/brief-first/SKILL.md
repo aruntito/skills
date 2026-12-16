@@ -156,6 +156,19 @@ Stop before the damage spreads. For brief-first, first protect what cannot be re
 
 **How do I know it worked?** The last step is done and evidenced: **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use brief-first when the request sounds like: "a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill", "help me with brief first", or any task where skipping **Outcome:** what finished looks like, and who it is for would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For brief-first, the evidence must cover the final step: **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After brief-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair brief-first with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

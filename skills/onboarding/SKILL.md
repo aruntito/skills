@@ -145,6 +145,19 @@ Stop before the damage spreads. For onboarding, first protect what cannot be rec
 
 **How do I know it worked?** The last step is done and evidenced: fix the biggest leak first. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use onboarding when the request sounds like: "this work comes up", "help me with onboarding", or any task where skipping time to first value measured and minimised ruthlessly would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For onboarding, the evidence must cover the final step: fix the biggest leak first.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After onboarding: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair onboarding with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

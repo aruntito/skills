@@ -140,6 +140,19 @@ Stop before the damage spreads. For meetings-end, first protect what cannot be r
 
 **How do I know it worked?** The last step is done and evidenced: recurring meetings re-justify themselves monthly or die. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use meetings-end when the request sounds like: "this work comes up", "help me with meetings end", or any task where skipping purpose and decision needed in the invite, or cancel it would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For meetings-end, the evidence must cover the final step: recurring meetings re-justify themselves monthly or die.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After meetings-end: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair meetings-end with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
