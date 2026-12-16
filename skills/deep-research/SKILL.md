@@ -1,6 +1,6 @@
 ---
 name: deep-research
-description: "Research topics deeply with sources you can defend. Use when investigating markets, technology, competitors or claims before deciding or publishing. Covers question and decision defined before searching; primary sources first; triangulate important claims across independent sources; note dates, incentives and what each source cannot prove. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Research topics deeply with sources you can defend. Use when investigating markets, technology, competitors or claims before deciding or publishing. Covers question and decision defined before searching; primary sources first; triangulate important claims across independent sources; note dates, incentives and what each source cannot prove. For anyone doing deep research with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -61,11 +61,11 @@ Read it top to bottom. Each box in deep research must leave evidence the next bo
 
 Scenario: you are investigating markets, technology, competitors or claims before deciding or publishing. A careful run:
 
-1. Question and decision defined before searching.. Evidence noted before moving on.
-2. Primary sources first: docs, data, filings, original studies.. Evidence noted before moving on.
-3. Triangulate important claims across independent sources.. Evidence noted before moving on.
-4. Note dates, incentives and what each source cannot prove.. Evidence noted before moving on.
-5. Synthesise with citations and explicit unknowns.. Evidence noted before moving on.
+1. Question and decision defined before searching..
+2. Primary sources first: docs, data, filings, original studies..
+3. Triangulate important claims across independent sources..
+4. Note dates, incentives and what each source cannot prove..
+5. Synthesise with citations and explicit unknowns..
 
 The output is the deep-research result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -77,11 +77,11 @@ The output is the deep-research result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Question and decision defined before searc
-- [ ] Primary sources first
-- [ ] Triangulate important claims across indepe
-- [ ] Note dates incentives and what each source
-- [ ] Synthesise with citations and explicit unk
+- [ ] Question and decision defined before searching
+- [ ] Primary sources first: docs, data, filings, original studies
+- [ ] Triangulate important claims across independent sources
+- [ ] Note dates, incentives and what each source cannot prove
+- [ ] Synthesise with citations and explicit unknowns
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -96,7 +96,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 8. Description length: 553 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 420 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for deep research: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -147,8 +147,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After deep-research: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: question and decision defined before searching skipped, output looks finished, mistakes surface late.
+After deep-research: synthesise with citations and explicit unknowns is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

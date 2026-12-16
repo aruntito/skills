@@ -1,6 +1,6 @@
 ---
 name: content-fresh
-description: "Create content across platforms without repeating the same angle, phrase or format. Use when planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words. Covers Audit the queue first.** Read scheduled and recent posts together.; Rotate fields; Rotate formats; One angle per piece.** If a draft repeats a recent angle, change. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Create content across platforms without repeating the same angle, phrase or format. Use when planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words. Covers Audit the queue first.** Read scheduled and recent posts together.; Rotate fields; Rotate formats; One angle per piece.** If a draft repeats a recent angle, change. For anyone doing content fresh with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -66,12 +66,12 @@ Read it top to bottom. Each box in content fresh must leave evidence the next bo
 
 Scenario: you are planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words. A careful run:
 
-1. **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new.. Evidence noted before moving on.
-2. **Rotate fields:** product, design, brand, marketing, pricing, support, distribution, technology, founder decisions. Your full professional range, not one lane.. Evidence noted before moving on.
-3. **Rotate formats:** observation, question, framework, lesson, contrarian take, checklist, story, teardown. No two consecutive posts in the same format.. Evidence noted before moving on.
-4. **One angle per piece.** If a draft repeats a recent angle, change the angle or kill the draft. Rewording is not variety.. Evidence noted before moving on.
-5. **Platform-unique:** each platform gets its own version written for its audience and format. Mirrored text is a repeat with extra steps.. Evidence noted before moving on.
-6. **Write from real material:** actual decisions, numbers you can prove, mistakes you made. Invented milestones repeat fastest because there is nothing specific in them.. Evidence noted before moving on.
+1. **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new..
+2. **Rotate fields:** product, design, brand, marketing, pricing, support, distribution, technology, founder decisions. Your full professional range, not one lane..
+3. **Rotate formats:** observation, question, framework, lesson, contrarian take, checklist, story, teardown. No two consecutive posts in the same format..
+4. **One angle per piece.** If a draft repeats a recent angle, change the angle or kill the draft. Rewording is not variety..
+5. **Platform-unique:** each platform gets its own version written for its audience and format. Mirrored text is a repeat with extra steps..
+6. **Write from real material:** actual decisions, numbers you can prove, mistakes you made. Invented milestones repeat fastest because there is nothing specific in them..
 
 The output is the content-fresh result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -83,12 +83,12 @@ The output is the content-fresh result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Audit the queue first Read scheduled and r
-- [ ] Rotate fields
-- [ ] Rotate formats
-- [ ] One angle per piece If a draft repeats a r
-- [ ] Platformunique
-- [ ] Write from real material
+- [ ] **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new
+- [ ] **Rotate fields:** product, design, brand, marketing, pricing, support, distribution, technology, founder decisions. Your full professional range, not one lane
+- [ ] **Rotate formats:** observation, question, framework, lesson, contrarian take, checklist, story, teardown. No two consecutive posts in the same format
+- [ ] **One angle per piece.** If a draft repeats a recent angle, change the angle or kill the draft. Rewording is not variety
+- [ ] **Platform-unique:** each platform gets its own version written for its audience and format. Mirrored text is a repeat with extra steps
+- [ ] **Write from real material:** actual decisions, numbers you can prove, mistakes you made. Invented milestones repeat fastest because there is nothing specific in them
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -103,7 +103,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 603 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 470 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for content fresh: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -154,8 +154,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After content-fresh: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new skipped, output looks finished, mistakes surface late.
+After content-fresh: **Write from real material:** actual decisions, numbers you can prove, mistakes you made. Invented milestones repeat fastest because there is nothing specific in them is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

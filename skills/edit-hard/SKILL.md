@@ -1,6 +1,6 @@
 ---
 name: edit-hard
-description: "Edit writing down to what earns its place. Use when a draft is long, soft, repetitive or corporate, before publishing posts, pages, emails or documents. Covers cut the first paragraph and see if anything is lost. Usually it was; one idea per sentence, one point per paragraph, strongest line first; Delete filler; replace abstractions with the concrete thing. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Edit writing down to what earns its place. Use when a draft is long, soft, repetitive or corporate, before publishing posts, pages, emails or documents. Covers cut the first paragraph and see if anything is lost. Usually it was; one idea per sentence, one point per paragraph, strongest line first; Delete filler; replace abstractions with the concrete thing. For anyone doing edit hard with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in edit hard must leave evidence the next box ca
 
 Scenario: you are a draft is long, soft, repetitive or corporate, before publishing posts, pages, emails or documents. A careful run:
 
-1. Cut the first paragraph and see if anything is lost. Usually it was throat-clearing.. Evidence noted before moving on.
-2. One idea per sentence, one point per paragraph, strongest line first.. Evidence noted before moving on.
-3. **Delete filler:** really, just, very, in order to, due to the fact that.. Evidence noted before moving on.
-4. Replace abstractions with the concrete thing: numbers, names, examples.. Evidence noted before moving on.
-5. Read it aloud. Where you stumble, the reader stops.. Evidence noted before moving on.
-6. End on the point, not a summary of the point.. Evidence noted before moving on.
+1. Cut the first paragraph and see if anything is lost. Usually it was throat-clearing..
+2. One idea per sentence, one point per paragraph, strongest line first..
+3. **Delete filler:** really, just, very, in order to, due to the fact that..
+4. Replace abstractions with the concrete thing: numbers, names, examples..
+5. Read it aloud. Where you stumble, the reader stops..
+6. End on the point, not a summary of the point..
 
 The output is the edit-hard result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the edit-hard result plus its evidence trail: checked, changed, st
 
 ## Finish checklist
 
-- [ ] Cut the first paragraph and see if anythin
-- [ ] One idea per sentence one point per paragr
-- [ ] Delete filler
-- [ ] Replace abstractions with the concrete thi
-- [ ] Read it aloud Where you stumble the reader
-- [ ] End on the point not a summary of the poin
+- [ ] Cut the first paragraph and see if anything is lost. Usually it was throat-clearing
+- [ ] One idea per sentence, one point per paragraph, strongest line first
+- [ ] **Delete filler:** really, just, very, in order to, due to the fact that
+- [ ] Replace abstractions with the concrete thing: numbers, names, examples
+- [ ] Read it aloud. Where you stumble, the reader stops
+- [ ] End on the point, not a summary of the point
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 571 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 434 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for edit hard: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After edit-hard: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: cut the first paragraph and see if anything is lost. Usually it was throat-clearing skipped, output looks finished, mistakes surface late.
+After edit-hard: end on the point, not a summary of the point is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

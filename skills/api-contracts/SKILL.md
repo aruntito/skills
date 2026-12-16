@@ -1,6 +1,6 @@
 ---
 name: api-contracts
-description: "Design and change APIs without breaking consumers. Use when creating endpoints, changing request or response shapes, versioning, or integrating a third-party API. Covers Define the contract first; Errors are part of the contract; additive changes are safe; validate at the boundary, trust nothing from the client, return the. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Design and change APIs without breaking consumers. Use when creating endpoints, changing request or response shapes, versioning, or integrating a third-party API. Covers Define the contract first; Errors are part of the contract; additive changes are safe; validate at the boundary, trust nothing from the client, return the. For anyone doing api contracts with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in api contracts must leave evidence the next bo
 
 Scenario: you are creating endpoints, changing request or response shapes, versioning, or integrating a third-party API. A careful run:
 
-1. **Define the contract first:** inputs, outputs, errors, status codes, examples for each.. Evidence noted before moving on.
-2. **Errors are part of the contract:** stable codes, plain messages, no stack traces to clients.. Evidence noted before moving on.
-3. Additive changes are safe; renames, removals and type changes are breaking. Version them.. Evidence noted before moving on.
-4. Validate at the boundary, trust nothing from the client, return the exact field that failed.. Evidence noted before moving on.
-5. Paginate lists, cap payloads, and make writes idempotent where retries happen.. Evidence noted before moving on.
-6. Document with real examples and test the contract, not just the handler.. Evidence noted before moving on.
+1. **Define the contract first:** inputs, outputs, errors, status codes, examples for each..
+2. **Errors are part of the contract:** stable codes, plain messages, no stack traces to clients..
+3. Additive changes are safe; renames, removals and type changes are breaking. Version them..
+4. Validate at the boundary, trust nothing from the client, return the exact field that failed..
+5. Paginate lists, cap payloads, and make writes idempotent where retries happen..
+6. Document with real examples and test the contract, not just the handler..
 
 The output is the api-contracts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the api-contracts result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Define the contract first
-- [ ] Errors are part of the contract
-- [ ] Additive changes are safe
-- [ ] Validate at the boundary trust nothing fro
-- [ ] Paginate lists cap payloads and make write
-- [ ] Document with real examples and test the c
+- [ ] **Define the contract first:** inputs, outputs, errors, status codes, examples for each
+- [ ] **Errors are part of the contract:** stable codes, plain messages, no stack traces to clients
+- [ ] Additive changes are safe; renames, removals and type changes are breaking. Version them
+- [ ] Validate at the boundary, trust nothing from the client, return the exact field that failed
+- [ ] Paginate lists, cap payloads, and make writes idempotent where retries happen
+- [ ] Document with real examples and test the contract, not just the handler
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 537 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 404 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for api contracts: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After api-contracts: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Define the contract first:** inputs, outputs, errors, status codes, examples for each skipped, output looks finished, mistakes surface late.
+After api-contracts: document with real examples and test the contract, not just the handler is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

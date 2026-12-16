@@ -1,6 +1,6 @@
 ---
 name: fast-default
-description: "Make websites and apps fast by default instead of optimising later. Use when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Covers Ship less; compress and size images for their display size; cache static assets hard, version file names, keep HTML fresh; render the main content first. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Make websites and apps fast by default instead of optimising later. Use when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Covers Ship less; compress and size images for their display size; cache static assets hard, version file names, keep HTML fresh; render the main content first. For anyone doing fast default with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in fast default must leave evidence the next box
 
 Scenario: you are building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. A careful run:
 
-1. **Ship less:** every script, font and image must earn its bytes.. Evidence noted before moving on.
-2. Compress and size images for their display size; lazy-load below the fold.. Evidence noted before moving on.
-3. Cache static assets hard, version file names, keep HTML fresh.. Evidence noted before moving on.
-4. Render the main content first; defer everything the first screen does not need.. Evidence noted before moving on.
-5. Measure on a mid-range phone on real network, not your desk machine.. Evidence noted before moving on.
-6. Set a budget and check it in CI; regressions need a named reason.. Evidence noted before moving on.
+1. **Ship less:** every script, font and image must earn its bytes..
+2. Compress and size images for their display size; lazy-load below the fold..
+3. Cache static assets hard, version file names, keep HTML fresh..
+4. Render the main content first; defer everything the first screen does not need..
+5. Measure on a mid-range phone on real network, not your desk machine..
+6. Set a budget and check it in CI; regressions need a named reason..
 
 The output is the fast-default result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the fast-default result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Ship less
-- [ ] Compress and size images for their display
-- [ ] Cache static assets hard version file name
-- [ ] Render the main content first
-- [ ] Measure on a midrange phone on real networ
-- [ ] Set a budget and check it in CI
+- [ ] **Ship less:** every script, font and image must earn its bytes
+- [ ] Compress and size images for their display size; lazy-load below the fold
+- [ ] Cache static assets hard, version file names, keep HTML fresh
+- [ ] Render the main content first; defer everything the first screen does not need
+- [ ] Measure on a mid-range phone on real network, not your desk machine
+- [ ] Set a budget and check it in CI; regressions need a named reason
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 560 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 426 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for fast default: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After fast-default: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Ship less:** every script, font and image must earn its bytes skipped, output looks finished, mistakes surface late.
+After fast-default: set a budget and check it in CI; regressions need a named reason is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

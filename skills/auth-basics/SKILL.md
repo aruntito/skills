@@ -1,6 +1,6 @@
 ---
 name: auth-basics
-description: "Get authentication and authorisation right without inventing your own. Use when adding login, sessions, tokens, roles, permissions or password flows to an app. Covers use a proven provider or library. Never roll your own password; authentication is who you are; hash passwords with a modern algorithm, expire sessions, rotate; Least privilege by default. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Get authentication and authorisation right without inventing your own. Use when adding login, sessions, tokens, roles, permissions or password flows to an app. Covers use a proven provider or library. Never roll your own password; authentication is who you are; hash passwords with a modern algorithm, expire sessions, rotate; Least privilege by default. For anyone doing auth basics with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in auth basics must leave evidence the next box 
 
 Scenario: you are adding login, sessions, tokens, roles, permissions or password flows to an app. A careful run:
 
-1. Use a proven provider or library. Never roll your own password hashing, token format or session logic.. Evidence noted before moving on.
-2. Authentication is who you are; authorisation is what you may do. Check both, on the server, every request.. Evidence noted before moving on.
-3. Hash passwords with a modern algorithm, expire sessions, rotate tokens, revoke on logout and password change.. Evidence noted before moving on.
-4. **Least privilege by default:** roles grant the minimum, admin is explicit and audited.. Evidence noted before moving on.
-5. Rate-limit login and reset flows; reset links expire and work once.. Evidence noted before moving on.
-6. Never put secrets, tokens or personal data in URLs, logs or client storage you do not control.. Evidence noted before moving on.
+1. Use a proven provider or library. Never roll your own password hashing, token format or session logic..
+2. Authentication is who you are; authorisation is what you may do. Check both, on the server, every request..
+3. Hash passwords with a modern algorithm, expire sessions, rotate tokens, revoke on logout and password change..
+4. **Least privilege by default:** roles grant the minimum, admin is explicit and audited..
+5. Rate-limit login and reset flows; reset links expire and work once..
+6. Never put secrets, tokens or personal data in URLs, logs or client storage you do not control..
 
 The output is the auth-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the auth-basics result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Use a proven provider or library Never rol
-- [ ] Authentication is who you are
-- [ ] Hash passwords with a modern algorithm exp
-- [ ] Least privilege by default
-- [ ] Ratelimit login and reset flows
-- [ ] Never put secrets tokens or personal data
+- [ ] Use a proven provider or library. Never roll your own password hashing, token format or session logic
+- [ ] Authentication is who you are; authorisation is what you may do. Check both, on the server, every request
+- [ ] Hash passwords with a modern algorithm, expire sessions, rotate tokens, revoke on logout and password change
+- [ ] **Least privilege by default:** roles grant the minimum, admin is explicit and audited
+- [ ] Rate-limit login and reset flows; reset links expire and work once
+- [ ] Never put secrets, tokens or personal data in URLs, logs or client storage you do not control
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 566 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 431 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for auth basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After auth-basics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: use a proven provider or library. Never roll your own password hashing, token format or session logic skipped, output looks finished, mistakes surface late.
+After auth-basics: never put secrets, tokens or personal data in URLs, logs or client storage you do not control is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

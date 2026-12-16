@@ -1,6 +1,6 @@
 ---
 name: retention
-description: "Build retention through habit and value, not dark patterns. Use when churn is high, engagement fades after signup, or designing notifications and streaks. Covers cohort retention curves before tactics; find where value drops; trigger, action, reward, investment loop tied to real user benefit; notifications useful, timed, controllable. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build retention through habit and value, not dark patterns. Use when churn is high, engagement fades after signup, or designing notifications and streaks. Covers cohort retention curves before tactics; find where value drops; trigger, action, reward, investment loop tied to real user benefit; notifications useful, timed, controllable. For anyone doing retention with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in retention must leave evidence the next box ca
 
 Scenario: you are churn is high, engagement fades after signup, or designing notifications and streaks. A careful run:
 
-1. Cohort retention curves before tactics.. Evidence noted before moving on.
-2. Find where value drops.. Evidence noted before moving on.
-3. Trigger, action, reward, investment loop tied to real user benefit.. Evidence noted before moving on.
-4. Notifications useful, timed, controllable.. Evidence noted before moving on.
-5. Never guilt-based.. Evidence noted before moving on.
-6. Win-back honest: what changed, easy return, easy leave.. Evidence noted before moving on.
-7. Talk to churned users.. Evidence noted before moving on.
+1. Cohort retention curves before tactics..
+2. Find where value drops..
+3. Trigger, action, reward, investment loop tied to real user benefit..
+4. Notifications useful, timed, controllable..
+5. Never guilt-based..
+6. Win-back honest: what changed, easy return, easy leave..
+7. Talk to churned users..
 
 The output is the retention result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -84,10 +84,10 @@ The output is the retention result plus its evidence trail: checked, changed, st
 
 - [ ] Cohort retention curves before tactics
 - [ ] Find where value drops
-- [ ] Trigger action reward investment loop tied
-- [ ] Notifications useful timed controllable
-- [ ] Never guiltbased
-- [ ] Winback honest
+- [ ] Trigger, action, reward, investment loop tied to real user benefit
+- [ ] Notifications useful, timed, controllable
+- [ ] Never guilt-based
+- [ ] Win-back honest: what changed, easy return, easy leave
 - [ ] Talk to churned users
 - [ ] Reasons recorded and ranked
 - [ ] Result verified against the original request, not against effort spent
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 11. Description length: 548 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 411 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for retention: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After retention: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: cohort retention curves before tactics skipped, output looks finished, mistakes surface late.
+After retention: reasons recorded and ranked is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

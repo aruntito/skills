@@ -1,6 +1,6 @@
 ---
 name: publish-check
-description: "Publish posts, articles, videos and pages without the usual misses. Use before hitting publish on any platform, scheduling content, or releasing a page. Covers Facts checked; title and first line carry the point; platform-unique version, correct account, correct audience, correct; alt text, captions and accessibility basics in place. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Publish posts, articles, videos and pages without the usual misses. Use before hitting publish on any platform, scheduling content, or releasing a page. Covers Facts checked; title and first line carry the point; platform-unique version, correct account, correct audience, correct; alt text, captions and accessibility basics in place. For anyone doing publish check with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in publish check must leave evidence the next bo
 
 Scenario: you are before hitting publish on any platform, scheduling content, or releasing a page. A careful run:
 
-1. **Facts checked:** names, numbers, dates, links clicked and working.. Evidence noted before moving on.
-2. Title and first line carry the point; preview image and description set deliberately.. Evidence noted before moving on.
-3. Platform-unique version, correct account, correct audience, correct time zone.. Evidence noted before moving on.
-4. Alt text, captions and accessibility basics in place.. Evidence noted before moving on.
-5. Canonical URL set when cross-posting; original home gets the credit.. Evidence noted before moving on.
-6. Scheduled is not published. Verify live after the scheduled time and keep the URL.. Evidence noted before moving on.
+1. **Facts checked:** names, numbers, dates, links clicked and working..
+2. Title and first line carry the point; preview image and description set deliberately..
+3. Platform-unique version, correct account, correct audience, correct time zone..
+4. Alt text, captions and accessibility basics in place..
+5. Canonical URL set when cross-posting; original home gets the credit..
+6. Scheduled is not published. Verify live after the scheduled time and keep the URL..
 
 The output is the publish-check result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the publish-check result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Facts checked
-- [ ] Title and first line carry the point
-- [ ] Platformunique version correct account cor
-- [ ] Alt text captions and accessibility basics
-- [ ] Canonical URL set when crossposting
-- [ ] Scheduled is not published Verify live aft
+- [ ] **Facts checked:** names, numbers, dates, links clicked and working
+- [ ] Title and first line carry the point; preview image and description set deliberately
+- [ ] Platform-unique version, correct account, correct audience, correct time zone
+- [ ] Alt text, captions and accessibility basics in place
+- [ ] Canonical URL set when cross-posting; original home gets the credit
+- [ ] Scheduled is not published. Verify live after the scheduled time and keep the URL
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 547 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 414 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for publish check: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After publish-check: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Facts checked:** names, numbers, dates, links clicked and working skipped, output looks finished, mistakes surface late.
+After publish-check: scheduled is not published. Verify live after the scheduled time and keep the URL is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

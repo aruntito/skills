@@ -1,6 +1,6 @@
 ---
 name: honest-estimates
-description: "Estimate work with ranges and evidence instead of single fake numbers. Use when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Covers break work into pieces you have done before; give a range with confidence; name unknowns explicitly; use past actuals from similar work over gut feel, including review. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Estimate work with ranges and evidence instead of single fake numbers. Use when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Covers break work into pieces you have done before; give a range with confidence; name unknowns explicitly; use past actuals from similar work over gut feel, including review. For anyone doing honest estimates with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in honest estimates must leave evidence the next
 
 Scenario: you are quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. A careful run:
 
-1. Break work into pieces you have done before; estimate pieces, not the whole.. Evidence noted before moving on.
-2. Give a range with confidence: best, likely, worst, and what drives the worst.. Evidence noted before moving on.
-3. Name unknowns explicitly; unknown work gets a discovery timebox first.. Evidence noted before moving on.
-4. Use past actuals from similar work over gut feel, including review and waiting time.. Evidence noted before moving on.
-5. Re-estimate at milestones and say what changed; early warning is a feature.. Evidence noted before moving on.
-6. Never let the desired date edit the estimate; negotiate scope instead.. Evidence noted before moving on.
+1. Break work into pieces you have done before; estimate pieces, not the whole..
+2. Give a range with confidence: best, likely, worst, and what drives the worst..
+3. Name unknowns explicitly; unknown work gets a discovery timebox first..
+4. Use past actuals from similar work over gut feel, including review and waiting time..
+5. Re-estimate at milestones and say what changed; early warning is a feature..
+6. Never let the desired date edit the estimate; negotiate scope instead..
 
 The output is the honest-estimates result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the honest-estimates result plus its evidence trail: checked, chan
 
 ## Finish checklist
 
-- [ ] Break work into pieces you have done befor
-- [ ] Give a range with confidence
-- [ ] Name unknowns explicitly
-- [ ] Use past actuals from similar work over gu
-- [ ] Reestimate at milestones and say what chan
-- [ ] Never let the desired date edit the estima
+- [ ] Break work into pieces you have done before; estimate pieces, not the whole
+- [ ] Give a range with confidence: best, likely, worst, and what drives the worst
+- [ ] Name unknowns explicitly; unknown work gets a discovery timebox first
+- [ ] Use past actuals from similar work over gut feel, including review and waiting time
+- [ ] Re-estimate at milestones and say what changed; early warning is a feature
+- [ ] Never let the desired date edit the estimate; negotiate scope instead
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 572 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 442 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for honest estimates: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After honest-estimates: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: break work into pieces you have done before; estimate pieces, not the whole skipped, output looks finished, mistakes surface late.
+After honest-estimates: never let the desired date edit the estimate; negotiate scope instead is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

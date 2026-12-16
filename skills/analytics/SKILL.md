@@ -1,6 +1,6 @@
 ---
 name: analytics
-description: "Set up product analytics that answer questions. Use when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. Covers define events from decisions; naming convention documented; properties consistent across platforms; verify events in debug view before shipping. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Set up product analytics that answer questions. Use when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. Covers define events from decisions; naming convention documented; properties consistent across platforms; verify events in debug view before shipping. For anyone doing analytics with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,13 +63,13 @@ Read it top to bottom. Each box in analytics must leave evidence the next box ca
 
 Scenario: you are instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. A careful run:
 
-1. Define events from decisions: activation, conversion, retention, revenue.. Evidence noted before moving on.
-2. Naming convention documented.. Evidence noted before moving on.
-3. Properties consistent across platforms.. Evidence noted before moving on.
-4. Verify events in debug view before shipping.. Evidence noted before moving on.
-5. Broken tracking lies quietly.. Evidence noted before moving on.
-6. Privacy: consent, minimisation, no sensitive data in properties.. Evidence noted before moving on.
-7. Dashboards reviewed weekly or deleted.. Evidence noted before moving on.
+1. Define events from decisions: activation, conversion, retention, revenue..
+2. Naming convention documented..
+3. Properties consistent across platforms..
+4. Verify events in debug view before shipping..
+5. Broken tracking lies quietly..
+6. Privacy: consent, minimisation, no sensitive data in properties..
+7. Dashboards reviewed weekly or deleted..
 
 The output is the analytics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,12 +81,12 @@ The output is the analytics result plus its evidence trail: checked, changed, st
 
 ## Finish checklist
 
-- [ ] Define events from decisions
+- [ ] Define events from decisions: activation, conversion, retention, revenue
 - [ ] Naming convention documented
 - [ ] Properties consistent across platforms
-- [ ] Verify events in debug view before shippin
+- [ ] Verify events in debug view before shipping
 - [ ] Broken tracking lies quietly
-- [ ] Privacy
+- [ ] Privacy: consent, minimisation, no sensitive data in properties
 - [ ] Dashboards reviewed weekly or deleted
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 511 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 374 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for analytics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After analytics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: define events from decisions: activation, conversion, retention, revenue skipped, output looks finished, mistakes surface late.
+After analytics: dashboards reviewed weekly or deleted is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

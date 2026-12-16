@@ -1,6 +1,6 @@
 ---
 name: memory-system
-description: "Build a personal or team memory system that resurfaces what matters. Use when notes pile up unused, context is lost between tools or AI sessions, or decisions get forgotten. Covers capture fast in one inbox; process weekly into projects and references; notes titled by future search terms, linked to decisions and people; decisions, preferences and corrections stored separately from raw. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build a personal or team memory system that resurfaces what matters. Use when notes pile up unused, context is lost between tools or AI sessions, or decisions get forgotten. Covers capture fast in one inbox; process weekly into projects and references; notes titled by future search terms, linked to decisions and people; decisions, preferences and corrections stored separately from raw. For anyone doing memory system with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in memory system must leave evidence the next bo
 
 Scenario: you are notes pile up unused, context is lost between tools or AI sessions, or decisions get forgotten. A careful run:
 
-1. Capture fast in one inbox.. Evidence noted before moving on.
-2. Process weekly into projects and references.. Evidence noted before moving on.
-3. Notes titled by future search terms, linked to decisions and people.. Evidence noted before moving on.
-4. Decisions, preferences and corrections stored separately from raw notes.. Evidence noted before moving on.
-5. Review cadence resurfaces active material.. Evidence noted before moving on.
-6. Archive the rest.. Evidence noted before moving on.
-7. AI context exported deliberately.. Evidence noted before moving on.
+1. Capture fast in one inbox..
+2. Process weekly into projects and references..
+3. Notes titled by future search terms, linked to decisions and people..
+4. Decisions, preferences and corrections stored separately from raw notes..
+5. Review cadence resurfaces active material..
+6. Archive the rest..
+7. AI context exported deliberately..
 
 The output is the memory-system result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -83,9 +83,9 @@ The output is the memory-system result plus its evidence trail: checked, changed
 ## Finish checklist
 
 - [ ] Capture fast in one inbox
-- [ ] Process weekly into projects and reference
-- [ ] Notes titled by future search terms linked
-- [ ] Decisions preferences and corrections stor
+- [ ] Process weekly into projects and references
+- [ ] Notes titled by future search terms, linked to decisions and people
+- [ ] Decisions, preferences and corrections stored separately from raw notes
 - [ ] Review cadence resurfaces active material
 - [ ] Archive the rest
 - [ ] AI context exported deliberately
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 11. Description length: 600 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 467 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for memory system: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After memory-system: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: capture fast in one inbox skipped, output looks finished, mistakes surface late.
+After memory-system: secrets never stored in notes is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

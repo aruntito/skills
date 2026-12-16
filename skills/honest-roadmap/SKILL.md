@@ -1,6 +1,6 @@
 ---
 name: honest-roadmap
-description: "Build roadmaps that survive contact with reality. Use when planning product quarters, sharing roadmaps publicly, or when dates keep slipping and trust is dropping. Covers now, next, later horizons; every item names the problem and outcome, not just the feature; show dependencies and capacity; mark confidence per item and what would change it. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build roadmaps that survive contact with reality. Use when planning product quarters, sharing roadmaps publicly, or when dates keep slipping and trust is dropping. Covers now, next, later horizons; every item names the problem and outcome, not just the feature; show dependencies and capacity; mark confidence per item and what would change it. For anyone doing honest roadmap with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in honest roadmap must leave evidence the next b
 
 Scenario: you are planning product quarters, sharing roadmaps publicly, or when dates keep slipping and trust is dropping. A careful run:
 
-1. Now, next, later horizons; dates only where confidence is earned.. Evidence noted before moving on.
-2. Every item names the problem and outcome, not just the feature.. Evidence noted before moving on.
-3. Show dependencies and capacity; a roadmap ignoring team size is fiction.. Evidence noted before moving on.
-4. Mark confidence per item and what would change it.. Evidence noted before moving on.
-5. Update on a cadence and say what moved and why; silent slips kill trust.. Evidence noted before moving on.
-6. Keep a public version simpler than the internal one; never promise unstaffed work.. Evidence noted before moving on.
+1. Now, next, later horizons; dates only where confidence is earned..
+2. Every item names the problem and outcome, not just the feature..
+3. Show dependencies and capacity; a roadmap ignoring team size is fiction..
+4. Mark confidence per item and what would change it..
+5. Update on a cadence and say what moved and why; silent slips kill trust..
+6. Keep a public version simpler than the internal one; never promise unstaffed work..
 
 The output is the honest-roadmap result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the honest-roadmap result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Now next later horizons
-- [ ] Every item names the problem and outcome n
-- [ ] Show dependencies and capacity
-- [ ] Mark confidence per item and what would ch
-- [ ] Update on a cadence and say what moved and
-- [ ] Keep a public version simpler than the int
+- [ ] Now, next, later horizons; dates only where confidence is earned
+- [ ] Every item names the problem and outcome, not just the feature
+- [ ] Show dependencies and capacity; a roadmap ignoring team size is fiction
+- [ ] Mark confidence per item and what would change it
+- [ ] Update on a cadence and say what moved and why; silent slips kill trust
+- [ ] Keep a public version simpler than the internal one; never promise unstaffed work
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 556 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 424 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for honest roadmap: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After honest-roadmap: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: now, next, later horizons; dates only where confidence is earned skipped, output looks finished, mistakes surface late.
+After honest-roadmap: keep a public version simpler than the internal one; never promise unstaffed work is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

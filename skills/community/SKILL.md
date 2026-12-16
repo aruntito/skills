@@ -1,6 +1,6 @@
 ---
 name: community
-description: "Build a community people stay in. Use when launching Discord, forum, group or audience community, or when members join and never speak. Covers start with a clear who and why; seed conversations yourself; recognise contributors publicly; rules few, enforced consistently, spam removed fast. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build a community people stay in. Use when launching Discord, forum, group or audience community, or when members join and never speak. Covers start with a clear who and why; seed conversations yourself; recognise contributors publicly; rules few, enforced consistently, spam removed fast. For anyone doing community with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in community must leave evidence the next box ca
 
 Scenario: you are launching Discord, forum, group or audience community, or when members join and never speak. A careful run:
 
-1. Start with a clear who and why; niche beats broad at the beginning.. Evidence noted before moving on.
-2. Seed conversations yourself; empty rooms stay empty.. Evidence noted before moving on.
-3. Recognise contributors publicly; status is the currency.. Evidence noted before moving on.
-4. Rules few, enforced consistently, spam removed fast.. Evidence noted before moving on.
-5. Rituals: weekly thread, showcase, office hours people can predict.. Evidence noted before moving on.
-6. Measure active contributors, not total members.. Evidence noted before moving on.
+1. Start with a clear who and why; niche beats broad at the beginning..
+2. Seed conversations yourself; empty rooms stay empty..
+3. Recognise contributors publicly; status is the currency..
+4. Rules few, enforced consistently, spam removed fast..
+5. Rituals: weekly thread, showcase, office hours people can predict..
+6. Measure active contributors, not total members..
 
 The output is the community result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the community result plus its evidence trail: checked, changed, st
 
 ## Finish checklist
 
-- [ ] Start with a clear who and why
-- [ ] Seed conversations yourself
-- [ ] Recognise contributors publicly
-- [ ] Rules few enforced consistently spam remov
-- [ ] Rituals
-- [ ] Measure active contributors not total memb
+- [ ] Start with a clear who and why; niche beats broad at the beginning
+- [ ] Seed conversations yourself; empty rooms stay empty
+- [ ] Recognise contributors publicly; status is the currency
+- [ ] Rules few, enforced consistently, spam removed fast
+- [ ] Rituals: weekly thread, showcase, office hours people can predict
+- [ ] Measure active contributors, not total members
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 501 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 364 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for community: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After community: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: start with a clear who and why; niche beats broad at the beginning skipped, output looks finished, mistakes surface late.
+After community: measure active contributors, not total members is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

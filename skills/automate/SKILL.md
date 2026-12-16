@@ -1,6 +1,6 @@
 ---
 name: automate
-description: "Automate repetitive work safely. Use when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. Covers list recurring tasks with time cost; automate highest repeat first; document manual process before automating it; automation of chaos is faster chaos. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Automate repetitive work safely. Use when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. Covers list recurring tasks with time cost; automate highest repeat first; document manual process before automating it; automation of chaos is faster chaos. For anyone doing automate with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -65,13 +65,13 @@ Read it top to bottom. Each box in automate must leave evidence the next box can
 
 Scenario: you are tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. A careful run:
 
-1. List recurring tasks with time cost.. Evidence noted before moving on.
-2. Automate highest repeat first.. Evidence noted before moving on.
-3. Document manual process before automating it.. Evidence noted before moving on.
-4. Automation of chaos is faster chaos.. Evidence noted before moving on.
-5. Human approval gates on money, messages and irreversible steps.. Evidence noted before moving on.
-6. Logs and failure alerts.. Evidence noted before moving on.
-7. Silent automation fails silently.. Evidence noted before moving on.
+1. List recurring tasks with time cost..
+2. Automate highest repeat first..
+3. Document manual process before automating it..
+4. Automation of chaos is faster chaos..
+5. Human approval gates on money, messages and irreversible steps..
+6. Logs and failure alerts..
+7. Silent automation fails silently..
 
 The output is the automate result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -85,9 +85,9 @@ The output is the automate result plus its evidence trail: checked, changed, sti
 
 - [ ] List recurring tasks with time cost
 - [ ] Automate highest repeat first
-- [ ] Document manual process before automating
+- [ ] Document manual process before automating it
 - [ ] Automation of chaos is faster chaos
-- [ ] Human approval gates on money messages and
+- [ ] Human approval gates on money, messages and irreversible steps
 - [ ] Logs and failure alerts
 - [ ] Silent automation fails silently
 - [ ] Review automations quarterly
@@ -106,7 +106,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 12. Description length: 506 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 12. Description length: 368 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for automate: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -157,8 +157,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After automate: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: list recurring tasks with time cost skipped, output looks finished, mistakes surface late.
+After automate: delete obsolete ones is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

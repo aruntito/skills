@@ -1,6 +1,6 @@
 ---
 name: secure-review
-description: "Review code for security flaws, not just correctness. Use when reviewing pull requests, AI-generated code, auth or payment changes, or before release. Covers trace data flow; check access control on every endpoint, including the boring read ones; look for secrets, debug endpoints, verbose errors and disabled checks; verify crypto and auth use proven libraries with safe defaults. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Review code for security flaws, not just correctness. Use when reviewing pull requests, AI-generated code, auth or payment changes, or before release. Covers trace data flow; check access control on every endpoint, including the boring read ones; look for secrets, debug endpoints, verbose errors and disabled checks; verify crypto and auth use proven libraries with safe defaults. For anyone doing secure review with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in secure review must leave evidence the next bo
 
 Scenario: you are reviewing pull requests, AI-generated code, auth or payment changes, or before release. A careful run:
 
-1. Trace data flow: where does input enter, where does it land, what checks it between?. Evidence noted before moving on.
-2. Check access control on every endpoint, including the boring read ones.. Evidence noted before moving on.
-3. Look for secrets, debug endpoints, verbose errors and disabled checks left behind.. Evidence noted before moving on.
-4. Verify crypto and auth use proven libraries with safe defaults.. Evidence noted before moving on.
-5. Test negative cases in review: wrong user, tampered ID, replayed request.. Evidence noted before moving on.
-6. Flag risky patterns even outside the diff; note them, do not silently expand scope.. Evidence noted before moving on.
+1. Trace data flow: where does input enter, where does it land, what checks it between?.
+2. Check access control on every endpoint, including the boring read ones..
+3. Look for secrets, debug endpoints, verbose errors and disabled checks left behind..
+4. Verify crypto and auth use proven libraries with safe defaults..
+5. Test negative cases in review: wrong user, tampered ID, replayed request..
+6. Flag risky patterns even outside the diff; note them, do not silently expand scope..
 
 The output is the secure-review result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the secure-review result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Trace data flow
-- [ ] Check access control on every endpoint inc
-- [ ] Look for secrets debug endpoints verbose e
-- [ ] Verify crypto and auth use proven librarie
-- [ ] Test negative cases in review
-- [ ] Flag risky patterns even outside the diff
+- [ ] Trace data flow: where does input enter, where does it land, what checks it between?
+- [ ] Check access control on every endpoint, including the boring read ones
+- [ ] Look for secrets, debug endpoints, verbose errors and disabled checks left behind
+- [ ] Verify crypto and auth use proven libraries with safe defaults
+- [ ] Test negative cases in review: wrong user, tampered ID, replayed request
+- [ ] Flag risky patterns even outside the diff; note them, do not silently expand scope
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 593 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 460 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for secure review: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After secure-review: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: trace data flow: where does input enter, where does it land, what checks it between? skipped, output looks finished, mistakes surface late.
+After secure-review: flag risky patterns even outside the diff; note them, do not silently expand scope is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

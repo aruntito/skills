@@ -1,6 +1,6 @@
 ---
 name: incident-ready
-description: "Respond to security incidents and outages calmly and in order. Use when something is breached, down, leaking or behaving like an attack, or preparing a runbook before it happens. Covers contain first; preserve evidence; scope honestly; fix the root cause, rotate everything adjacent, verify the hole is. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Respond to security incidents and outages calmly and in order. Use when something is breached, down, leaking or behaving like an attack, or preparing a runbook before it happens. Covers contain first; preserve evidence; scope honestly; fix the root cause, rotate everything adjacent, verify the hole is. For anyone doing incident ready with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in incident ready must leave evidence the next b
 
 Scenario: you are something is breached, down, leaking or behaving like an attack, or preparing a runbook before it happens. A careful run:
 
-1. Contain first: revoke keys, block traffic, take the feature offline if needed. Stop the bleeding before diagnosing.. Evidence noted before moving on.
-2. Preserve evidence: logs, timestamps, affected records. Do not wipe the scene.. Evidence noted before moving on.
-3. Scope honestly: what data, which users, since when. Unknown means say unknown.. Evidence noted before moving on.
-4. Fix the root cause, rotate everything adjacent, verify the hole is closed.. Evidence noted before moving on.
-5. Tell affected users plainly and early: what happened, what it means, what you did.. Evidence noted before moving on.
-6. Write the postmortem blameless and specific; every lesson becomes a checklist or test.. Evidence noted before moving on.
+1. Contain first: revoke keys, block traffic, take the feature offline if needed. Stop the bleeding before diagnosing..
+2. Preserve evidence: logs, timestamps, affected records. Do not wipe the scene..
+3. Scope honestly: what data, which users, since when. Unknown means say unknown..
+4. Fix the root cause, rotate everything adjacent, verify the hole is closed..
+5. Tell affected users plainly and early: what happened, what it means, what you did..
+6. Write the postmortem blameless and specific; every lesson becomes a checklist or test..
 
 The output is the incident-ready result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the incident-ready result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Contain first
-- [ ] Preserve evidence
-- [ ] Scope honestly
-- [ ] Fix the root cause rotate everything adjac
-- [ ] Tell affected users plainly and early
-- [ ] Write the postmortem blameless and specifi
+- [ ] Contain first: revoke keys, block traffic, take the feature offline if needed. Stop the bleeding before diagnosing
+- [ ] Preserve evidence: logs, timestamps, affected records. Do not wipe the scene
+- [ ] Scope honestly: what data, which users, since when. Unknown means say unknown
+- [ ] Fix the root cause, rotate everything adjacent, verify the hole is closed
+- [ ] Tell affected users plainly and early: what happened, what it means, what you did
+- [ ] Write the postmortem blameless and specific; every lesson becomes a checklist or test
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 515 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 383 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for incident ready: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After incident-ready: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: contain first: revoke keys, block traffic, take the feature offline if needed. Stop the bleeding before diagnosing skipped, output looks finished, mistakes surface late.
+After incident-ready: write the postmortem blameless and specific; every lesson becomes a checklist or test is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

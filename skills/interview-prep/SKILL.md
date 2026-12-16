@@ -1,6 +1,6 @@
 ---
 name: interview-prep
-description: "Prepare for interviews with evidence and practice. Use when interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work. Covers research the company and role; prepare five stories; practice aloud; prepare questions that show judgement about their challenges. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Prepare for interviews with evidence and practice. Use when interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work. Covers research the company and role; prepare five stories; practice aloud; prepare questions that show judgement about their challenges. For anyone doing interview prep with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in interview prep must leave evidence the next b
 
 Scenario: you are interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work. A careful run:
 
-1. Research the company and role; connect your proof to their problems.. Evidence noted before moving on.
-2. Prepare five stories: problem, action, result, lesson, with numbers.. Evidence noted before moving on.
-3. Practice aloud; written answers collapse when spoken first time.. Evidence noted before moving on.
-4. Prepare questions that show judgement about their challenges.. Evidence noted before moving on.
-5. Be honest about gaps with a plan; bluffing gets found in round two.. Evidence noted before moving on.
-6. Follow up once, specific and brief, referencing the conversation.. Evidence noted before moving on.
+1. Research the company and role; connect your proof to their problems..
+2. Prepare five stories: problem, action, result, lesson, with numbers..
+3. Practice aloud; written answers collapse when spoken first time..
+4. Prepare questions that show judgement about their challenges..
+5. Be honest about gaps with a plan; bluffing gets found in round two..
+6. Follow up once, specific and brief, referencing the conversation..
 
 The output is the interview-prep result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the interview-prep result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Research the company and role
-- [ ] Prepare five stories
-- [ ] Practice aloud
-- [ ] Prepare questions that show judgement abou
-- [ ] Be honest about gaps with a plan
-- [ ] Follow up once specific and brief referenc
+- [ ] Research the company and role; connect your proof to their problems
+- [ ] Prepare five stories: problem, action, result, lesson, with numbers
+- [ ] Practice aloud; written answers collapse when spoken first time
+- [ ] Prepare questions that show judgement about their challenges
+- [ ] Be honest about gaps with a plan; bluffing gets found in round two
+- [ ] Follow up once, specific and brief, referencing the conversation
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 509 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 377 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for interview prep: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After interview-prep: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: research the company and role; connect your proof to their problems skipped, output looks finished, mistakes surface late.
+After interview-prep: follow up once, specific and brief, referencing the conversation is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

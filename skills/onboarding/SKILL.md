@@ -1,6 +1,6 @@
 ---
 name: onboarding
-description: "Design onboarding that gets users to first value fast. Use when activation is low, signup drop-off is high, or first-run experience feels like a form. Covers time to first value measured and minimised ruthlessly; ask only data needed for that value; defer the rest; show progress, allow skip, never trap in tours nobody reads. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Design onboarding that gets users to first value fast. Use when activation is low, signup drop-off is high, or first-run experience feels like a form. Covers time to first value measured and minimised ruthlessly; ask only data needed for that value; defer the rest; show progress, allow skip, never trap in tours nobody reads. For anyone doing onboarding with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in onboarding must leave evidence the next box c
 
 Scenario: you are activation is low, signup drop-off is high, or first-run experience feels like a form. A careful run:
 
-1. Time to first value measured and minimised ruthlessly.. Evidence noted before moving on.
-2. Ask only data needed for that value.. Evidence noted before moving on.
-3. Defer the rest.. Evidence noted before moving on.
-4. Show progress, allow skip, never trap in tours nobody reads.. Evidence noted before moving on.
-5. Empty states teach the next action with sample data where honest.. Evidence noted before moving on.
-6. Measure step-by-step drop-off.. Evidence noted before moving on.
-7. Fix the biggest leak first.. Evidence noted before moving on.
+1. Time to first value measured and minimised ruthlessly..
+2. Ask only data needed for that value..
+3. Defer the rest..
+4. Show progress, allow skip, never trap in tours nobody reads..
+5. Empty states teach the next action with sample data where honest..
+6. Measure step-by-step drop-off..
+7. Fix the biggest leak first..
 
 The output is the onboarding result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -83,12 +83,12 @@ The output is the onboarding result plus its evidence trail: checked, changed, s
 
 ## Finish checklist
 
-- [ ] Time to first value measured and minimised
+- [ ] Time to first value measured and minimised ruthlessly
 - [ ] Ask only data needed for that value
 - [ ] Defer the rest
-- [ ] Show progress allow skip never trap in tou
-- [ ] Empty states teach the next action with sa
-- [ ] Measure stepbystep dropoff
+- [ ] Show progress, allow skip, never trap in tours nobody reads
+- [ ] Empty states teach the next action with sample data where honest
+- [ ] Measure step-by-step drop-off
 - [ ] Fix the biggest leak first
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 538 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 402 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for onboarding: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After onboarding: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: time to first value measured and minimised ruthlessly skipped, output looks finished, mistakes surface late.
+After onboarding: fix the biggest leak first is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

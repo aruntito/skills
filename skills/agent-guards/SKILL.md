@@ -1,6 +1,6 @@
 ---
 name: agent-guards
-description: "Set guardrails for AI agents that act in the real world. Use when giving an agent tools, accounts, money, messaging or production access, or designing approval flows. Covers least privilege; approval gates before irreversible, public, paid or in-your-name; read before write; budgets and rate limits on money, messages and API calls, with hard. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Set guardrails for AI agents that act in the real world. Use when giving an agent tools, accounts, money, messaging or production access, or designing approval flows. Covers least privilege; approval gates before irreversible, public, paid or in-your-name; read before write; budgets and rate limits on money, messages and API calls, with hard. For anyone doing agent guards with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in agent guards must leave evidence the next box
 
 Scenario: you are giving an agent tools, accounts, money, messaging or production access, or designing approval flows. A careful run:
 
-1. Least privilege: only the tools, accounts and data this task needs.. Evidence noted before moving on.
-2. Approval gates before irreversible, public, paid or in-your-name actions, exact draft shown.. Evidence noted before moving on.
-3. Read before write; verify recipient, thread and state immediately before acting.. Evidence noted before moving on.
-4. Budgets and rate limits on money, messages and API calls, with hard stops.. Evidence noted before moving on.
-5. Logs the owner can audit: what was done, where, with what evidence.. Evidence noted before moving on.
-6. Stop means stop, instantly, mid-batch, no finishing the queue.. Evidence noted before moving on.
+1. Least privilege: only the tools, accounts and data this task needs..
+2. Approval gates before irreversible, public, paid or in-your-name actions, exact draft shown..
+3. Read before write; verify recipient, thread and state immediately before acting..
+4. Budgets and rate limits on money, messages and API calls, with hard stops..
+5. Logs the owner can audit: what was done, where, with what evidence..
+6. Stop means stop, instantly, mid-batch, no finishing the queue..
 
 The output is the agent-guards result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the agent-guards result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Least privilege
-- [ ] Approval gates before irreversible public
-- [ ] Read before write
-- [ ] Budgets and rate limits on money messages
-- [ ] Logs the owner can audit
-- [ ] Stop means stop instantly midbatch no fini
+- [ ] Least privilege: only the tools, accounts and data this task needs
+- [ ] Approval gates before irreversible, public, paid or in-your-name actions, exact draft shown
+- [ ] Read before write; verify recipient, thread and state immediately before acting
+- [ ] Budgets and rate limits on money, messages and API calls, with hard stops
+- [ ] Logs the owner can audit: what was done, where, with what evidence
+- [ ] Stop means stop, instantly, mid-batch, no finishing the queue
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 556 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 422 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for agent guards: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After agent-guards: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: least privilege: only the tools, accounts and data this task needs skipped, output looks finished, mistakes surface late.
+After agent-guards: stop means stop, instantly, mid-batch, no finishing the queue is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

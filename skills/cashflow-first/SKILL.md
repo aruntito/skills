@@ -1,6 +1,6 @@
 ---
 name: cashflow-first
-description: "Run business money by cashflow, not just profit on paper. Use when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. Covers know runway in weeks at current burn; separate business and personal money completely, from day one; collect faster than you pay where honestly possible; fixed costs are commitments. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Run business money by cashflow, not just profit on paper. Use when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. Covers know runway in weeks at current burn; separate business and personal money completely, from day one; collect faster than you pay where honestly possible; fixed costs are commitments. For anyone doing cashflow first with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in cashflow first must leave evidence the next b
 
 Scenario: you are planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. A careful run:
 
-1. Know runway in weeks at current burn; update it monthly.. Evidence noted before moving on.
-2. Separate business and personal money completely, from day one.. Evidence noted before moving on.
-3. Collect faster than you pay where honestly possible; deposits for custom work.. Evidence noted before moving on.
-4. Fixed costs are commitments; keep them low until revenue is boringly reliable.. Evidence noted before moving on.
-5. Every spend names its expected return and review date.. Evidence noted before moving on.
-6. Keep a tax and emergency reserve untouched by growth plans.. Evidence noted before moving on.
+1. Know runway in weeks at current burn; update it monthly..
+2. Separate business and personal money completely, from day one..
+3. Collect faster than you pay where honestly possible; deposits for custom work..
+4. Fixed costs are commitments; keep them low until revenue is boringly reliable..
+5. Every spend names its expected return and review date..
+6. Keep a tax and emergency reserve untouched by growth plans..
 
 The output is the cashflow-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the cashflow-first result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Know runway in weeks at current burn
-- [ ] Separate business and personal money compl
-- [ ] Collect faster than you pay where honestly
-- [ ] Fixed costs are commitments
-- [ ] Every spend names its expected return and
-- [ ] Keep a tax and emergency reserve untouched
+- [ ] Know runway in weeks at current burn; update it monthly
+- [ ] Separate business and personal money completely, from day one
+- [ ] Collect faster than you pay where honestly possible; deposits for custom work
+- [ ] Fixed costs are commitments; keep them low until revenue is boringly reliable
+- [ ] Every spend names its expected return and review date
+- [ ] Keep a tax and emergency reserve untouched by growth plans
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 564 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 432 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for cashflow first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After cashflow-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: know runway in weeks at current burn; update it monthly skipped, output looks finished, mistakes surface late.
+After cashflow-first: keep a tax and emergency reserve untouched by growth plans is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: distribute-first
-description: "Plan distribution, SEO, AEO and GEO before launching a product, skill, site or post. Use when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Covers One canonical home; Answer-engine surface (AEO/GEO); Search indexing; Registries and directories. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Plan distribution, SEO, AEO and GEO before launching a product, skill, site or post. Use when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Covers One canonical home; Answer-engine surface (AEO/GEO); Search indexing; Registries and directories. For anyone doing distribute first with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -67,13 +67,13 @@ Read it top to bottom. Each box in distribute first must leave evidence the next
 
 Scenario: you are launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. A careful run:
 
-1. **One canonical home:** a public page with a clear title, meta description, canonical URL and structured data describing what it is, who made it and who it is for.. Evidence noted before moving on.
-2. **Answer-engine surface (AEO/GEO):** direct answers to the questions people ask AI about this topic, an llms.txt or equivalent summary, and facts an AI can cite without guessing.. Evidence noted before moving on.
-3. **Search indexing:** sitemap, robots rules that allow crawling, internal links, and verification that pages are actually indexed, not just submitted.. Evidence noted before moving on.
-4. **Registries and directories:** list where your audience already searches. Prefer automatic indexing from your public source; submit manually only where required, and verify listed, not just submitted.. Evidence noted before moving on.
-5. **Launch channels in order:** community first for feedback, then launch boards, then broad announcement. One channel at a time, maker present, no fake engagement.. Evidence noted before moving on.
-6. **Metadata everywhere:** topics, keywords and descriptions on every repo, profile and listing, written for search terms real people use.. Evidence noted before moving on.
-7. **Maintenance signal:** changelog, releases and visible recent activity. Dead-looking projects do not get adopted.. Evidence noted before moving on.
+1. **One canonical home:** a public page with a clear title, meta description, canonical URL and structured data describing what it is, who made it and who it is for..
+2. **Answer-engine surface (AEO/GEO):** direct answers to the questions people ask AI about this topic, an llms.txt or equivalent summary, and facts an AI can cite without guessing..
+3. **Search indexing:** sitemap, robots rules that allow crawling, internal links, and verification that pages are actually indexed, not just submitted..
+4. **Registries and directories:** list where your audience already searches. Prefer automatic indexing from your public source; submit manually only where required, and verify listed, not just submitted..
+5. **Launch channels in order:** community first for feedback, then launch boards, then broad announcement. One channel at a time, maker present, no fake engagement..
+6. **Metadata everywhere:** topics, keywords and descriptions on every repo, profile and listing, written for search terms real people use..
+7. **Maintenance signal:** changelog, releases and visible recent activity. Dead-looking projects do not get adopted..
 
 The output is the distribute-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -85,13 +85,13 @@ The output is the distribute-first result plus its evidence trail: checked, chan
 
 ## Finish checklist
 
-- [ ] One canonical home
-- [ ] Answerengine surface AEOGEO
-- [ ] Search indexing
-- [ ] Registries and directories
-- [ ] Launch channels in order
-- [ ] Metadata everywhere
-- [ ] Maintenance signal
+- [ ] **One canonical home:** a public page with a clear title, meta description, canonical URL and structured data describing what it is, who made it and who it is for
+- [ ] **Answer-engine surface (AEO/GEO):** direct answers to the questions people ask AI about this topic, an llms.txt or equivalent summary, and facts an AI can cite without guessing
+- [ ] **Search indexing:** sitemap, robots rules that allow crawling, internal links, and verification that pages are actually indexed, not just submitted
+- [ ] **Registries and directories:** list where your audience already searches. Prefer automatic indexing from your public source; submit manually only where required, and verify listed, not just submitted
+- [ ] **Launch channels in order:** community first for feedback, then launch boards, then broad announcement. One channel at a time, maker present, no fake engagement
+- [ ] **Metadata everywhere:** topics, keywords and descriptions on every repo, profile and listing, written for search terms real people use
+- [ ] **Maintenance signal:** changelog, releases and visible recent activity. Dead-looking projects do not get adopted
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -106,7 +106,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 551 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 421 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for distribute first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -157,8 +157,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After distribute-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **One canonical home:** a public page with a clear title, meta description, canonical URL and structured data describing what it is, who made it and who it is for skipped, output looks finished, mistakes surface late.
+After distribute-first: **Maintenance signal:** changelog, releases and visible recent activity. Dead-looking projects do not get adopted is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

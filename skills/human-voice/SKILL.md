@@ -1,6 +1,6 @@
 ---
 name: human-voice
-description: "Write messages, posts and documents in a real person's voice instead of generic AI style. Use for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. Covers Start from their real material; Answer the actual point first.** Specific beats impressive. One; Match length and energy.** A short message gets a short reply. A; Use plain words and contractions.** Short sentences where they fit.. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Write messages, posts and documents in a real person's voice instead of generic AI style. Use for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. Covers Start from their real material; Answer the actual point first.** Specific beats impressive. One; Match length and energy.** A short message gets a short reply. A; Use plain words and contractions.** Short sentences where they fit.. For anyone doing human voice with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -74,12 +74,12 @@ Read it top to bottom. Each box in human voice must leave evidence the next box 
 
 Scenario: you are for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. A careful run:
 
-1. **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them.. Evidence noted before moving on.
-2. **Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth.. Evidence noted before moving on.
-3. **Match length and energy.** A short message gets a short reply. A detailed one can carry more. Match the language they used.. Evidence noted before moving on.
-4. **Use plain words and contractions.** Short sentences where they fit. Cut every sentence that exists only to sound professional.. Evidence noted before moving on.
-5. **Vary the structure.** Read drafts side by side when writing to several people; near-identical lines read as mass outreach even when each looks fine alone.. Evidence noted before moving on.
-6. **End with something real:** a genuine question, a clear next step, or a clean stop. Never a motivational slogan.. Evidence noted before moving on.
+1. **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them..
+2. **Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth..
+3. **Match length and energy.** A short message gets a short reply. A detailed one can carry more. Match the language they used..
+4. **Use plain words and contractions.** Short sentences where they fit. Cut every sentence that exists only to sound professional..
+5. **Vary the structure.** Read drafts side by side when writing to several people; near-identical lines read as mass outreach even when each looks fine alone..
+6. **End with something real:** a genuine question, a clear next step, or a clean stop. Never a motivational slogan..
 
 The output is the human-voice result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -93,12 +93,12 @@ The output is the human-voice result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Start from their real material
-- [ ] Answer the actual point first Specific bea
-- [ ] Match length and energy A short message ge
-- [ ] Use plain words and contractions Short sen
-- [ ] Vary the structure Read drafts side by sid
-- [ ] End with something real
+- [ ] **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them
+- [ ] **Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth
+- [ ] **Match length and energy.** A short message gets a short reply. A detailed one can carry more. Match the language they used
+- [ ] **Use plain words and contractions.** Short sentences where they fit. Cut every sentence that exists only to sound professional
+- [ ] **Vary the structure.** Read drafts side by side when writing to several people; near-identical lines read as mass outreach even when each looks fine alone
+- [ ] **End with something real:** a genuine question, a clear next step, or a clean stop. Never a motivational slogan
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -113,7 +113,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 814 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 679 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for human voice: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -164,8 +164,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After human-voice: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them skipped, output looks finished, mistakes surface late.
+After human-voice: **End with something real:** a genuine question, a clear next step, or a clean stop. Never a motivational slogan is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

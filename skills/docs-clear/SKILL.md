@@ -1,6 +1,6 @@
 ---
 name: docs-clear
-description: "Write documentation people actually use. Use for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. Covers First screen answers; examples before explanations; headings are questions or tasks, not internal team names; date or version anything that can go stale. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Write documentation people actually use. Use for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. Covers First screen answers; examples before explanations; headings are questions or tasks, not internal team names; date or version anything that can go stale. For anyone doing docs clear with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in docs clear must leave evidence the next box c
 
 Scenario: you are for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. A careful run:
 
-1. **First screen answers:** what is this, who is it for, how do I start in one command.. Evidence noted before moving on.
-2. Examples before explanations; working code people can copy and run.. Evidence noted before moving on.
-3. Headings are questions or tasks, not internal team names.. Evidence noted before moving on.
-4. Date or version anything that can go stale; delete what is wrong.. Evidence noted before moving on.
-5. One canonical home per topic, linked from everywhere else.. Evidence noted before moving on.
-6. Test docs by following them literally on a clean setup.. Evidence noted before moving on.
+1. **First screen answers:** what is this, who is it for, how do I start in one command..
+2. Examples before explanations; working code people can copy and run..
+3. Headings are questions or tasks, not internal team names..
+4. Date or version anything that can go stale; delete what is wrong..
+5. One canonical home per topic, linked from everywhere else..
+6. Test docs by following them literally on a clean setup..
 
 The output is the docs-clear result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the docs-clear result plus its evidence trail: checked, changed, s
 
 ## Finish checklist
 
-- [ ] First screen answers
-- [ ] Examples before explanations
-- [ ] Headings are questions or tasks not intern
-- [ ] Date or version anything that can go stale
-- [ ] One canonical home per topic linked from e
-- [ ] Test docs by following them literally on a
+- [ ] **First screen answers:** what is this, who is it for, how do I start in one command
+- [ ] Examples before explanations; working code people can copy and run
+- [ ] Headings are questions or tasks, not internal team names
+- [ ] Date or version anything that can go stale; delete what is wrong
+- [ ] One canonical home per topic, linked from everywhere else
+- [ ] Test docs by following them literally on a clean setup
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 510 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 374 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for docs clear: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After docs-clear: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **First screen answers:** what is this, who is it for, how do I start in one command skipped, output looks finished, mistakes surface late.
+After docs-clear: test docs by following them literally on a clean setup is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: oss-maintain
-description: "Maintain open-source projects people trust. Use when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Covers rEADME answers what, why, install and example in first screen; semantic versioning, changelog, releases for every meaningful change; issues triaged on a cadence; good first issues labelled honestly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Maintain open-source projects people trust. Use when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Covers rEADME answers what, why, install and example in first screen; semantic versioning, changelog, releases for every meaningful change; issues triaged on a cadence; good first issues labelled honestly. For anyone doing oss maintain with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in oss maintain must leave evidence the next box
 
 Scenario: you are releasing libraries or skills, handling issues and PRs, versioning or building contributor community. A careful run:
 
-1. README answers what, why, install and example in first screen.. Evidence noted before moving on.
-2. Semantic versioning, changelog, releases for every meaningful change.. Evidence noted before moving on.
-3. Issues triaged on a cadence.. Evidence noted before moving on.
-4. Good first issues labelled honestly.. Evidence noted before moving on.
-5. Contributing guide with setup that actually works on clean machine.. Evidence noted before moving on.
-6. Security policy and response path published.. Evidence noted before moving on.
+1. README answers what, why, install and example in first screen..
+2. Semantic versioning, changelog, releases for every meaningful change..
+3. Issues triaged on a cadence..
+4. Good first issues labelled honestly..
+5. Contributing guide with setup that actually works on clean machine..
+6. Security policy and response path published..
 
 The output is the oss-maintain result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the oss-maintain result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] README answers what why install and exampl
-- [ ] Semantic versioning changelog releases for
+- [ ] README answers what, why, install and example in first screen
+- [ ] Semantic versioning, changelog, releases for every meaningful change
 - [ ] Issues triaged on a cadence
 - [ ] Good first issues labelled honestly
-- [ ] Contributing guide with setup that actuall
-- [ ] Security policy and response path publishe
+- [ ] Contributing guide with setup that actually works on clean machine
+- [ ] Security policy and response path published
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 572 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 438 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for oss maintain: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After oss-maintain: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: rEADME answers what, why, install and example in first screen skipped, output looks finished, mistakes surface late.
+After oss-maintain: security policy and response path published is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

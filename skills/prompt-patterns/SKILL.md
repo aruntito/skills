@@ -1,6 +1,6 @@
 ---
 name: prompt-patterns
-description: "Use proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. Covers role, task, context, constraints, format, examples; few-shot examples beat long explanations of style or format; ask for structured output when software consumes it; chain big tasks into steps with checks between, not one mega prompt. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Use proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. Covers role, task, context, constraints, format, examples; few-shot examples beat long explanations of style or format; ask for structured output when software consumes it; chain big tasks into steps with checks between, not one mega prompt. For anyone doing prompt patterns with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in prompt patterns must leave evidence the next 
 
 Scenario: you are proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. A careful run:
 
-1. Role, task, context, constraints, format, examples: the reliable skeleton.. Evidence noted before moving on.
-2. Few-shot examples beat long explanations of style or format.. Evidence noted before moving on.
-3. Ask for structured output when software consumes it; validate the structure.. Evidence noted before moving on.
-4. Chain big tasks into steps with checks between, not one mega prompt.. Evidence noted before moving on.
-5. Test prompts like code: cases, expected output, regression on change.. Evidence noted before moving on.
-6. Version prompts; silent edits change behaviour invisibly.. Evidence noted before moving on.
+1. Role, task, context, constraints, format, examples: the reliable skeleton..
+2. Few-shot examples beat long explanations of style or format..
+3. Ask for structured output when software consumes it; validate the structure..
+4. Chain big tasks into steps with checks between, not one mega prompt..
+5. Test prompts like code: cases, expected output, regression on change..
+6. Version prompts; silent edits change behaviour invisibly..
 
 The output is the prompt-patterns result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the prompt-patterns result plus its evidence trail: checked, chang
 
 ## Finish checklist
 
-- [ ] Role task context constraints format examp
-- [ ] Fewshot examples beat long explanations of
-- [ ] Ask for structured output when software co
-- [ ] Chain big tasks into steps with checks bet
-- [ ] Test prompts like code
-- [ ] Version prompts
+- [ ] Role, task, context, constraints, format, examples: the reliable skeleton
+- [ ] Few-shot examples beat long explanations of style or format
+- [ ] Ask for structured output when software consumes it; validate the structure
+- [ ] Chain big tasks into steps with checks between, not one mega prompt
+- [ ] Test prompts like code: cases, expected output, regression on change
+- [ ] Version prompts; silent edits change behaviour invisibly
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 605 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 474 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for prompt patterns: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After prompt-patterns: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: role, task, context, constraints, format, examples: the reliable skeleton skipped, output looks finished, mistakes surface late.
+After prompt-patterns: version prompts; silent edits change behaviour invisibly is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

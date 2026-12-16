@@ -1,6 +1,6 @@
 ---
 name: secrets-safe
-description: "Handle passwords, keys and tokens without leaking them. Use when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. Covers secrets live in a vault or secret manager, never in code, chat,; one secret per environment and purpose; least privilege and expiry on every key; rotate on people leaving, suspected exposure, or anything pasted. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Handle passwords, keys and tokens without leaking them. Use when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. Covers secrets live in a vault or secret manager, never in code, chat,; one secret per environment and purpose; least privilege and expiry on every key; rotate on people leaving, suspected exposure, or anything pasted. For anyone doing secrets safe with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in secrets safe must leave evidence the next box
 
 Scenario: you are setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. A careful run:
 
-1. Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots.. Evidence noted before moving on.
-2. One secret per environment and purpose; production keys never on laptops.. Evidence noted before moving on.
-3. Least privilege and expiry on every key; unused keys get deleted.. Evidence noted before moving on.
-4. Rotate on people leaving, suspected exposure, or anything pasted somewhere public.. Evidence noted before moving on.
-5. Scan repos and history for committed secrets; rotation first, cleanup second.. Evidence noted before moving on.
-6. Share access, not values: invite to the vault instead of sending the password.. Evidence noted before moving on.
+1. Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots..
+2. One secret per environment and purpose; production keys never on laptops..
+3. Least privilege and expiry on every key; unused keys get deleted..
+4. Rotate on people leaving, suspected exposure, or anything pasted somewhere public..
+5. Scan repos and history for committed secrets; rotation first, cleanup second..
+6. Share access, not values: invite to the vault instead of sending the password..
 
 The output is the secrets-safe result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the secrets-safe result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Secrets live in a vault or secret manager
-- [ ] One secret per environment and purpose
-- [ ] Least privilege and expiry on every key
-- [ ] Rotate on people leaving suspected exposur
-- [ ] Scan repos and history for committed secre
-- [ ] Share access not values
+- [ ] Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots
+- [ ] One secret per environment and purpose; production keys never on laptops
+- [ ] Least privilege and expiry on every key; unused keys get deleted
+- [ ] Rotate on people leaving, suspected exposure, or anything pasted somewhere public
+- [ ] Scan repos and history for committed secrets; rotation first, cleanup second
+- [ ] Share access, not values: invite to the vault instead of sending the password
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 603 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 469 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for secrets safe: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After secrets-safe: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: secrets live in a vault or secret manager, never in code, chat, tickets or screenshots skipped, output looks finished, mistakes surface late.
+After secrets-safe: share access, not values: invite to the vault instead of sending the password is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

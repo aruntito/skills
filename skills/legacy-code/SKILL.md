@@ -1,6 +1,6 @@
 ---
 name: legacy-code
-description: "Work safely in legacy codebases. Use when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. Covers map entry points, data flows and who depends on what before changing; characterisation tests around the area you must touch; strangle fig; document surprises as you find them for the next person. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Work safely in legacy codebases. Use when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. Covers map entry points, data flows and who depends on what before changing; characterisation tests around the area you must touch; strangle fig; document surprises as you find them for the next person. For anyone doing legacy code with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -61,11 +61,11 @@ Read it top to bottom. Each box in legacy code must leave evidence the next box 
 
 Scenario: you are inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. A careful run:
 
-1. Map entry points, data flows and who depends on what before changing.. Evidence noted before moving on.
-2. Characterisation tests around the area you must touch.. Evidence noted before moving on.
-3. Strangle fig: new capability beside old, migrate traffic gradually.. Evidence noted before moving on.
-4. Document surprises as you find them for the next person.. Evidence noted before moving on.
-5. Budget modernisation as risk reduction with measurable payoff.. Evidence noted before moving on.
+1. Map entry points, data flows and who depends on what before changing..
+2. Characterisation tests around the area you must touch..
+3. Strangle fig: new capability beside old, migrate traffic gradually..
+4. Document surprises as you find them for the next person..
+5. Budget modernisation as risk reduction with measurable payoff..
 
 The output is the legacy-code result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -77,11 +77,11 @@ The output is the legacy-code result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Map entry points data flows and who depend
-- [ ] Characterisation tests around the area you
-- [ ] Strangle fig
-- [ ] Document surprises as you find them for th
-- [ ] Budget modernisation as risk reduction wit
+- [ ] Map entry points, data flows and who depends on what before changing
+- [ ] Characterisation tests around the area you must touch
+- [ ] Strangle fig: new capability beside old, migrate traffic gradually
+- [ ] Document surprises as you find them for the next person
+- [ ] Budget modernisation as risk reduction with measurable payoff
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -96,7 +96,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 8. Description length: 561 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 426 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for legacy code: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -147,8 +147,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After legacy-code: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: map entry points, data flows and who depends on what before changing skipped, output looks finished, mistakes surface late.
+After legacy-code: budget modernisation as risk reduction with measurable payoff is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

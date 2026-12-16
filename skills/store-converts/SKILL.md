@@ -1,6 +1,6 @@
 ---
 name: store-converts
-description: "Run an online store that converts and keeps trust. Use when launching e-commerce, fixing checkout drop-off, product pages, shipping or returns. Covers product page answers; checkout shortest possible; trust signals real; shipping and returns policy plain before purchase, not after complaint. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Run an online store that converts and keeps trust. Use when launching e-commerce, fixing checkout drop-off, product pages, shipping or returns. Covers product page answers; checkout shortest possible; trust signals real; shipping and returns policy plain before purchase, not after complaint. For anyone doing store converts with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in store converts must leave evidence the next b
 
 Scenario: you are launching e-commerce, fixing checkout drop-off, product pages, shipping or returns. A careful run:
 
-1. Product page answers: what, for whom, price total, delivery time, returns.. Evidence noted before moving on.
-2. Checkout shortest possible: guest option, wallets, no surprise fees at the end.. Evidence noted before moving on.
-3. Trust signals real: reviews with names, clear contact, honest stock.. Evidence noted before moving on.
-4. Shipping and returns policy plain before purchase, not after complaint.. Evidence noted before moving on.
-5. Mobile first; most traffic and most abandonment live there.. Evidence noted before moving on.
-6. Measure funnel step by step; fix the biggest leak first.. Evidence noted before moving on.
+1. Product page answers: what, for whom, price total, delivery time, returns..
+2. Checkout shortest possible: guest option, wallets, no surprise fees at the end..
+3. Trust signals real: reviews with names, clear contact, honest stock..
+4. Shipping and returns policy plain before purchase, not after complaint..
+5. Mobile first; most traffic and most abandonment live there..
+6. Measure funnel step by step; fix the biggest leak first..
 
 The output is the store-converts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the store-converts result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Product page answers
-- [ ] Checkout shortest possible
-- [ ] Trust signals real
-- [ ] Shipping and returns policy plain before p
-- [ ] Mobile first
-- [ ] Measure funnel step by step
+- [ ] Product page answers: what, for whom, price total, delivery time, returns
+- [ ] Checkout shortest possible: guest option, wallets, no surprise fees at the end
+- [ ] Trust signals real: reviews with names, clear contact, honest stock
+- [ ] Shipping and returns policy plain before purchase, not after complaint
+- [ ] Mobile first; most traffic and most abandonment live there
+- [ ] Measure funnel step by step; fix the biggest leak first
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 504 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 372 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for store converts: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After store-converts: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: product page answers: what, for whom, price total, delivery time, returns skipped, output looks finished, mistakes surface late.
+After store-converts: measure funnel step by step; fix the biggest leak first is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

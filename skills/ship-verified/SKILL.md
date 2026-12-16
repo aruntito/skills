@@ -1,6 +1,6 @@
 ---
 name: ship-verified
-description: "Verify a code release end to end before claiming it shipped. Use for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's \"done\" report against source, CI and the live system. Covers source of truth first; CI on exact head; proven deploy route; live result verified. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Verify a code release end to end before claiming it shipped. Use for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's \"done\" report against source, CI and the live system. Covers source of truth first; CI on exact head; proven deploy route; live result verified. For anyone doing ship verified with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -183,7 +183,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 574 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 3. Description length: 441 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ship verified: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -234,8 +234,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After ship-verified: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: the first step skipped, output looks finished, mistakes surface late.
+After ship-verified: the result is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

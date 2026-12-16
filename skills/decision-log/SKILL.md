@@ -1,6 +1,6 @@
 ---
 name: decision-log
-description: "Record decisions so teams and AIs stop relitigating them. Use when choices keep reopening, handovers lose context, or architecture and product calls need a trail. Covers one entry per decision; record what would change the decision; link evidence; keep it where the work lives, searchable, one canonical place. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Record decisions so teams and AIs stop relitigating them. Use when choices keep reopening, handovers lose context, or architecture and product calls need a trail. Covers one entry per decision; record what would change the decision; link evidence; keep it where the work lives, searchable, one canonical place. For anyone doing decision log with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in decision log must leave evidence the next box
 
 Scenario: you are choices keep reopening, handovers lose context, or architecture and product calls need a trail. A careful run:
 
-1. One entry per decision: date, decision, owner, alternatives considered, why.. Evidence noted before moving on.
-2. Record what would change the decision; new evidence reopens, opinions do not.. Evidence noted before moving on.
-3. Link evidence: data, tests, customer quotes, not just conclusions.. Evidence noted before moving on.
-4. Keep it where the work lives, searchable, one canonical place.. Evidence noted before moving on.
-5. Mark superseded decisions, never delete them; history prevents repeats.. Evidence noted before moving on.
-6. Review quarterly for decisions whose assumptions expired.. Evidence noted before moving on.
+1. One entry per decision: date, decision, owner, alternatives considered, why..
+2. Record what would change the decision; new evidence reopens, opinions do not..
+3. Link evidence: data, tests, customer quotes, not just conclusions..
+4. Keep it where the work lives, searchable, one canonical place..
+5. Mark superseded decisions, never delete them; history prevents repeats..
+6. Review quarterly for decisions whose assumptions expired..
 
 The output is the decision-log result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the decision-log result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] One entry per decision
-- [ ] Record what would change the decision
-- [ ] Link evidence
-- [ ] Keep it where the work lives searchable on
-- [ ] Mark superseded decisions never delete the
-- [ ] Review quarterly for decisions whose assum
+- [ ] One entry per decision: date, decision, owner, alternatives considered, why
+- [ ] Record what would change the decision; new evidence reopens, opinions do not
+- [ ] Link evidence: data, tests, customer quotes, not just conclusions
+- [ ] Keep it where the work lives, searchable, one canonical place
+- [ ] Mark superseded decisions, never delete them; history prevents repeats
+- [ ] Review quarterly for decisions whose assumptions expired
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 522 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 388 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for decision log: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After decision-log: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: one entry per decision: date, decision, owner, alternatives considered, why skipped, output looks finished, mistakes surface late.
+After decision-log: review quarterly for decisions whose assumptions expired is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

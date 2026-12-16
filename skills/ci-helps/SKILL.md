@@ -1,6 +1,6 @@
 ---
 name: ci-helps
-description: "Set up CI that catches real problems fast. Use when builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. Covers fast checks first; slow suites parallelised; flaky tests quarantined and fixed on a clock, never retried into green; required checks protect main. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Set up CI that catches real problems fast. Use when builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. Covers fast checks first; slow suites parallelised; flaky tests quarantined and fixed on a clock, never retried into green; required checks protect main. For anyone doing ci helps with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in ci helps must leave evidence the next box can
 
 Scenario: you are builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. A careful run:
 
-1. Fast checks first: lint, types, unit tests in minutes.. Evidence noted before moving on.
-2. Slow suites parallelised.. Evidence noted before moving on.
-3. Flaky tests quarantined and fixed on a clock, never retried into green.. Evidence noted before moving on.
-4. Required checks protect main.. Evidence noted before moving on.
-5. Exact head commit verified, not a stale run.. Evidence noted before moving on.
-6. Cache dependencies.. Evidence noted before moving on.
-7. Measure CI time like product latency.. Evidence noted before moving on.
+1. Fast checks first: lint, types, unit tests in minutes..
+2. Slow suites parallelised..
+3. Flaky tests quarantined and fixed on a clock, never retried into green..
+4. Required checks protect main..
+5. Exact head commit verified, not a stale run..
+6. Cache dependencies..
+7. Measure CI time like product latency..
 
 The output is the ci-helps result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -82,14 +82,14 @@ The output is the ci-helps result plus its evidence trail: checked, changed, sti
 
 ## Finish checklist
 
-- [ ] Fast checks first
+- [ ] Fast checks first: lint, types, unit tests in minutes
 - [ ] Slow suites parallelised
-- [ ] Flaky tests quarantined and fixed on a clo
+- [ ] Flaky tests quarantined and fixed on a clock, never retried into green
 - [ ] Required checks protect main
-- [ ] Exact head commit verified not a stale run
+- [ ] Exact head commit verified, not a stale run
 - [ ] Cache dependencies
 - [ ] Measure CI time like product latency
-- [ ] Failure messages say what broke and where
+- [ ] Failure messages say what broke and where, first line
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 11. Description length: 496 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 358 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ci helps: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After ci-helps: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: fast checks first: lint, types, unit tests in minutes skipped, output looks finished, mistakes surface late.
+After ci-helps: failure messages say what broke and where, first line is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

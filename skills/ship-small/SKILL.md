@@ -1,6 +1,6 @@
 ---
 name: ship-small
-description: "Scope work into the smallest shippable slice that proves value. Use when a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. Covers define the smallest version a real user can use end to end, then cut; one audience, one core action, one success signal for v1; timebox the slice; ship behind a flag or to a small group when risk is real. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Scope work into the smallest shippable slice that proves value. Use when a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. Covers define the smallest version a real user can use end to end, then cut; one audience, one core action, one success signal for v1; timebox the slice; ship behind a flag or to a small group when risk is real. For anyone doing ship small with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in ship small must leave evidence the next box c
 
 Scenario: you are a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. A careful run:
 
-1. Define the smallest version a real user can use end to end, then cut everything else to a later list.. Evidence noted before moving on.
-2. One audience, one core action, one success signal for v1.. Evidence noted before moving on.
-3. Timebox the slice; scope flexes, the date teaches.. Evidence noted before moving on.
-4. Ship behind a flag or to a small group when risk is real.. Evidence noted before moving on.
-5. Polish the core path, rough edges elsewhere are labelled honestly.. Evidence noted before moving on.
-6. Learn from the slice before building the next one; plans change with evidence.. Evidence noted before moving on.
+1. Define the smallest version a real user can use end to end, then cut everything else to a later list..
+2. One audience, one core action, one success signal for v1..
+3. Timebox the slice; scope flexes, the date teaches..
+4. Ship behind a flag or to a small group when risk is real..
+5. Polish the core path, rough edges elsewhere are labelled honestly..
+6. Learn from the slice before building the next one; plans change with evidence..
 
 The output is the ship-small result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the ship-small result plus its evidence trail: checked, changed, s
 
 ## Finish checklist
 
-- [ ] Define the smallest version a real user ca
-- [ ] One audience one core action one success s
-- [ ] Timebox the slice
-- [ ] Ship behind a flag or to a small group whe
-- [ ] Polish the core path rough edges elsewhere
-- [ ] Learn from the slice before building the n
+- [ ] Define the smallest version a real user can use end to end, then cut everything else to a later list
+- [ ] One audience, one core action, one success signal for v1
+- [ ] Timebox the slice; scope flexes, the date teaches
+- [ ] Ship behind a flag or to a small group when risk is real
+- [ ] Polish the core path, rough edges elsewhere are labelled honestly
+- [ ] Learn from the slice before building the next one; plans change with evidence
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 609 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 473 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ship small: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After ship-small: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: define the smallest version a real user can use end to end, then cut everything else to a later list skipped, output looks finished, mistakes surface late.
+After ship-small: learn from the slice before building the next one; plans change with evidence is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

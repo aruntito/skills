@@ -1,6 +1,6 @@
 ---
 name: backup-first
-description: "Protect data before any destructive or irreversible operation. Use before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. Covers Name exactly what will be destroyed; Prove the backup exists and restores.** A backup never tested is a; Confirm ownership and authority; Prefer reversible first. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Protect data before any destructive or irreversible operation. Use before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. Covers Name exactly what will be destroyed; Prove the backup exists and restores.** A backup never tested is a; Confirm ownership and authority; Prefer reversible first. For anyone doing backup first with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -66,12 +66,12 @@ Read it top to bottom. Each box in backup first must leave evidence the next box
 
 Scenario: you are before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. A careful run:
 
-1. **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies.. Evidence noted before moving on.
-2. **Prove the backup exists and restores.** A backup never tested is a hope. Check size, date and a sample restore or checksum.. Evidence noted before moving on.
-3. **Confirm ownership and authority:** it is yours to delete, and the owner approved this exact scope, not a similar one.. Evidence noted before moving on.
-4. **Prefer reversible first:** move to trash, rename, archive, soft-delete, snapshot. Hard delete is the last step, days later if possible.. Evidence noted before moving on.
-5. **One batch, verified:** do a small first batch, verify the result, then continue. Bulk destructive runs amplify one mistake.. Evidence noted before moving on.
-6. **Record what was removed:** list, date, reason, backup location. Future you will ask.. Evidence noted before moving on.
+1. **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies..
+2. **Prove the backup exists and restores.** A backup never tested is a hope. Check size, date and a sample restore or checksum..
+3. **Confirm ownership and authority:** it is yours to delete, and the owner approved this exact scope, not a similar one..
+4. **Prefer reversible first:** move to trash, rename, archive, soft-delete, snapshot. Hard delete is the last step, days later if possible..
+5. **One batch, verified:** do a small first batch, verify the result, then continue. Bulk destructive runs amplify one mistake..
+6. **Record what was removed:** list, date, reason, backup location. Future you will ask..
 
 The output is the backup-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -83,12 +83,12 @@ The output is the backup-first result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Name exactly what will be destroyed
-- [ ] Prove the backup exists and restores A bac
-- [ ] Confirm ownership and authority
-- [ ] Prefer reversible first
-- [ ] One batch verified
-- [ ] Record what was removed
+- [ ] **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies
+- [ ] **Prove the backup exists and restores.** A backup never tested is a hope. Check size, date and a sample restore or checksum
+- [ ] **Confirm ownership and authority:** it is yours to delete, and the owner approved this exact scope, not a similar one
+- [ ] **Prefer reversible first:** move to trash, rename, archive, soft-delete, snapshot. Hard delete is the last step, days later if possible
+- [ ] **One batch, verified:** do a small first batch, verify the result, then continue. Bulk destructive runs amplify one mistake
+- [ ] **Record what was removed:** list, date, reason, backup location. Future you will ask
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -103,7 +103,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 587 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 453 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for backup first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -154,8 +154,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After backup-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies skipped, output looks finished, mistakes surface late.
+After backup-first: **Record what was removed:** list, date, reason, backup location. Future you will ask is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

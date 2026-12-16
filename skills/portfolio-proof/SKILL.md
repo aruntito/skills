@@ -1,6 +1,6 @@
 ---
 name: portfolio-proof
-description: "Build a portfolio that proves skill with evidence. Use when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Covers lead with outcomes and links; state your role precisely; show process briefly; private work described by scope and impact without leaking. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build a portfolio that proves skill with evidence. Use when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Covers lead with outcomes and links; state your role precisely; show process briefly; private work described by scope and impact without leaking. For anyone doing portfolio proof with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in portfolio proof must leave evidence the next 
 
 Scenario: you are job hunting, freelancing, applying, or when work exists but nobody can see or verify it. A careful run:
 
-1. Lead with outcomes and links: live product, repo, numbers with sources.. Evidence noted before moving on.
-2. State your role precisely; team work credited honestly builds trust.. Evidence noted before moving on.
-3. Show process briefly: problem, decisions, trade-offs, result.. Evidence noted before moving on.
-4. Private work described by scope and impact without leaking confidential detail.. Evidence noted before moving on.
-5. Keep it current; stale portfolios argue against you.. Evidence noted before moving on.
-6. Never invent employers, metrics, degrees or testimonials.. Evidence noted before moving on.
+1. Lead with outcomes and links: live product, repo, numbers with sources..
+2. State your role precisely; team work credited honestly builds trust..
+3. Show process briefly: problem, decisions, trade-offs, result..
+4. Private work described by scope and impact without leaking confidential detail..
+5. Keep it current; stale portfolios argue against you..
+6. Never invent employers, metrics, degrees or testimonials..
 
 The output is the portfolio-proof result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the portfolio-proof result plus its evidence trail: checked, chang
 
 ## Finish checklist
 
-- [ ] Lead with outcomes and links
-- [ ] State your role precisely
-- [ ] Show process briefly
-- [ ] Private work described by scope and impact
-- [ ] Keep it current
-- [ ] Never invent employers metrics degrees or
+- [ ] Lead with outcomes and links: live product, repo, numbers with sources
+- [ ] State your role precisely; team work credited honestly builds trust
+- [ ] Show process briefly: problem, decisions, trade-offs, result
+- [ ] Private work described by scope and impact without leaking confidential detail
+- [ ] Keep it current; stale portfolios argue against you
+- [ ] Never invent employers, metrics, degrees or testimonials
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 506 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 375 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for portfolio proof: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After portfolio-proof: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: lead with outcomes and links: live product, repo, numbers with sources skipped, output looks finished, mistakes surface late.
+After portfolio-proof: never invent employers, metrics, degrees or testimonials is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

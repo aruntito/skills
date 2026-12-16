@@ -1,6 +1,6 @@
 ---
 name: naming
-description: "Name products, features, variables and files clearly. Use when naming anything users or teammates must understand, remember or search for. Covers product names; feature names describe user outcome, not internal implementation; code names reveal intent and units; no abbreviations only you know. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Name products, features, variables and files clearly. Use when naming anything users or teammates must understand, remember or search for. Covers product names; feature names describe user outcome, not internal implementation; code names reveal intent and units; no abbreviations only you know. For anyone doing naming with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,13 +63,13 @@ Read it top to bottom. Each box in naming must leave evidence the next box can t
 
 Scenario: you are naming anything users or teammates must understand, remember or search for. A careful run:
 
-1. Product names: short, spellable, ownable, conflict-checked.. Evidence noted before moving on.
-2. Feature names describe user outcome, not internal implementation.. Evidence noted before moving on.
-3. Code names reveal intent and units.. Evidence noted before moving on.
-4. No abbreviations only you know.. Evidence noted before moving on.
-5. Consistent vocabulary across product, docs and support.. Evidence noted before moving on.
-6. Rename early when wrong.. Evidence noted before moving on.
-7. Cost only grows.. Evidence noted before moving on.
+1. Product names: short, spellable, ownable, conflict-checked..
+2. Feature names describe user outcome, not internal implementation..
+3. Code names reveal intent and units..
+4. No abbreviations only you know..
+5. Consistent vocabulary across product, docs and support..
+6. Rename early when wrong..
+7. Cost only grows..
 
 The output is the naming result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,11 +81,11 @@ The output is the naming result plus its evidence trail: checked, changed, still
 
 ## Finish checklist
 
-- [ ] Product names
-- [ ] Feature names describe user outcome not in
+- [ ] Product names: short, spellable, ownable, conflict-checked
+- [ ] Feature names describe user outcome, not internal implementation
 - [ ] Code names reveal intent and units
 - [ ] No abbreviations only you know
-- [ ] Consistent vocabulary across product docs
+- [ ] Consistent vocabulary across product, docs and support
 - [ ] Rename early when wrong
 - [ ] Cost only grows
 - [ ] Result verified against the original request, not against effort spent
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 506 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 366 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for naming: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After naming: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: product names: short, spellable, ownable, conflict-checked skipped, output looks finished, mistakes surface late.
+After naming: cost only grows is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

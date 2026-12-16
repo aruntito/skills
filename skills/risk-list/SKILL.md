@@ -1,6 +1,6 @@
 ---
 name: risk-list
-description: "Track project risks before they become incidents. Use when planning launches, migrations, partnerships or anything where one failure can sink the outcome. Covers list risks as cause, event, impact; score likelihood and impact; for each top risk; review weekly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Track project risks before they become incidents. Use when planning launches, migrations, partnerships or anything where one failure can sink the outcome. Covers list risks as cause, event, impact; score likelihood and impact; for each top risk; review weekly. For anyone doing risk list with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in risk list must leave evidence the next box ca
 
 Scenario: you are planning launches, migrations, partnerships or anything where one failure can sink the outcome. A careful run:
 
-1. List risks as cause, event, impact: if X happens, Y breaks, costing Z.. Evidence noted before moving on.
-2. Score likelihood and impact; own the top five with named mitigations.. Evidence noted before moving on.
-3. For each top risk: prevention, detection signal, and response if it lands.. Evidence noted before moving on.
-4. Review weekly; risks expire, grow and change owners.. Evidence noted before moving on.
-5. Include people and vendor risks, not only technical ones.. Evidence noted before moving on.
-6. Accept some risks in writing; unowned acceptance is just hope.. Evidence noted before moving on.
+1. List risks as cause, event, impact: if X happens, Y breaks, costing Z..
+2. Score likelihood and impact; own the top five with named mitigations..
+3. For each top risk: prevention, detection signal, and response if it lands..
+4. Review weekly; risks expire, grow and change owners..
+5. Include people and vendor risks, not only technical ones..
+6. Accept some risks in writing; unowned acceptance is just hope..
 
 The output is the risk-list result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the risk-list result plus its evidence trail: checked, changed, st
 
 ## Finish checklist
 
-- [ ] List risks as cause event impact
-- [ ] Score likelihood and impact
-- [ ] For each top risk
-- [ ] Review weekly
-- [ ] Include people and vendor risks not only t
-- [ ] Accept some risks in writing
+- [ ] List risks as cause, event, impact: if X happens, Y breaks, costing Z
+- [ ] Score likelihood and impact; own the top five with named mitigations
+- [ ] For each top risk: prevention, detection signal, and response if it lands
+- [ ] Review weekly; risks expire, grow and change owners
+- [ ] Include people and vendor risks, not only technical ones
+- [ ] Accept some risks in writing; unowned acceptance is just hope
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 472 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 335 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for risk list: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After risk-list: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: list risks as cause, event, impact: if X happens, Y breaks, costing Z skipped, output looks finished, mistakes surface late.
+After risk-list: accept some risks in writing; unowned acceptance is just hope is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

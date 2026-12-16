@@ -1,6 +1,6 @@
 ---
 name: rag-basics
-description: "Build retrieval-augmented generation that answers from your data honestly. Use when adding chat over documents, support bots, search answers or evaluating RAG quality. Covers chunk by meaning, keep source metadata, test retrieval separately; retrieve more, rerank, then generate with citations to retrieved; answer only from sources; evaluate with real questions. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build retrieval-augmented generation that answers from your data honestly. Use when adding chat over documents, support bots, search answers or evaluating RAG quality. Covers chunk by meaning, keep source metadata, test retrieval separately; retrieve more, rerank, then generate with citations to retrieved; answer only from sources; evaluate with real questions. For anyone doing rag basics with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in rag basics must leave evidence the next box c
 
 Scenario: you are adding chat over documents, support bots, search answers or evaluating RAG quality. A careful run:
 
-1. Chunk by meaning, keep source metadata, test retrieval separately from answers.. Evidence noted before moving on.
-2. Retrieve more, rerank, then generate with citations to retrieved passages.. Evidence noted before moving on.
-3. Answer only from sources; say not found instead of inventing.. Evidence noted before moving on.
-4. Evaluate with real questions: recall of right passage, answer faithfulness.. Evidence noted before moving on.
-5. Refresh index on source change; stale retrieval is confident wrongness.. Evidence noted before moving on.
-6. Log questions with no good retrieval; they are your content roadmap.. Evidence noted before moving on.
+1. Chunk by meaning, keep source metadata, test retrieval separately from answers..
+2. Retrieve more, rerank, then generate with citations to retrieved passages..
+3. Answer only from sources; say not found instead of inventing..
+4. Evaluate with real questions: recall of right passage, answer faithfulness..
+5. Refresh index on source change; stale retrieval is confident wrongness..
+6. Log questions with no good retrieval; they are your content roadmap..
 
 The output is the rag-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the rag-basics result plus its evidence trail: checked, changed, s
 
 ## Finish checklist
 
-- [ ] Chunk by meaning keep source metadata test
-- [ ] Retrieve more rerank then generate with ci
-- [ ] Answer only from sources
-- [ ] Evaluate with real questions
-- [ ] Refresh index on source change
-- [ ] Log questions with no good retrieval
+- [ ] Chunk by meaning, keep source metadata, test retrieval separately from answers
+- [ ] Retrieve more, rerank, then generate with citations to retrieved passages
+- [ ] Answer only from sources; say not found instead of inventing
+- [ ] Evaluate with real questions: recall of right passage, answer faithfulness
+- [ ] Refresh index on source change; stale retrieval is confident wrongness
+- [ ] Log questions with no good retrieval; they are your content roadmap
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 575 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 439 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for rag basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After rag-basics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: chunk by meaning, keep source metadata, test retrieval separately from answers skipped, output looks finished, mistakes surface late.
+After rag-basics: log questions with no good retrieval; they are your content roadmap is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

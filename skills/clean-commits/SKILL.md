@@ -1,6 +1,6 @@
 ---
 name: clean-commits
-description: "Make git history readable and safe to review. Use when committing, branching, opening pull requests, or untangling messy history before merge. Covers one logical change per commit; never commit secrets, generated junk or unrelated formatting sweeps; branch names say the work; review your own diff before asking anyone else to. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Make git history readable and safe to review. Use when committing, branching, opening pull requests, or untangling messy history before merge. Covers one logical change per commit; never commit secrets, generated junk or unrelated formatting sweeps; branch names say the work; review your own diff before asking anyone else to. For anyone doing clean commits with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in clean commits must leave evidence the next bo
 
 Scenario: you are committing, branching, opening pull requests, or untangling messy history before merge. A careful run:
 
-1. One logical change per commit; the message says why, not just what.. Evidence noted before moving on.
-2. Never commit secrets, generated junk or unrelated formatting sweeps.. Evidence noted before moving on.
-3. Branch names say the work; pull requests explain context, evidence and risk.. Evidence noted before moving on.
-4. Review your own diff before asking anyone else to.. Evidence noted before moving on.
-5. Force-push only your own unshared branches, never shared history.. Evidence noted before moving on.
-6. Merged is not deployed; say which state you actually verified.. Evidence noted before moving on.
+1. One logical change per commit; the message says why, not just what..
+2. Never commit secrets, generated junk or unrelated formatting sweeps..
+3. Branch names say the work; pull requests explain context, evidence and risk..
+4. Review your own diff before asking anyone else to..
+5. Force-push only your own unshared branches, never shared history..
+6. Merged is not deployed; say which state you actually verified..
 
 The output is the clean-commits result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the clean-commits result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] One logical change per commit
-- [ ] Never commit secrets generated junk or unr
-- [ ] Branch names say the work
-- [ ] Review your own diff before asking anyone
-- [ ] Forcepush only your own unshared branches
-- [ ] Merged is not deployed
+- [ ] One logical change per commit; the message says why, not just what
+- [ ] Never commit secrets, generated junk or unrelated formatting sweeps
+- [ ] Branch names say the work; pull requests explain context, evidence and risk
+- [ ] Review your own diff before asking anyone else to
+- [ ] Force-push only your own unshared branches, never shared history
+- [ ] Merged is not deployed; say which state you actually verified
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 539 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 406 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for clean commits: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After clean-commits: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: one logical change per commit; the message says why, not just what skipped, output looks finished, mistakes surface late.
+After clean-commits: merged is not deployed; say which state you actually verified is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

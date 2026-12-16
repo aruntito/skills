@@ -1,6 +1,6 @@
 ---
 name: remote-work
-description: "Work remotely with clarity across timezones. Use when running distributed teams, async communication, or when remote work feels like endless meetings. Covers async first; overlap hours protected for live discussion; rest is deep work; over-communicate status. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Work remotely with clarity across timezones. Use when running distributed teams, async communication, or when remote work feels like endless meetings. Covers async first; overlap hours protected for live discussion; rest is deep work; over-communicate status. For anyone doing remote work with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in remote work must leave evidence the next box 
 
 Scenario: you are running distributed teams, async communication, or when remote work feels like endless meetings. A careful run:
 
-1. Async first: decisions, updates and context in writing, searchable.. Evidence noted before moving on.
-2. Overlap hours protected for live discussion.. Evidence noted before moving on.
-3. Rest is deep work.. Evidence noted before moving on.
-4. Over-communicate status.. Evidence noted before moving on.
-5. Silence reads as absence.. Evidence noted before moving on.
-6. Tools few and agreed.. Evidence noted before moving on.
-7. One place per type of information.. Evidence noted before moving on.
+1. Async first: decisions, updates and context in writing, searchable..
+2. Overlap hours protected for live discussion..
+3. Rest is deep work..
+4. Over-communicate status..
+5. Silence reads as absence..
+6. Tools few and agreed..
+7. One place per type of information..
 
 The output is the remote-work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -82,14 +82,14 @@ The output is the remote-work result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Async first
-- [ ] Overlap hours protected for live discussio
+- [ ] Async first: decisions, updates and context in writing, searchable
+- [ ] Overlap hours protected for live discussion
 - [ ] Rest is deep work
-- [ ] Overcommunicate status
+- [ ] Over-communicate status
 - [ ] Silence reads as absence
 - [ ] Tools few and agreed
 - [ ] One place per type of information
-- [ ] Trust measured by output not online presen
+- [ ] Trust measured by output, not online presence
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 11. Description length: 471 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 336 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for remote work: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After remote-work: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: async first: decisions, updates and context in writing, searchable skipped, output looks finished, mistakes surface late.
+After remote-work: trust measured by output, not online presence is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

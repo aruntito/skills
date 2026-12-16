@@ -1,6 +1,6 @@
 ---
 name: devops-basics
-description: "Run infrastructure simply and reliably. Use when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. Covers environments separated; deploys automated from git with rollback one step; infrastructure described in code or runbooks, never only in one head; backups automated and restore tested. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Run infrastructure simply and reliably. Use when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. Covers environments separated; deploys automated from git with rollback one step; infrastructure described in code or runbooks, never only in one head; backups automated and restore tested. For anyone doing devops basics with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,13 +63,13 @@ Read it top to bottom. Each box in devops basics must leave evidence the next bo
 
 Scenario: you are setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. A careful run:
 
-1. Environments separated: dev, staging, production with separate secrets and data.. Evidence noted before moving on.
-2. Deploys automated from git with rollback one step.. Evidence noted before moving on.
-3. Infrastructure described in code or runbooks, never only in one head.. Evidence noted before moving on.
-4. Backups automated and restore tested.. Evidence noted before moving on.
-5. Domains and SSL expiry monitored.. Evidence noted before moving on.
-6. Least privilege access.. Evidence noted before moving on.
-7. Production changes logged with who and why.. Evidence noted before moving on.
+1. Environments separated: dev, staging, production with separate secrets and data..
+2. Deploys automated from git with rollback one step..
+3. Infrastructure described in code or runbooks, never only in one head..
+4. Backups automated and restore tested..
+5. Domains and SSL expiry monitored..
+6. Least privilege access..
+7. Production changes logged with who and why..
 
 The output is the devops-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,9 +81,9 @@ The output is the devops-basics result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Environments separated
-- [ ] Deploys automated from git with rollback o
-- [ ] Infrastructure described in code or runboo
+- [ ] Environments separated: dev, staging, production with separate secrets and data
+- [ ] Deploys automated from git with rollback one step
+- [ ] Infrastructure described in code or runbooks, never only in one head
 - [ ] Backups automated and restore tested
 - [ ] Domains and SSL expiry monitored
 - [ ] Least privilege access
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 541 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 408 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for devops basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After devops-basics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: environments separated: dev, staging, production with separate secrets and data skipped, output looks finished, mistakes surface late.
+After devops-basics: production changes logged with who and why is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

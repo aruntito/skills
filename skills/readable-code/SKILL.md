@@ -1,6 +1,6 @@
 ---
 name: readable-code
-description: "Write code the next person can change safely. Use when writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. Covers name things by what they mean in the domain, not how they are; small functions, one job each, early returns over deep nesting; delete dead code and commented-out blocks; comments explain why, never restate what the code already says. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Write code the next person can change safely. Use when writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. Covers name things by what they mean in the domain, not how they are; small functions, one job each, early returns over deep nesting; delete dead code and commented-out blocks; comments explain why, never restate what the code already says. For anyone doing readable code with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in readable code must leave evidence the next bo
 
 Scenario: you are writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. A careful run:
 
-1. Name things by what they mean in the domain, not how they are implemented.. Evidence noted before moving on.
-2. Small functions, one job each, early returns over deep nesting.. Evidence noted before moving on.
-3. Delete dead code and commented-out blocks; version control remembers.. Evidence noted before moving on.
-4. Comments explain why, never restate what the code already says.. Evidence noted before moving on.
-5. Match the codebase's existing patterns before inventing new ones.. Evidence noted before moving on.
-6. If a function needs a paragraph to explain, split it until it does not.. Evidence noted before moving on.
+1. Name things by what they mean in the domain, not how they are implemented..
+2. Small functions, one job each, early returns over deep nesting..
+3. Delete dead code and commented-out blocks; version control remembers..
+4. Comments explain why, never restate what the code already says..
+5. Match the codebase's existing patterns before inventing new ones..
+6. If a function needs a paragraph to explain, split it until it does not..
 
 The output is the readable-code result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the readable-code result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Name things by what they mean in the domai
-- [ ] Small functions one job each early returns
-- [ ] Delete dead code and commentedout blocks
-- [ ] Comments explain why never restate what th
-- [ ] Match the codebases existing patterns befo
-- [ ] If a function needs a paragraph to explain
+- [ ] Name things by what they mean in the domain, not how they are implemented
+- [ ] Small functions, one job each, early returns over deep nesting
+- [ ] Delete dead code and commented-out blocks; version control remembers
+- [ ] Comments explain why, never restate what the code already says
+- [ ] Match the codebase's existing patterns before inventing new ones
+- [ ] If a function needs a paragraph to explain, split it until it does not
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 632 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 499 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for readable code: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After readable-code: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: name things by what they mean in the domain, not how they are implemented skipped, output looks finished, mistakes surface late.
+After readable-code: if a function needs a paragraph to explain, split it until it does not is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

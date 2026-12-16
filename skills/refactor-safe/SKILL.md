@@ -1,6 +1,6 @@
 ---
 name: refactor-safe
-description: "Refactor code without breaking behaviour. Use when cleaning legacy areas, preparing features, or when AI rewrites large code unsupervised. Covers tests or characterisation checks before touching; small steps, each committed green; never refactor and feature in one change; rename and extract before rewriting. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Refactor code without breaking behaviour. Use when cleaning legacy areas, preparing features, or when AI rewrites large code unsupervised. Covers tests or characterisation checks before touching; small steps, each committed green; never refactor and feature in one change; rename and extract before rewriting. For anyone doing refactor safe with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in refactor safe must leave evidence the next bo
 
 Scenario: you are cleaning legacy areas, preparing features, or when AI rewrites large code unsupervised. A careful run:
 
-1. Tests or characterisation checks before touching.. Evidence noted before moving on.
-2. Small steps, each committed green.. Evidence noted before moving on.
-3. Never refactor and feature in one change.. Evidence noted before moving on.
-4. Rename and extract before rewriting.. Evidence noted before moving on.
-5. Deletion is the best refactor.. Evidence noted before moving on.
-6. Review diff for accidental behaviour changes line by line.. Evidence noted before moving on.
-7. Stop when the next feature is easier.. Evidence noted before moving on.
+1. Tests or characterisation checks before touching..
+2. Small steps, each committed green..
+3. Never refactor and feature in one change..
+4. Rename and extract before rewriting..
+5. Deletion is the best refactor..
+6. Review diff for accidental behaviour changes line by line..
+7. Stop when the next feature is easier..
 
 The output is the refactor-safe result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -82,12 +82,12 @@ The output is the refactor-safe result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Tests or characterisation checks before to
-- [ ] Small steps each committed green
+- [ ] Tests or characterisation checks before touching
+- [ ] Small steps, each committed green
 - [ ] Never refactor and feature in one change
 - [ ] Rename and extract before rewriting
 - [ ] Deletion is the best refactor
-- [ ] Review diff for accidental behaviour chang
+- [ ] Review diff for accidental behaviour changes line by line
 - [ ] Stop when the next feature is easier
 - [ ] Perfection is not the goal
 - [ ] Result verified against the original request, not against effort spent
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 11. Description length: 521 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 388 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for refactor safe: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After refactor-safe: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: tests or characterisation checks before touching skipped, output looks finished, mistakes surface late.
+After refactor-safe: perfection is not the goal is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

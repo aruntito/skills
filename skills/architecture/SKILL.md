@@ -1,6 +1,6 @@
 ---
 name: architecture
-description: "Design software architecture that stays changeable. Use when starting systems, splitting services, choosing patterns or untangling coupled code. Covers boundaries around business capabilities, not technical layers alone; dependencies point one way; cycles are future incidents; start modular monolith. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Design software architecture that stays changeable. Use when starting systems, splitting services, choosing patterns or untangling coupled code. Covers boundaries around business capabilities, not technical layers alone; dependencies point one way; cycles are future incidents; start modular monolith. For anyone doing architecture with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in architecture must leave evidence the next box
 
 Scenario: you are starting systems, splitting services, choosing patterns or untangling coupled code. A careful run:
 
-1. Boundaries around business capabilities, not technical layers alone.. Evidence noted before moving on.
-2. Dependencies point one way.. Evidence noted before moving on.
-3. Cycles are future incidents.. Evidence noted before moving on.
-4. Start modular monolith.. Evidence noted before moving on.
-5. Split services when scale or teams force it.. Evidence noted before moving on.
-6. Interfaces small and explicit.. Evidence noted before moving on.
-7. Data ownership per module.. Evidence noted before moving on.
+1. Boundaries around business capabilities, not technical layers alone..
+2. Dependencies point one way..
+3. Cycles are future incidents..
+4. Start modular monolith..
+5. Split services when scale or teams force it..
+6. Interfaces small and explicit..
+7. Data ownership per module..
 
 The output is the architecture result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -82,14 +82,14 @@ The output is the architecture result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Boundaries around business capabilities no
+- [ ] Boundaries around business capabilities, not technical layers alone
 - [ ] Dependencies point one way
 - [ ] Cycles are future incidents
 - [ ] Start modular monolith
-- [ ] Split services when scale or teams force i
+- [ ] Split services when scale or teams force it
 - [ ] Interfaces small and explicit
 - [ ] Data ownership per module
-- [ ] Record architecture decisions with alterna
+- [ ] Record architecture decisions with alternatives and revisit triggers
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 11. Description length: 513 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 379 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for architecture: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After architecture: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: boundaries around business capabilities, not technical layers alone skipped, output looks finished, mistakes surface late.
+After architecture: record architecture decisions with alternatives and revisit triggers is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

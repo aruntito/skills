@@ -1,6 +1,6 @@
 ---
 name: clean-data
-description: "Clean messy data without corrupting it. Use when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. Covers keep raw original untouched; clean in copies with scripts, not manual edits; profile first; rules written and repeatable. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Clean messy data without corrupting it. Use when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. Covers keep raw original untouched; clean in copies with scripts, not manual edits; profile first; rules written and repeatable. For anyone doing clean data with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,13 +63,13 @@ Read it top to bottom. Each box in clean data must leave evidence the next box c
 
 Scenario: you are importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. A careful run:
 
-1. Keep raw original untouched.. Evidence noted before moving on.
-2. Clean in copies with scripts, not manual edits.. Evidence noted before moving on.
-3. Profile first: missing, duplicates, outliers, format variants counted.. Evidence noted before moving on.
-4. Rules written and repeatable.. Evidence noted before moving on.
-5. Ambiguous cases flagged, not guessed.. Evidence noted before moving on.
-6. Validate totals and samples before and after.. Evidence noted before moving on.
-7. Document transformations so anyone can reproduce.. Evidence noted before moving on.
+1. Keep raw original untouched..
+2. Clean in copies with scripts, not manual edits..
+3. Profile first: missing, duplicates, outliers, format variants counted..
+4. Rules written and repeatable..
+5. Ambiguous cases flagged, not guessed..
+6. Validate totals and samples before and after..
+7. Document transformations so anyone can reproduce..
 
 The output is the clean-data result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -82,12 +82,12 @@ The output is the clean-data result plus its evidence trail: checked, changed, s
 ## Finish checklist
 
 - [ ] Keep raw original untouched
-- [ ] Clean in copies with scripts not manual ed
-- [ ] Profile first
+- [ ] Clean in copies with scripts, not manual edits
+- [ ] Profile first: missing, duplicates, outliers, format variants counted
 - [ ] Rules written and repeatable
-- [ ] Ambiguous cases flagged not guessed
-- [ ] Validate totals and samples before and aft
-- [ ] Document transformations so anyone can rep
+- [ ] Ambiguous cases flagged, not guessed
+- [ ] Validate totals and samples before and after
+- [ ] Document transformations so anyone can reproduce
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 477 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 341 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for clean data: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After clean-data: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: keep raw original untouched skipped, output looks finished, mistakes surface late.
+After clean-data: document transformations so anyone can reproduce is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

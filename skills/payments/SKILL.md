@@ -1,6 +1,6 @@
 ---
 name: payments
-description: "Integrate payments safely and reconcile them. Use when adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway. Covers use hosted checkout or proven SDKs; never touch raw card data; webhooks verified by signature, idempotent, reconciled against orders; states explicit. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Integrate payments safely and reconcile them. Use when adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway. Covers use hosted checkout or proven SDKs; never touch raw card data; webhooks verified by signature, idempotent, reconciled against orders; states explicit. For anyone doing payments with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,13 +63,13 @@ Read it top to bottom. Each box in payments must leave evidence the next box can
 
 Scenario: you are adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway. A careful run:
 
-1. Use hosted checkout or proven SDKs.. Evidence noted before moving on.
-2. Never touch raw card data.. Evidence noted before moving on.
-3. Webhooks verified by signature, idempotent, reconciled against orders daily.. Evidence noted before moving on.
-4. States explicit: pending, paid, failed, refunded, disputed.. Evidence noted before moving on.
-5. Never guess from redirects.. Evidence noted before moving on.
-6. Test failure modes: decline, timeout, duplicate webhook, partial refund.. Evidence noted before moving on.
-7. Receipts, invoices, tax and refund policy clear before launch.. Evidence noted before moving on.
+1. Use hosted checkout or proven SDKs..
+2. Never touch raw card data..
+3. Webhooks verified by signature, idempotent, reconciled against orders daily..
+4. States explicit: pending, paid, failed, refunded, disputed..
+5. Never guess from redirects..
+6. Test failure modes: decline, timeout, duplicate webhook, partial refund..
+7. Receipts, invoices, tax and refund policy clear before launch..
 
 The output is the payments result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -83,11 +83,11 @@ The output is the payments result plus its evidence trail: checked, changed, sti
 
 - [ ] Use hosted checkout or proven SDKs
 - [ ] Never touch raw card data
-- [ ] Webhooks verified by signature idempotent
-- [ ] States explicit
+- [ ] Webhooks verified by signature, idempotent, reconciled against orders daily
+- [ ] States explicit: pending, paid, failed, refunded, disputed
 - [ ] Never guess from redirects
-- [ ] Test failure modes
-- [ ] Receipts invoices tax and refund policy cl
+- [ ] Test failure modes: decline, timeout, duplicate webhook, partial refund
+- [ ] Receipts, invoices, tax and refund policy clear before launch
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 505 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 367 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for payments: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After payments: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: use hosted checkout or proven SDKs skipped, output looks finished, mistakes surface late.
+After payments: receipts, invoices, tax and refund policy clear before launch is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 
