@@ -1,6 +1,6 @@
 ---
 name: brief-first
-description: "Turn a vague request into a clear brief before starting work, so the AI does the right task first time. Use FIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. Covers Outcome; Context; Constraints; Examples. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Turn a vague request into a clear brief before starting work, so the AI does the right task first time. Use FIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. Covers Outcome; Context; Constraints; Examples. For anyone doing brief first with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -76,12 +76,12 @@ Read it top to bottom. Each box in brief first must leave evidence the next box 
 
 Scenario: you are fIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. A careful run:
 
-1. **Outcome:** what finished looks like, and who it is for.. Evidence noted before moving on.
-2. **Context:** the real facts, background and prior decisions the work must respect. The user's own words and records outrank anything an AI said earlier.. Evidence noted before moving on.
-3. **Constraints:** budget, deadline, platform, length, language, what must not change.. Evidence noted before moving on.
-4. **Examples:** one good example to match, and if possible one bad example to avoid. Examples teach faster than adjectives.. Evidence noted before moving on.
-5. **Format:** structure, length and tone of the deliverable.. Evidence noted before moving on.
-6. **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name.. Evidence noted before moving on.
+1. **Outcome:** what finished looks like, and who it is for..
+2. **Context:** the real facts, background and prior decisions the work must respect. The user's own words and records outrank anything an AI said earlier..
+3. **Constraints:** budget, deadline, platform, length, language, what must not change..
+4. **Examples:** one good example to match, and if possible one bad example to avoid. Examples teach faster than adjectives..
+5. **Format:** structure, length and tone of the deliverable..
+6. **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name..
 
 The output is the brief-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -95,12 +95,12 @@ The output is the brief-first result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Outcome
-- [ ] Context
-- [ ] Constraints
-- [ ] Examples
-- [ ] Format
-- [ ] Approval gates
+- [ ] **Outcome:** what finished looks like, and who it is for
+- [ ] **Context:** the real facts, background and prior decisions the work must respect. The user's own words and records outrank anything an AI said earlier
+- [ ] **Constraints:** budget, deadline, platform, length, language, what must not change
+- [ ] **Examples:** one good example to match, and if possible one bad example to avoid. Examples teach faster than adjectives
+- [ ] **Format:** structure, length and tone of the deliverable
+- [ ] **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -115,7 +115,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 665 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 530 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for brief first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -166,8 +166,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After brief-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Outcome:** what finished looks like, and who it is for skipped, output looks finished, mistakes surface late.
+After brief-first: **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

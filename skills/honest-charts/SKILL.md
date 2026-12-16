@@ -1,6 +1,6 @@
 ---
 name: honest-charts
-description: "Make charts and dashboards that tell the truth clearly. Use when visualising data, building reports, or when a chart looks impressive but misleads. Covers start bar charts at zero; label axes with units, source and date range on the chart itself; one message per chart; colour means something consistent. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Make charts and dashboards that tell the truth clearly. Use when visualising data, building reports, or when a chart looks impressive but misleads. Covers start bar charts at zero; label axes with units, source and date range on the chart itself; one message per chart; colour means something consistent. For anyone doing honest charts with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in honest charts must leave evidence the next bo
 
 Scenario: you are visualising data, building reports, or when a chart looks impressive but misleads. A careful run:
 
-1. Start bar charts at zero; if you truncate, say so loudly.. Evidence noted before moving on.
-2. Label axes with units, source and date range on the chart itself.. Evidence noted before moving on.
-3. One message per chart; title states the takeaway, not the topic.. Evidence noted before moving on.
-4. Colour means something consistent; never rainbow for decoration.. Evidence noted before moving on.
-5. Show uncertainty and sample size where decisions depend on them.. Evidence noted before moving on.
-6. Sort, group and annotate the point that matters instead of decorating all of them.. Evidence noted before moving on.
+1. Start bar charts at zero; if you truncate, say so loudly..
+2. Label axes with units, source and date range on the chart itself..
+3. One message per chart; title states the takeaway, not the topic..
+4. Colour means something consistent; never rainbow for decoration..
+5. Show uncertainty and sample size where decisions depend on them..
+6. Sort, group and annotate the point that matters instead of decorating all of them..
 
 The output is the honest-charts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the honest-charts result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Start bar charts at zero
-- [ ] Label axes with units source and date rang
-- [ ] One message per chart
-- [ ] Colour means something consistent
-- [ ] Show uncertainty and sample size where dec
-- [ ] Sort group and annotate the point that mat
+- [ ] Start bar charts at zero; if you truncate, say so loudly
+- [ ] Label axes with units, source and date range on the chart itself
+- [ ] One message per chart; title states the takeaway, not the topic
+- [ ] Colour means something consistent; never rainbow for decoration
+- [ ] Show uncertainty and sample size where decisions depend on them
+- [ ] Sort, group and annotate the point that matters instead of decorating all of them
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 516 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 383 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for honest charts: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After honest-charts: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: start bar charts at zero; if you truncate, say so loudly skipped, output looks finished, mistakes surface late.
+After honest-charts: sort, group and annotate the point that matters instead of decorating all of them is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: negotiate-fair
-description: "Negotiate deals, salary and contracts fairly and firmly. Use when pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result. Covers know your walk-away point and alternative before the conversation; trade, never concede free; ask why behind positions; put numbers and terms in writing the same day. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Negotiate deals, salary and contracts fairly and firmly. Use when pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result. Covers know your walk-away point and alternative before the conversation; trade, never concede free; ask why behind positions; put numbers and terms in writing the same day. For anyone doing negotiate fair with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in negotiate fair must leave evidence the next b
 
 Scenario: you are pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result. A careful run:
 
-1. Know your walk-away point and alternative before the conversation.. Evidence noted before moving on.
-2. Trade, never concede free: every move exchanges value.. Evidence noted before moving on.
-3. Ask why behind positions; interests unlock options positions hide.. Evidence noted before moving on.
-4. Put numbers and terms in writing the same day; memory negotiates later.. Evidence noted before moving on.
-5. Silence after your number is a tool; do not bid against yourself.. Evidence noted before moving on.
-6. Never lie about alternatives, deadlines or other offers.. Evidence noted before moving on.
+1. Know your walk-away point and alternative before the conversation..
+2. Trade, never concede free: every move exchanges value..
+3. Ask why behind positions; interests unlock options positions hide..
+4. Put numbers and terms in writing the same day; memory negotiates later..
+5. Silence after your number is a tool; do not bid against yourself..
+6. Never lie about alternatives, deadlines or other offers..
 
 The output is the negotiate-fair result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the negotiate-fair result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Know your walkaway point and alternative b
-- [ ] Trade never concede free
-- [ ] Ask why behind positions
-- [ ] Put numbers and terms in writing the same
-- [ ] Silence after your number is a tool
-- [ ] Never lie about alternatives deadlines or
+- [ ] Know your walk-away point and alternative before the conversation
+- [ ] Trade, never concede free: every move exchanges value
+- [ ] Ask why behind positions; interests unlock options positions hide
+- [ ] Put numbers and terms in writing the same day; memory negotiates later
+- [ ] Silence after your number is a tool; do not bid against yourself
+- [ ] Never lie about alternatives, deadlines or other offers
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 556 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 424 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for negotiate fair: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After negotiate-fair: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: know your walk-away point and alternative before the conversation skipped, output looks finished, mistakes surface late.
+After negotiate-fair: never lie about alternatives, deadlines or other offers is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

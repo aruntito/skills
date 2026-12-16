@@ -1,6 +1,6 @@
 ---
 name: sales-calls
-description: "Run sales calls that diagnose before pitching. Use when selling services or products live, discovery calls, demos or handling objections. Covers research before; questions first; demo only what maps to their stated pain; objections answered with evidence and trade-offs, never pressure. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Run sales calls that diagnose before pitching. Use when selling services or products live, discovery calls, demos or handling objections. Covers research before; questions first; demo only what maps to their stated pain; objections answered with evidence and trade-offs, never pressure. For anyone doing sales calls with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in sales calls must leave evidence the next box 
 
 Scenario: you are selling services or products live, discovery calls, demos or handling objections. A careful run:
 
-1. Research before: their business, likely pain, proof you can show.. Evidence noted before moving on.
-2. Questions first: current process, cost of problem, decision process.. Evidence noted before moving on.
-3. Demo only what maps to their stated pain.. Evidence noted before moving on.
-4. Objections answered with evidence and trade-offs, never pressure.. Evidence noted before moving on.
-5. Next step agreed with date before hanging up.. Evidence noted before moving on.
-6. Notes sent same day.. Evidence noted before moving on.
+1. Research before: their business, likely pain, proof you can show..
+2. Questions first: current process, cost of problem, decision process..
+3. Demo only what maps to their stated pain..
+4. Objections answered with evidence and trade-offs, never pressure..
+5. Next step agreed with date before hanging up..
+6. Notes sent same day..
 
 The output is the sales-calls result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,11 +79,11 @@ The output is the sales-calls result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Research before
-- [ ] Questions first
+- [ ] Research before: their business, likely pain, proof you can show
+- [ ] Questions first: current process, cost of problem, decision process
 - [ ] Demo only what maps to their stated pain
-- [ ] Objections answered with evidence and trad
-- [ ] Next step agreed with date before hanging
+- [ ] Objections answered with evidence and trade-offs, never pressure
+- [ ] Next step agreed with date before hanging up
 - [ ] Notes sent same day
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 498 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 363 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for sales calls: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After sales-calls: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: research before: their business, likely pain, proof you can show skipped, output looks finished, mistakes surface late.
+After sales-calls: notes sent same day is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

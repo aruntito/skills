@@ -1,6 +1,6 @@
 ---
 name: team-rituals
-description: "Set team rituals that create alignment without meeting overload. Use when starting teams, weekly planning, standups, retros or reviews that feel useless. Covers weekly planning; daily async update; live standup only when blockers need it; retro monthly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Set team rituals that create alignment without meeting overload. Use when starting teams, weekly planning, standups, retros or reviews that feel useless. Covers weekly planning; daily async update; live standup only when blockers need it; retro monthly. For anyone doing team rituals with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in team rituals must leave evidence the next box
 
 Scenario: you are starting teams, weekly planning, standups, retros or reviews that feel useless. A careful run:
 
-1. Weekly planning: priorities, owners, blockers, thirty minutes.. Evidence noted before moving on.
-2. Daily async update.. Evidence noted before moving on.
-3. Live standup only when blockers need it.. Evidence noted before moving on.
-4. Retro monthly: one improvement owned and dated, not a complaint list.. Evidence noted before moving on.
-5. Demo or show-and-tell to keep work visible.. Evidence noted before moving on.
-6. Kill rituals that stop producing decisions.. Evidence noted before moving on.
+1. Weekly planning: priorities, owners, blockers, thirty minutes..
+2. Daily async update..
+3. Live standup only when blockers need it..
+4. Retro monthly: one improvement owned and dated, not a complaint list..
+5. Demo or show-and-tell to keep work visible..
+6. Kill rituals that stop producing decisions..
 
 The output is the team-rituals result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,11 +79,11 @@ The output is the team-rituals result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Weekly planning
+- [ ] Weekly planning: priorities, owners, blockers, thirty minutes
 - [ ] Daily async update
 - [ ] Live standup only when blockers need it
-- [ ] Retro monthly
-- [ ] Demo or showandtell to keep work visible
+- [ ] Retro monthly: one improvement owned and dated, not a complaint list
+- [ ] Demo or show-and-tell to keep work visible
 - [ ] Kill rituals that stop producing decisions
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 465 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 331 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for team rituals: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After team-rituals: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: weekly planning: priorities, owners, blockers, thirty minutes skipped, output looks finished, mistakes surface late.
+After team-rituals: kill rituals that stop producing decisions is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

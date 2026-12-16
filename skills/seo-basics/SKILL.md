@@ -1,6 +1,6 @@
 ---
 name: seo-basics
-description: "Do SEO that earns search traffic honestly. Use when launching pages, fixing indexing, writing for search, or when traffic depends on Google and AI answers. Covers one page, one intent, title and heading matching the query people type; technical basics; answer the question in the first screen; internal links from relevant pages with descriptive anchors. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Do SEO that earns search traffic honestly. Use when launching pages, fixing indexing, writing for search, or when traffic depends on Google and AI answers. Covers one page, one intent, title and heading matching the query people type; technical basics; answer the question in the first screen; internal links from relevant pages with descriptive anchors. For anyone doing seo basics with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in seo basics must leave evidence the next box c
 
 Scenario: you are launching pages, fixing indexing, writing for search, or when traffic depends on Google and AI answers. A careful run:
 
-1. One page, one intent, title and heading matching the query people type.. Evidence noted before moving on.
-2. Technical basics: crawlable, fast, mobile, canonical, sitemap, structured data.. Evidence noted before moving on.
-3. Answer the question in the first screen; depth below, no fluff padding.. Evidence noted before moving on.
-4. Internal links from relevant pages with descriptive anchors.. Evidence noted before moving on.
-5. Earn links with useful assets; never buy spam links or fake reviews.. Evidence noted before moving on.
-6. Measure impressions, clicks and conversions, not rankings alone.. Evidence noted before moving on.
+1. One page, one intent, title and heading matching the query people type..
+2. Technical basics: crawlable, fast, mobile, canonical, sitemap, structured data..
+3. Answer the question in the first screen; depth below, no fluff padding..
+4. Internal links from relevant pages with descriptive anchors..
+5. Earn links with useful assets; never buy spam links or fake reviews..
+6. Measure impressions, clicks and conversions, not rankings alone..
 
 The output is the seo-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the seo-basics result plus its evidence trail: checked, changed, s
 
 ## Finish checklist
 
-- [ ] One page one intent title and heading matc
-- [ ] Technical basics
-- [ ] Answer the question in the first screen
-- [ ] Internal links from relevant pages with de
-- [ ] Earn links with useful assets
-- [ ] Measure impressions clicks and conversions
+- [ ] One page, one intent, title and heading matching the query people type
+- [ ] Technical basics: crawlable, fast, mobile, canonical, sitemap, structured data
+- [ ] Answer the question in the first screen; depth below, no fluff padding
+- [ ] Internal links from relevant pages with descriptive anchors
+- [ ] Earn links with useful assets; never buy spam links or fake reviews
+- [ ] Measure impressions, clicks and conversions, not rankings alone
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 566 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 430 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for seo basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After seo-basics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: one page, one intent, title and heading matching the query people type skipped, output looks finished, mistakes surface late.
+After seo-basics: measure impressions, clicks and conversions, not rankings alone is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

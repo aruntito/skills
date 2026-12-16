@@ -1,6 +1,6 @@
 ---
 name: think-first
-description: "Pause and verify who, what, where and which facts before drafting, sending or doing anything. Use before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact. Covers Who** is this for, exactly? Confirm identity from the actual; What** did they last actually say or ask? Read the latest message; Where** will this land? Confirm the exact thread, account,; Which language and tone** did they themselves use? Match that.. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Pause and verify who, what, where and which facts before drafting, sending or doing anything. Use before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact. Covers Who** is this for, exactly? Confirm identity from the actual; What** did they last actually say or ask? Read the latest message; Where** will this land? Confirm the exact thread, account,; Which language and tone** did they themselves use? Match that.. For anyone doing think first with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -75,11 +75,11 @@ Read it top to bottom. Each box in think first must leave evidence the next box 
 
 Scenario: you are before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact. A careful run:
 
-1. **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name.. Evidence noted before moving on.
-2. **What** did they last actually say or ask? Read the latest message in full, including attachments. Answer their main point first.. Evidence noted before moving on.
-3. **Where** will this land? Confirm the exact thread, account, environment, branch or destination immediately before acting.. Evidence noted before moving on.
-4. **Which language and tone** did they themselves use? Match that. Never guess a language from a name or location; when unsure, use the plain default and keep it simple.. Evidence noted before moving on.
-5. **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed.. Evidence noted before moving on.
+1. **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name..
+2. **What** did they last actually say or ask? Read the latest message in full, including attachments. Answer their main point first..
+3. **Where** will this land? Confirm the exact thread, account, environment, branch or destination immediately before acting..
+4. **Which language and tone** did they themselves use? Match that. Never guess a language from a name or location; when unsure, use the plain default and keep it simple..
+5. **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed..
 
 The output is the think-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -93,11 +93,11 @@ The output is the think-first result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Who is this for exactly Confirm identity f
-- [ ] What did they last actually say or ask Rea
-- [ ] Where will this land Confirm the exact thr
-- [ ] Which language and tone did they themselve
-- [ ] Which facts in this draft or action are al
+- [ ] **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name
+- [ ] **What** did they last actually say or ask? Read the latest message in full, including attachments. Answer their main point first
+- [ ] **Where** will this land? Confirm the exact thread, account, environment, branch or destination immediately before acting
+- [ ] **Which language and tone** did they themselves use? Match that. Never guess a language from a name or location; when unsure, use the plain default and keep it simple
+- [ ] **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -112,7 +112,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 8. Description length: 755 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 620 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for think first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -163,8 +163,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After think-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name skipped, output looks finished, mistakes surface late.
+After think-first: **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: landing-pages
-description: "Build landing pages that convert without lying. Use when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Covers headline states outcome for a named audience; one primary action, repeated, impossible to miss on mobile; proof near claims; remove navigation and distractions that leak the one action. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build landing pages that convert without lying. Use when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Covers headline states outcome for a named audience; one primary action, repeated, impossible to miss on mobile; proof near claims; remove navigation and distractions that leak the one action. For anyone doing landing pages with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in landing pages must leave evidence the next bo
 
 Scenario: you are launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. A careful run:
 
-1. Headline states outcome for a named audience; subhead explains how.. Evidence noted before moving on.
-2. One primary action, repeated, impossible to miss on mobile.. Evidence noted before moving on.
-3. Proof near claims: real numbers, real users, real screenshots, or no claim.. Evidence noted before moving on.
-4. Remove navigation and distractions that leak the one action.. Evidence noted before moving on.
-5. Answer top objections on the page: price, effort, risk, alternatives.. Evidence noted before moving on.
-6. Test one change at a time against conversion, not opinions.. Evidence noted before moving on.
+1. Headline states outcome for a named audience; subhead explains how..
+2. One primary action, repeated, impossible to miss on mobile..
+3. Proof near claims: real numbers, real users, real screenshots, or no claim..
+4. Remove navigation and distractions that leak the one action..
+5. Answer top objections on the page: price, effort, risk, alternatives..
+6. Test one change at a time against conversion, not opinions..
 
 The output is the landing-pages result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the landing-pages result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Headline states outcome for a named audien
-- [ ] One primary action repeated impossible to
-- [ ] Proof near claims
-- [ ] Remove navigation and distractions that le
-- [ ] Answer top objections on the page
-- [ ] Test one change at a time against conversi
+- [ ] Headline states outcome for a named audience; subhead explains how
+- [ ] One primary action, repeated, impossible to miss on mobile
+- [ ] Proof near claims: real numbers, real users, real screenshots, or no claim
+- [ ] Remove navigation and distractions that leak the one action
+- [ ] Answer top objections on the page: price, effort, risk, alternatives
+- [ ] Test one change at a time against conversion, not opinions
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 556 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 423 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for landing pages: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After landing-pages: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: headline states outcome for a named audience; subhead explains how skipped, output looks finished, mistakes surface late.
+After landing-pages: test one change at a time against conversion, not opinions is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

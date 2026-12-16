@@ -1,6 +1,6 @@
 ---
 name: mobile-basics
-description: "Build mobile apps that feel native and survive real devices. Use when starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. Covers test on mid-range Android and older iPhone, not only flagship; offline first for core flows; sync conflicts resolved visibly, never silently; respect platform patterns for navigation, gestures and permissions. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build mobile apps that feel native and survive real devices. Use when starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. Covers test on mid-range Android and older iPhone, not only flagship; offline first for core flows; sync conflicts resolved visibly, never silently; respect platform patterns for navigation, gestures and permissions. For anyone doing mobile basics with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,13 +63,13 @@ Read it top to bottom. Each box in mobile basics must leave evidence the next bo
 
 Scenario: you are starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. A careful run:
 
-1. Test on mid-range Android and older iPhone, not only flagship simulators.. Evidence noted before moving on.
-2. Offline first for core flows.. Evidence noted before moving on.
-3. Sync conflicts resolved visibly, never silently.. Evidence noted before moving on.
-4. Respect platform patterns for navigation, gestures and permissions.. Evidence noted before moving on.
-5. Ask permission in context.. Evidence noted before moving on.
-6. Crash reporting and staged rollout from v1.. Evidence noted before moving on.
-7. Battery and data use measured.. Evidence noted before moving on.
+1. Test on mid-range Android and older iPhone, not only flagship simulators..
+2. Offline first for core flows..
+3. Sync conflicts resolved visibly, never silently..
+4. Respect platform patterns for navigation, gestures and permissions..
+5. Ask permission in context..
+6. Crash reporting and staged rollout from v1..
+7. Battery and data use measured..
 
 The output is the mobile-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,10 +81,10 @@ The output is the mobile-basics result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Test on midrange Android and older iPhone
+- [ ] Test on mid-range Android and older iPhone, not only flagship simulators
 - [ ] Offline first for core flows
-- [ ] Sync conflicts resolved visibly never sile
-- [ ] Respect platform patterns for navigation g
+- [ ] Sync conflicts resolved visibly, never silently
+- [ ] Respect platform patterns for navigation, gestures and permissions
 - [ ] Ask permission in context
 - [ ] Crash reporting and staged rollout from v1
 - [ ] Battery and data use measured
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 594 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 461 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for mobile basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After mobile-basics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: test on mid-range Android and older iPhone, not only flagship simulators skipped, output looks finished, mistakes surface late.
+After mobile-basics: battery and data use measured is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

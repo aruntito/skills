@@ -1,6 +1,6 @@
 ---
 name: email-honest
-description: "Do email marketing people open without spam tactics. Use when building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. Covers permission first; one email, one idea, subject line honest about the content; segment by behaviour; plain, readable design. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Do email marketing people open without spam tactics. Use when building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. Covers permission first; one email, one idea, subject line honest about the content; segment by behaviour; plain, readable design. For anyone doing email honest with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in email honest must leave evidence the next box
 
 Scenario: you are building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. A careful run:
 
-1. Permission first: clear opt-in, double where it matters, easy unsubscribe always.. Evidence noted before moving on.
-2. One email, one idea, subject line honest about the content.. Evidence noted before moving on.
-3. Segment by behaviour; relevance beats frequency every time.. Evidence noted before moving on.
-4. Plain, readable design; test on mobile, dark mode and images off.. Evidence noted before moving on.
-5. Watch bounces, complaints and unsubscribes as health metrics, not vanity opens.. Evidence noted before moving on.
-6. Never buy lists; they burn domain reputation permanently.. Evidence noted before moving on.
+1. Permission first: clear opt-in, double where it matters, easy unsubscribe always..
+2. One email, one idea, subject line honest about the content..
+3. Segment by behaviour; relevance beats frequency every time..
+4. Plain, readable design; test on mobile, dark mode and images off..
+5. Watch bounces, complaints and unsubscribes as health metrics, not vanity opens..
+6. Never buy lists; they burn domain reputation permanently..
 
 The output is the email-honest result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the email-honest result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Permission first
-- [ ] One email one idea subject line honest abo
-- [ ] Segment by behaviour
-- [ ] Plain readable design
-- [ ] Watch bounces complaints and unsubscribes
-- [ ] Never buy lists
+- [ ] Permission first: clear opt-in, double where it matters, easy unsubscribe always
+- [ ] One email, one idea, subject line honest about the content
+- [ ] Segment by behaviour; relevance beats frequency every time
+- [ ] Plain, readable design; test on mobile, dark mode and images off
+- [ ] Watch bounces, complaints and unsubscribes as health metrics, not vanity opens
+- [ ] Never buy lists; they burn domain reputation permanently
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 501 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 367 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for email honest: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After email-honest: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: permission first: clear opt-in, double where it matters, easy unsubscribe always skipped, output looks finished, mistakes surface late.
+After email-honest: never buy lists; they burn domain reputation permanently is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

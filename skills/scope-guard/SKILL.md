@@ -1,6 +1,6 @@
 ---
 name: scope-guard
-description: "Guard scope against silent growth that kills deadlines. Use when requests keep arriving mid-project, clients add just-one-more, or AI keeps expanding the task. Covers write scope in and out explicitly before work starts; every addition trades; park good ideas in a later list visibly, so saying not now is not; watch AI expansion too. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Guard scope against silent growth that kills deadlines. Use when requests keep arriving mid-project, clients add just-one-more, or AI keeps expanding the task. Covers write scope in and out explicitly before work starts; every addition trades; park good ideas in a later list visibly, so saying not now is not; watch AI expansion too. For anyone doing scope guard with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in scope guard must leave evidence the next box 
 
 Scenario: you are requests keep arriving mid-project, clients add just-one-more, or AI keeps expanding the task. A careful run:
 
-1. Write scope in and out explicitly before work starts; out list matters more.. Evidence noted before moving on.
-2. Every addition trades: something leaves, or date and budget move. In writing.. Evidence noted before moving on.
-3. Park good ideas in a later list visibly, so saying not now is not saying never.. Evidence noted before moving on.
-4. Watch AI expansion too: agents adding features nobody asked for is creep with speed.. Evidence noted before moving on.
-5. Re-confirm scope at milestones with the owner, not just the team.. Evidence noted before moving on.
-6. Charge or schedule change requests through the same door every time.. Evidence noted before moving on.
+1. Write scope in and out explicitly before work starts; out list matters more..
+2. Every addition trades: something leaves, or date and budget move. In writing..
+3. Park good ideas in a later list visibly, so saying not now is not saying never..
+4. Watch AI expansion too: agents adding features nobody asked for is creep with speed..
+5. Re-confirm scope at milestones with the owner, not just the team..
+6. Charge or schedule change requests through the same door every time..
 
 The output is the scope-guard result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the scope-guard result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Write scope in and out explicitly before w
-- [ ] Every addition trades
-- [ ] Park good ideas in a later list visibly so
-- [ ] Watch AI expansion too
-- [ ] Reconfirm scope at milestones with the own
-- [ ] Charge or schedule change requests through
+- [ ] Write scope in and out explicitly before work starts; out list matters more
+- [ ] Every addition trades: something leaves, or date and budget move. In writing
+- [ ] Park good ideas in a later list visibly, so saying not now is not saying never
+- [ ] Watch AI expansion too: agents adding features nobody asked for is creep with speed
+- [ ] Re-confirm scope at milestones with the owner, not just the team
+- [ ] Charge or schedule change requests through the same door every time
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 546 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 411 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for scope guard: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After scope-guard: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: write scope in and out explicitly before work starts; out list matters more skipped, output looks finished, mistakes surface late.
+After scope-guard: charge or schedule change requests through the same door every time is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

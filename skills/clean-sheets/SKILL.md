@@ -1,6 +1,6 @@
 ---
 name: clean-sheets
-description: "Build spreadsheets others can trust and maintain. Use when modelling finances, trackers, reports or inheriting a workbook nobody understands. Covers inputs, calculations and outputs separated and labelled; one formula pattern per column; no hidden hardcodes inside formulas; named ranges for key assumptions. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build spreadsheets others can trust and maintain. Use when modelling finances, trackers, reports or inheriting a workbook nobody understands. Covers inputs, calculations and outputs separated and labelled; one formula pattern per column; no hidden hardcodes inside formulas; named ranges for key assumptions. For anyone doing clean sheets with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,13 +63,13 @@ Read it top to bottom. Each box in clean sheets must leave evidence the next box
 
 Scenario: you are modelling finances, trackers, reports or inheriting a workbook nobody understands. A careful run:
 
-1. Inputs, calculations and outputs separated and labelled.. Evidence noted before moving on.
-2. One formula pattern per column.. Evidence noted before moving on.
-3. No hidden hardcodes inside formulas.. Evidence noted before moving on.
-4. Named ranges for key assumptions.. Evidence noted before moving on.
-5. Sources and dates noted.. Evidence noted before moving on.
-6. Checks row: totals reconcile, errors flagged visibly.. Evidence noted before moving on.
-7. Version and change log for shared models.. Evidence noted before moving on.
+1. Inputs, calculations and outputs separated and labelled..
+2. One formula pattern per column..
+3. No hidden hardcodes inside formulas..
+4. Named ranges for key assumptions..
+5. Sources and dates noted..
+6. Checks row: totals reconcile, errors flagged visibly..
+7. Version and change log for shared models..
 
 The output is the clean-sheets result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,12 +81,12 @@ The output is the clean-sheets result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Inputs calculations and outputs separated
+- [ ] Inputs, calculations and outputs separated and labelled
 - [ ] One formula pattern per column
 - [ ] No hidden hardcodes inside formulas
 - [ ] Named ranges for key assumptions
 - [ ] Sources and dates noted
-- [ ] Checks row
+- [ ] Checks row: totals reconcile, errors flagged visibly
 - [ ] Version and change log for shared models
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 520 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 386 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for clean sheets: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After clean-sheets: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: inputs, calculations and outputs separated and labelled skipped, output looks finished, mistakes surface late.
+After clean-sheets: version and change log for shared models is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

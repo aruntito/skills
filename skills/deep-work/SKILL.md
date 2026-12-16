@@ -1,6 +1,6 @@
 ---
 name: deep-work
-description: "Protect deep work in a distracted day. Use when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Covers one deep block daily, calendar-protected, phone elsewhere; define the session outcome before starting; park distractions on paper; batch messages and meetings outside the block. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Protect deep work in a distracted day. Use when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Covers one deep block daily, calendar-protected, phone elsewhere; define the session outcome before starting; park distractions on paper; batch messages and meetings outside the block. For anyone doing deep work with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,12 +63,12 @@ Read it top to bottom. Each box in deep work must leave evidence the next box ca
 
 Scenario: you are focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. A careful run:
 
-1. One deep block daily, calendar-protected, phone elsewhere.. Evidence noted before moving on.
-2. Define the session outcome before starting.. Evidence noted before moving on.
-3. Park distractions on paper.. Evidence noted before moving on.
-4. Batch messages and meetings outside the block.. Evidence noted before moving on.
-5. Shutdown ritual: capture open loops, plan tomorrow first task.. Evidence noted before moving on.
-6. Measure finished hard things, not hours seated.. Evidence noted before moving on.
+1. One deep block daily, calendar-protected, phone elsewhere..
+2. Define the session outcome before starting..
+3. Park distractions on paper..
+4. Batch messages and meetings outside the block..
+5. Shutdown ritual: capture open loops, plan tomorrow first task..
+6. Measure finished hard things, not hours seated..
 
 The output is the deep-work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,12 +81,12 @@ The output is the deep-work result plus its evidence trail: checked, changed, st
 
 ## Finish checklist
 
-- [ ] One deep block daily calendarprotected pho
+- [ ] One deep block daily, calendar-protected, phone elsewhere
 - [ ] Define the session outcome before starting
 - [ ] Park distractions on paper
-- [ ] Batch messages and meetings outside the bl
-- [ ] Shutdown ritual
-- [ ] Measure finished hard things not hours sea
+- [ ] Batch messages and meetings outside the block
+- [ ] Shutdown ritual: capture open loops, plan tomorrow first task
+- [ ] Measure finished hard things, not hours seated
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -101,7 +101,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 545 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 408 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for deep work: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -152,8 +152,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After deep-work: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: one deep block daily, calendar-protected, phone elsewhere skipped, output looks finished, mistakes surface late.
+After deep-work: measure finished hard things, not hours seated is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

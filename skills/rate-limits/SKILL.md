@@ -1,6 +1,6 @@
 ---
 name: rate-limits
-description: "Stop abuse, spam and brute force with rate limits and friction. Use when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. Covers limit by account, IP and action; slow down before blocking; cAPTCHA or proof-of-work only where abuse is proven; watch for distributed patterns. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Stop abuse, spam and brute force with rate limits and friction. Use when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. Covers limit by account, IP and action; slow down before blocking; cAPTCHA or proof-of-work only where abuse is proven; watch for distributed patterns. For anyone doing rate limits with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in rate limits must leave evidence the next box 
 
 Scenario: you are endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. A careful run:
 
-1. Limit by account, IP and action; login, OTP and password reset get the strictest budgets.. Evidence noted before moving on.
-2. Slow down before blocking: progressive delays beat hard bans for real users.. Evidence noted before moving on.
-3. CAPTCHA or proof-of-work only where abuse is proven; friction costs real users too.. Evidence noted before moving on.
-4. Watch for distributed patterns; per-IP limits alone miss botnets.. Evidence noted before moving on.
-5. Alert on limit hits; abuse spikes are signal, not noise.. Evidence noted before moving on.
-6. Make limits configurable; attacks change faster than deploys.. Evidence noted before moving on.
+1. Limit by account, IP and action; login, OTP and password reset get the strictest budgets..
+2. Slow down before blocking: progressive delays beat hard bans for real users..
+3. CAPTCHA or proof-of-work only where abuse is proven; friction costs real users too..
+4. Watch for distributed patterns; per-IP limits alone miss botnets..
+5. Alert on limit hits; abuse spikes are signal, not noise..
+6. Make limits configurable; attacks change faster than deploys..
 
 The output is the rate-limits result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the rate-limits result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Limit by account IP and action
-- [ ] Slow down before blocking
-- [ ] CAPTCHA or proofofwork only where abuse is
-- [ ] Watch for distributed patterns
-- [ ] Alert on limit hits
-- [ ] Make limits configurable
+- [ ] Limit by account, IP and action; login, OTP and password reset get the strictest budgets
+- [ ] Slow down before blocking: progressive delays beat hard bans for real users
+- [ ] CAPTCHA or proof-of-work only where abuse is proven; friction costs real users too
+- [ ] Watch for distributed patterns; per-IP limits alone miss botnets
+- [ ] Alert on limit hits; abuse spikes are signal, not noise
+- [ ] Make limits configurable; attacks change faster than deploys
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 513 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 378 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for rate limits: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After rate-limits: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: limit by account, IP and action; login, OTP and password reset get the strictest budgets skipped, output looks finished, mistakes surface late.
+After rate-limits: make limits configurable; attacks change faster than deploys is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

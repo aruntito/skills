@@ -1,6 +1,6 @@
 ---
 name: observability
-description: "Add logging, metrics and alerts so production tells you the truth. Use when launching, debugging blind, setting alerts, or after an incident nobody saw coming. Covers structured logs with request IDs; golden signals; alerts on user impact, not noise; dashboards answer. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Add logging, metrics and alerts so production tells you the truth. Use when launching, debugging blind, setting alerts, or after an incident nobody saw coming. Covers structured logs with request IDs; golden signals; alerts on user impact, not noise; dashboards answer. For anyone doing observability with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in observability must leave evidence the next bo
 
 Scenario: you are launching, debugging blind, setting alerts, or after an incident nobody saw coming. A careful run:
 
-1. Structured logs with request IDs; never log secrets or personal data.. Evidence noted before moving on.
-2. Golden signals: latency, traffic, errors, saturation, per key flow.. Evidence noted before moving on.
-3. Alerts on user impact, not noise; every alert has an owner and a runbook.. Evidence noted before moving on.
-4. Dashboards answer: is it broken, for whom, since when, what changed.. Evidence noted before moving on.
-5. Track deploys on graphs; most incidents start at a change.. Evidence noted before moving on.
-6. Review alerts monthly; delete the ones nobody acts on.. Evidence noted before moving on.
+1. Structured logs with request IDs; never log secrets or personal data..
+2. Golden signals: latency, traffic, errors, saturation, per key flow..
+3. Alerts on user impact, not noise; every alert has an owner and a runbook..
+4. Dashboards answer: is it broken, for whom, since when, what changed..
+5. Track deploys on graphs; most incidents start at a change..
+6. Review alerts monthly; delete the ones nobody acts on..
 
 The output is the observability result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the observability result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Structured logs with request IDs
-- [ ] Golden signals
-- [ ] Alerts on user impact not noise
-- [ ] Dashboards answer
-- [ ] Track deploys on graphs
-- [ ] Review alerts monthly
+- [ ] Structured logs with request IDs; never log secrets or personal data
+- [ ] Golden signals: latency, traffic, errors, saturation, per key flow
+- [ ] Alerts on user impact, not noise; every alert has an owner and a runbook
+- [ ] Dashboards answer: is it broken, for whom, since when, what changed
+- [ ] Track deploys on graphs; most incidents start at a change
+- [ ] Review alerts monthly; delete the ones nobody acts on
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 481 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 348 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for observability: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After observability: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: structured logs with request IDs; never log secrets or personal data skipped, output looks finished, mistakes surface late.
+After observability: review alerts monthly; delete the ones nobody acts on is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

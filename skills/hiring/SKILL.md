@@ -1,6 +1,6 @@
 ---
 name: hiring
-description: "Hire people with evidence instead of gut feel. Use when writing job posts, screening, interviewing candidates or building a small team. Covers role outcomes and must-have skills written before posting; work sample or paid trial over puzzle interviews; same core questions, scored independently before discussion; reference checks ask about weaknesses and context. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Hire people with evidence instead of gut feel. Use when writing job posts, screening, interviewing candidates or building a small team. Covers role outcomes and must-have skills written before posting; work sample or paid trial over puzzle interviews; same core questions, scored independently before discussion; reference checks ask about weaknesses and context. For anyone doing hiring with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -61,11 +61,11 @@ Read it top to bottom. Each box in hiring must leave evidence the next box can t
 
 Scenario: you are writing job posts, screening, interviewing candidates or building a small team. A careful run:
 
-1. Role outcomes and must-have skills written before posting.. Evidence noted before moving on.
-2. Work sample or paid trial over puzzle interviews.. Evidence noted before moving on.
-3. Same core questions, scored independently before discussion.. Evidence noted before moving on.
-4. Reference checks ask about weaknesses and context.. Evidence noted before moving on.
-5. Decide fast, communicate honestly, never ghost candidates.. Evidence noted before moving on.
+1. Role outcomes and must-have skills written before posting..
+2. Work sample or paid trial over puzzle interviews..
+3. Same core questions, scored independently before discussion..
+4. Reference checks ask about weaknesses and context..
+5. Decide fast, communicate honestly, never ghost candidates..
 
 The output is the hiring result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -77,11 +77,11 @@ The output is the hiring result plus its evidence trail: checked, changed, still
 
 ## Finish checklist
 
-- [ ] Role outcomes and musthave skills written
-- [ ] Work sample or paid trial over puzzle inte
-- [ ] Same core questions scored independently b
-- [ ] Reference checks ask about weaknesses and
-- [ ] Decide fast communicate honestly never gho
+- [ ] Role outcomes and must-have skills written before posting
+- [ ] Work sample or paid trial over puzzle interviews
+- [ ] Same core questions, scored independently before discussion
+- [ ] Reference checks ask about weaknesses and context
+- [ ] Decide fast, communicate honestly, never ghost candidates
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -96,7 +96,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 8. Description length: 575 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 435 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for hiring: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -147,8 +147,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After hiring: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: role outcomes and must-have skills written before posting skipped, output looks finished, mistakes surface late.
+After hiring: decide fast, communicate honestly, never ghost candidates is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

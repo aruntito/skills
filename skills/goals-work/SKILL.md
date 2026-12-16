@@ -1,6 +1,6 @@
 ---
 name: goals-work
-description: "Set goals and OKRs that change behaviour instead of decorating slides. Use when setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. Covers one objective, few key results, each measurable from a named source; key results are outcomes, not activities; baseline first; review weekly in fifteen minutes. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Set goals and OKRs that change behaviour instead of decorating slides. Use when setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. Covers one objective, few key results, each measurable from a named source; key results are outcomes, not activities; baseline first; review weekly in fifteen minutes. For anyone doing goals work with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in goals work must leave evidence the next box c
 
 Scenario: you are setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. A careful run:
 
-1. One objective, few key results, each measurable from a named source.. Evidence noted before moving on.
-2. Key results are outcomes, not activities; shipped features are not results.. Evidence noted before moving on.
-3. Baseline first; a target without a starting number is a slogan.. Evidence noted before moving on.
-4. Review weekly in fifteen minutes: progress, blockers, next action.. Evidence noted before moving on.
-5. Stretch goals separate from committed goals; never grade both the same.. Evidence noted before moving on.
-6. Kill or revise goals when evidence changes; say so plainly.. Evidence noted before moving on.
+1. One objective, few key results, each measurable from a named source..
+2. Key results are outcomes, not activities; shipped features are not results..
+3. Baseline first; a target without a starting number is a slogan..
+4. Review weekly in fifteen minutes: progress, blockers, next action..
+5. Stretch goals separate from committed goals; never grade both the same..
+6. Kill or revise goals when evidence changes; say so plainly..
 
 The output is the goals-work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the goals-work result plus its evidence trail: checked, changed, s
 
 ## Finish checklist
 
-- [ ] One objective few key results each measura
-- [ ] Key results are outcomes not activities
-- [ ] Baseline first
-- [ ] Review weekly in fifteen minutes
-- [ ] Stretch goals separate from committed goal
-- [ ] Kill or revise goals when evidence changes
+- [ ] One objective, few key results, each measurable from a named source
+- [ ] Key results are outcomes, not activities; shipped features are not results
+- [ ] Baseline first; a target without a starting number is a slogan
+- [ ] Review weekly in fifteen minutes: progress, blockers, next action
+- [ ] Stretch goals separate from committed goals; never grade both the same
+- [ ] Kill or revise goals when evidence changes; say so plainly
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 555 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 419 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for goals work: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After goals-work: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: one objective, few key results, each measurable from a named source skipped, output looks finished, mistakes surface late.
+After goals-work: kill or revise goals when evidence changes; say so plainly is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

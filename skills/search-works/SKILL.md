@@ -1,6 +1,6 @@
 ---
 name: search-works
-description: "Build search users trust. Use when adding product search, site search, filters or fixing zero-result and irrelevant-result problems. Covers index titles, synonyms and common misspellings from real queries; zero results page suggests alternatives, never dead-ends; filters reflect actual inventory; counts shown honestly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build search users trust. Use when adding product search, site search, filters or fixing zero-result and irrelevant-result problems. Covers index titles, synonyms and common misspellings from real queries; zero results page suggests alternatives, never dead-ends; filters reflect actual inventory; counts shown honestly. For anyone doing search works with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,12 +63,12 @@ Read it top to bottom. Each box in search works must leave evidence the next box
 
 Scenario: you are adding product search, site search, filters or fixing zero-result and irrelevant-result problems. A careful run:
 
-1. Index titles, synonyms and common misspellings from real queries.. Evidence noted before moving on.
-2. Zero results page suggests alternatives, never dead-ends.. Evidence noted before moving on.
-3. Filters reflect actual inventory.. Evidence noted before moving on.
-4. Counts shown honestly.. Evidence noted before moving on.
-5. Relevance tuned with logged queries weekly.. Evidence noted before moving on.
-6. Fast: results under a second, debounced, cached popular queries.. Evidence noted before moving on.
+1. Index titles, synonyms and common misspellings from real queries..
+2. Zero results page suggests alternatives, never dead-ends..
+3. Filters reflect actual inventory..
+4. Counts shown honestly..
+5. Relevance tuned with logged queries weekly..
+6. Fast: results under a second, debounced, cached popular queries..
 
 The output is the search-works result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,12 +81,12 @@ The output is the search-works result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Index titles synonyms and common misspelli
-- [ ] Zero results page suggests alternatives ne
+- [ ] Index titles, synonyms and common misspellings from real queries
+- [ ] Zero results page suggests alternatives, never dead-ends
 - [ ] Filters reflect actual inventory
 - [ ] Counts shown honestly
 - [ ] Relevance tuned with logged queries weekly
-- [ ] Fast
+- [ ] Fast: results under a second, debounced, cached popular queries
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -101,7 +101,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 532 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 398 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for search works: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -152,8 +152,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After search-works: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: index titles, synonyms and common misspellings from real queries skipped, output looks finished, mistakes surface late.
+After search-works: fast: results under a second, debounced, cached popular queries is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

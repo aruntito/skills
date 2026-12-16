@@ -1,6 +1,6 @@
 ---
 name: realtime
-description: "Build realtime features like chat, presence and live updates reliably. Use when adding websockets, live feeds, collaboration or notifications. Covers design for disconnects; server is source of truth; client optimism reconciles visibly; presence and typing are best-effort, never block core flows. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build realtime features like chat, presence and live updates reliably. Use when adding websockets, live feeds, collaboration or notifications. Covers design for disconnects; server is source of truth; client optimism reconciles visibly; presence and typing are best-effort, never block core flows. For anyone doing realtime with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,12 +63,12 @@ Read it top to bottom. Each box in realtime must leave evidence the next box can
 
 Scenario: you are adding websockets, live feeds, collaboration or notifications. A careful run:
 
-1. Design for disconnects: reconnect, resync, missed-message catch-up.. Evidence noted before moving on.
-2. Server is source of truth.. Evidence noted before moving on.
-3. Client optimism reconciles visibly.. Evidence noted before moving on.
-4. Presence and typing are best-effort, never block core flows.. Evidence noted before moving on.
-5. Rate limit and authorise every channel subscription.. Evidence noted before moving on.
-6. Load test connection counts before launch day.. Evidence noted before moving on.
+1. Design for disconnects: reconnect, resync, missed-message catch-up..
+2. Server is source of truth..
+3. Client optimism reconciles visibly..
+4. Presence and typing are best-effort, never block core flows..
+5. Rate limit and authorise every channel subscription..
+6. Load test connection counts before launch day..
 
 The output is the realtime result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,12 +81,12 @@ The output is the realtime result plus its evidence trail: checked, changed, sti
 
 ## Finish checklist
 
-- [ ] Design for disconnects
+- [ ] Design for disconnects: reconnect, resync, missed-message catch-up
 - [ ] Server is source of truth
 - [ ] Client optimism reconciles visibly
-- [ ] Presence and typing are besteffort never b
-- [ ] Rate limit and authorise every channel sub
-- [ ] Load test connection counts before launch
+- [ ] Presence and typing are best-effort, never block core flows
+- [ ] Rate limit and authorise every channel subscription
+- [ ] Load test connection counts before launch day
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -101,7 +101,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 509 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 371 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for realtime: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -152,8 +152,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After realtime: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: design for disconnects: reconnect, resync, missed-message catch-up skipped, output looks finished, mistakes surface late.
+After realtime: load test connection counts before launch day is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

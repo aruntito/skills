@@ -1,6 +1,6 @@
 ---
 name: plain-contracts
-description: "Understand and write plain-language agreements. Use when signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. Covers scope, deliverables, payment, timeline, ownership and exit; read every clause that survives termination; unlimited revisions, liability and IP transfer hide in boring; ambiguity favours whoever wrote it. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Understand and write plain-language agreements. Use when signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. Covers scope, deliverables, payment, timeline, ownership and exit; read every clause that survives termination; unlimited revisions, liability and IP transfer hide in boring; ambiguity favours whoever wrote it. For anyone doing plain contracts with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in plain contracts must leave evidence the next 
 
 Scenario: you are signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. A careful run:
 
-1. Scope, deliverables, payment, timeline, ownership and exit: the five that matter.. Evidence noted before moving on.
-2. Read every clause that survives termination; those outlive the relationship.. Evidence noted before moving on.
-3. Unlimited revisions, liability and IP transfer hide in boring paragraphs.. Evidence noted before moving on.
-4. Ambiguity favours whoever wrote it; clarify in writing before signing.. Evidence noted before moving on.
-5. Keep signed copies organised with dates and versions.. Evidence noted before moving on.
-6. High value or unusual terms get a real lawyer; this skill is not legal advice.. Evidence noted before moving on.
+1. Scope, deliverables, payment, timeline, ownership and exit: the five that matter..
+2. Read every clause that survives termination; those outlive the relationship..
+3. Unlimited revisions, liability and IP transfer hide in boring paragraphs..
+4. Ambiguity favours whoever wrote it; clarify in writing before signing..
+5. Keep signed copies organised with dates and versions..
+6. High value or unusual terms get a real lawyer; this skill is not legal advice..
 
 The output is the plain-contracts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the plain-contracts result plus its evidence trail: checked, chang
 
 ## Finish checklist
 
-- [ ] Scope deliverables payment timeline owners
-- [ ] Read every clause that survives terminatio
-- [ ] Unlimited revisions liability and IP trans
-- [ ] Ambiguity favours whoever wrote it
-- [ ] Keep signed copies organised with dates an
-- [ ] High value or unusual terms get a real law
+- [ ] Scope, deliverables, payment, timeline, ownership and exit: the five that matter
+- [ ] Read every clause that survives termination; those outlive the relationship
+- [ ] Unlimited revisions, liability and IP transfer hide in boring paragraphs
+- [ ] Ambiguity favours whoever wrote it; clarify in writing before signing
+- [ ] Keep signed copies organised with dates and versions
+- [ ] High value or unusual terms get a real lawyer; this skill is not legal advice
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 600 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 469 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for plain contracts: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After plain-contracts: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: scope, deliverables, payment, timeline, ownership and exit: the five that matter skipped, output looks finished, mistakes surface late.
+After plain-contracts: high value or unusual terms get a real lawyer; this skill is not legal advice is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

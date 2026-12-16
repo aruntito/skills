@@ -1,6 +1,6 @@
 ---
 name: debug-evidence
-description: "Debug software and systems with reproduction and evidence instead of guessing. Use when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. Covers Reproduce first.** Get the failure to happen on demand, smallest; One hypothesis, one change.** State what you believe is wrong and; Read the actual error.** Full message, stack, logs and the code; Check what changed.** Recent commits, deploys, config, data and. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Debug software and systems with reproduction and evidence instead of guessing. Use when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. Covers Reproduce first.** Get the failure to happen on demand, smallest; One hypothesis, one change.** State what you believe is wrong and; Read the actual error.** Full message, stack, logs and the code; Check what changed.** Recent commits, deploys, config, data and. For anyone doing debug evidence with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -67,13 +67,13 @@ Read it top to bottom. Each box in debug evidence must leave evidence the next b
 
 Scenario: you are something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. A careful run:
 
-1. **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching.. Evidence noted before moving on.
-2. **One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing.. Evidence noted before moving on.
-3. **Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause.. Evidence noted before moving on.
-4. **Check what changed.** Recent commits, deploys, config, data and dependencies. Most regressions have a birthday.. Evidence noted before moving on.
-5. **Fix at the cause, not the symptom.** If the fix is a workaround, label it as one and name the real cause still open.. Evidence noted before moving on.
-6. **Prove the fix.** Same reproduction now passes, related paths still work, and the test that would have caught it exists.. Evidence noted before moving on.
-7. **Report honestly.** Cause, fix, evidence, and what remains untested.. Evidence noted before moving on.
+1. **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching..
+2. **One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing..
+3. **Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause..
+4. **Check what changed.** Recent commits, deploys, config, data and dependencies. Most regressions have a birthday..
+5. **Fix at the cause, not the symptom.** If the fix is a workaround, label it as one and name the real cause still open..
+6. **Prove the fix.** Same reproduction now passes, related paths still work, and the test that would have caught it exists..
+7. **Report honestly.** Cause, fix, evidence, and what remains untested..
 
 The output is the debug-evidence result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -85,13 +85,13 @@ The output is the debug-evidence result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Reproduce first Get the failure to happen
-- [ ] One hypothesis one change State what you b
-- [ ] Read the actual error Full message stack l
-- [ ] Check what changed Recent commits deploys
-- [ ] Fix at the cause not the symptom If the fi
-- [ ] Prove the fix Same reproduction now passes
-- [ ] Report honestly Cause fix evidence and wha
+- [ ] **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching
+- [ ] **One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing
+- [ ] **Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause
+- [ ] **Check what changed.** Recent commits, deploys, config, data and dependencies. Most regressions have a birthday
+- [ ] **Fix at the cause, not the symptom.** If the fix is a workaround, label it as one and name the real cause still open
+- [ ] **Prove the fix.** Same reproduction now passes, related paths still work, and the test that would have caught it exists
+- [ ] **Report honestly.** Cause, fix, evidence, and what remains untested
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -106,7 +106,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 719 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 587 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for debug evidence: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -157,8 +157,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After debug-evidence: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching skipped, output looks finished, mistakes surface late.
+After debug-evidence: **Report honestly.** Cause, fix, evidence, and what remains untested is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

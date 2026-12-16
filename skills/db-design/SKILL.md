@@ -1,6 +1,6 @@
 ---
 name: db-design
-description: "Design database schemas that stay correct as data grows. Use when modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. Covers model entities and relations from real questions the app must answer; constraints in the database, not only app code; index for actual query patterns; migrations reversible, backfills batched, never lock big tables. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Design database schemas that stay correct as data grows. Use when modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. Covers model entities and relations from real questions the app must answer; constraints in the database, not only app code; index for actual query patterns; migrations reversible, backfills batched, never lock big tables. For anyone doing db design with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in db design must leave evidence the next box ca
 
 Scenario: you are modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. A careful run:
 
-1. Model entities and relations from real questions the app must answer.. Evidence noted before moving on.
-2. Constraints in the database, not only app code: unique, foreign keys, checks.. Evidence noted before moving on.
-3. Index for actual query patterns; measure before and after.. Evidence noted before moving on.
-4. Migrations reversible, backfills batched, never lock big tables blindly.. Evidence noted before moving on.
-5. Money and time in exact types; timezones stored in UTC, shown local.. Evidence noted before moving on.
-6. Soft delete only with a reason; deleted data still leaks and confuses.. Evidence noted before moving on.
+1. Model entities and relations from real questions the app must answer..
+2. Constraints in the database, not only app code: unique, foreign keys, checks..
+3. Index for actual query patterns; measure before and after..
+4. Migrations reversible, backfills batched, never lock big tables blindly..
+5. Money and time in exact types; timezones stored in UTC, shown local..
+6. Soft delete only with a reason; deleted data still leaks and confuses..
 
 The output is the db-design result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the db-design result plus its evidence trail: checked, changed, st
 
 ## Finish checklist
 
-- [ ] Model entities and relations from real que
-- [ ] Constraints in the database not only app c
-- [ ] Index for actual query patterns
-- [ ] Migrations reversible backfills batched ne
-- [ ] Money and time in exact types
-- [ ] Soft delete only with a reason
+- [ ] Model entities and relations from real questions the app must answer
+- [ ] Constraints in the database, not only app code: unique, foreign keys, checks
+- [ ] Index for actual query patterns; measure before and after
+- [ ] Migrations reversible, backfills batched, never lock big tables blindly
+- [ ] Money and time in exact types; timezones stored in UTC, shown local
+- [ ] Soft delete only with a reason; deleted data still leaks and confuses
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 587 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 450 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for db design: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After db-design: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: model entities and relations from real questions the app must answer skipped, output looks finished, mistakes surface late.
+After db-design: soft delete only with a reason; deleted data still leaks and confuses is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

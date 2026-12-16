@@ -1,6 +1,6 @@
 ---
 name: safe-migrations
-description: "Run database and data migrations without downtime or loss. Use when changing schemas, moving data, backfilling or migrating platforms. Covers backup and proven restore before touching production data; expand then contract; reversible steps with rollback tested on staging copy; locking and long transactions measured on realistic data volume. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Run database and data migrations without downtime or loss. Use when changing schemas, moving data, backfilling or migrating platforms. Covers backup and proven restore before touching production data; expand then contract; reversible steps with rollback tested on staging copy; locking and long transactions measured on realistic data volume. For anyone doing safe migrations with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in safe migrations must leave evidence the next 
 
 Scenario: you are changing schemas, moving data, backfilling or migrating platforms. A careful run:
 
-1. Backup and proven restore before touching production data.. Evidence noted before moving on.
-2. Expand then contract: add new, dual-write, backfill batched, then remove old.. Evidence noted before moving on.
-3. Reversible steps with rollback tested on staging copy.. Evidence noted before moving on.
-4. Locking and long transactions measured on realistic data volume.. Evidence noted before moving on.
-5. Verify counts and checksums after.. Evidence noted before moving on.
-6. Monitor errors through the window.. Evidence noted before moving on.
+1. Backup and proven restore before touching production data..
+2. Expand then contract: add new, dual-write, backfill batched, then remove old..
+3. Reversible steps with rollback tested on staging copy..
+4. Locking and long transactions measured on realistic data volume..
+5. Verify counts and checksums after..
+6. Monitor errors through the window..
 
 The output is the safe-migrations result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,10 +79,10 @@ The output is the safe-migrations result plus its evidence trail: checked, chang
 
 ## Finish checklist
 
-- [ ] Backup and proven restore before touching
-- [ ] Expand then contract
-- [ ] Reversible steps with rollback tested on s
-- [ ] Locking and long transactions measured on
+- [ ] Backup and proven restore before touching production data
+- [ ] Expand then contract: add new, dual-write, backfill batched, then remove old
+- [ ] Reversible steps with rollback tested on staging copy
+- [ ] Locking and long transactions measured on realistic data volume
 - [ ] Verify counts and checksums after
 - [ ] Monitor errors through the window
 - [ ] Result verified against the original request, not against effort spent
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 554 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 423 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for safe migrations: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After safe-migrations: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: backup and proven restore before touching production data skipped, output looks finished, mistakes surface late.
+After safe-migrations: monitor errors through the window is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

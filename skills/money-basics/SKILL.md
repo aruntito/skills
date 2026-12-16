@@ -1,6 +1,6 @@
 ---
 name: money-basics
-description: "Manage personal money with simple systems. Use when budgeting, saving, debt, investing basics or separating founder and personal finances. Covers know monthly burn and runway like a business; emergency fund before risky investing; high-interest debt cleared before chasing returns; automate savings on income day. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Manage personal money with simple systems. Use when budgeting, saving, debt, investing basics or separating founder and personal finances. Covers know monthly burn and runway like a business; emergency fund before risky investing; high-interest debt cleared before chasing returns; automate savings on income day. For anyone doing money basics with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in money basics must leave evidence the next box
 
 Scenario: you are budgeting, saving, debt, investing basics or separating founder and personal finances. A careful run:
 
-1. Know monthly burn and runway like a business.. Evidence noted before moving on.
-2. Emergency fund before risky investing.. Evidence noted before moving on.
-3. High-interest debt cleared before chasing returns.. Evidence noted before moving on.
-4. Automate savings on income day.. Evidence noted before moving on.
-5. Separate accounts by purpose.. Evidence noted before moving on.
-6. Review quarterly.. Evidence noted before moving on.
-7. Avoid products you cannot explain simply.. Evidence noted before moving on.
+1. Know monthly burn and runway like a business..
+2. Emergency fund before risky investing..
+3. High-interest debt cleared before chasing returns..
+4. Automate savings on income day..
+5. Separate accounts by purpose..
+6. Review quarterly..
+7. Avoid products you cannot explain simply..
 
 The output is the money-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -83,9 +83,9 @@ The output is the money-basics result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Know monthly burn and runway like a busine
+- [ ] Know monthly burn and runway like a business
 - [ ] Emergency fund before risky investing
-- [ ] Highinterest debt cleared before chasing r
+- [ ] High-interest debt cleared before chasing returns
 - [ ] Automate savings on income day
 - [ ] Separate accounts by purpose
 - [ ] Review quarterly
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 525 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 391 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for money basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After money-basics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: know monthly burn and runway like a business skipped, output looks finished, mistakes surface late.
+After money-basics: avoid products you cannot explain simply is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: focus-one
-description: "Choose and protect one priority when everything feels urgent. Use when overloaded, context-switching, running many projects, or when progress is spread thin everywhere. Covers list everything, then rank by consequence of delay, not loudness; one main thing per day and per week; say no or later explicitly; protect a daily block for the main thing before messages and meetings. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Choose and protect one priority when everything feels urgent. Use when overloaded, context-switching, running many projects, or when progress is spread thin everywhere. Covers list everything, then rank by consequence of delay, not loudness; one main thing per day and per week; say no or later explicitly; protect a daily block for the main thing before messages and meetings. For anyone doing focus one with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in focus one must leave evidence the next box ca
 
 Scenario: you are overloaded, context-switching, running many projects, or when progress is spread thin everywhere. A careful run:
 
-1. List everything, then rank by consequence of delay, not loudness.. Evidence noted before moving on.
-2. One main thing per day and per week; the rest is maintenance or waiting.. Evidence noted before moving on.
-3. Say no or later explicitly; silent yeses become broken promises.. Evidence noted before moving on.
-4. Protect a daily block for the main thing before messages and meetings.. Evidence noted before moving on.
-5. Review weekly: what moved, what stalled, what gets killed.. Evidence noted before moving on.
-6. Killing a project cleanly beats starving five slowly.. Evidence noted before moving on.
+1. List everything, then rank by consequence of delay, not loudness..
+2. One main thing per day and per week; the rest is maintenance or waiting..
+3. Say no or later explicitly; silent yeses become broken promises..
+4. Protect a daily block for the main thing before messages and meetings..
+5. Review weekly: what moved, what stalled, what gets killed..
+6. Killing a project cleanly beats starving five slowly..
 
 The output is the focus-one result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the focus-one result plus its evidence trail: checked, changed, st
 
 ## Finish checklist
 
-- [ ] List everything then rank by consequence o
-- [ ] One main thing per day and per week
-- [ ] Say no or later explicitly
-- [ ] Protect a daily block for the main thing b
-- [ ] Review weekly
-- [ ] Killing a project cleanly beats starving f
+- [ ] List everything, then rank by consequence of delay, not loudness
+- [ ] One main thing per day and per week; the rest is maintenance or waiting
+- [ ] Say no or later explicitly; silent yeses become broken promises
+- [ ] Protect a daily block for the main thing before messages and meetings
+- [ ] Review weekly: what moved, what stalled, what gets killed
+- [ ] Killing a project cleanly beats starving five slowly
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 589 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 452 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for focus one: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After focus-one: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: list everything, then rank by consequence of delay, not loudness skipped, output looks finished, mistakes surface late.
+After focus-one: killing a project cleanly beats starving five slowly is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

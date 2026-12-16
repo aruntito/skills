@@ -1,6 +1,6 @@
 ---
 name: metrics-matter
-description: "Choose and read business and product metrics without vanity numbers. Use when building dashboards, reporting growth, setting goals or deciding from data. Covers every metric answers a decision; pair growth with quality; rates over raw counts, cohorts over totals, trends over single days; define each metric in writing. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Choose and read business and product metrics without vanity numbers. Use when building dashboards, reporting growth, setting goals or deciding from data. Covers every metric answers a decision; pair growth with quality; rates over raw counts, cohorts over totals, trends over single days; define each metric in writing. For anyone doing metrics matter with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in metrics matter must leave evidence the next b
 
 Scenario: you are building dashboards, reporting growth, setting goals or deciding from data. A careful run:
 
-1. Every metric answers a decision: if it moves, what do we do differently?. Evidence noted before moving on.
-2. Pair growth with quality: signups with activation, revenue with refunds, traffic with conversion.. Evidence noted before moving on.
-3. Rates over raw counts, cohorts over totals, trends over single days.. Evidence noted before moving on.
-4. Define each metric in writing; same name, same formula, everywhere.. Evidence noted before moving on.
-5. Segment before concluding; averages hide the group that is failing.. Evidence noted before moving on.
-6. Report the bad number in the same size as the good one.. Evidence noted before moving on.
+1. Every metric answers a decision: if it moves, what do we do differently?.
+2. Pair growth with quality: signups with activation, revenue with refunds, traffic with conversion..
+3. Rates over raw counts, cohorts over totals, trends over single days..
+4. Define each metric in writing; same name, same formula, everywhere..
+5. Segment before concluding; averages hide the group that is failing..
+6. Report the bad number in the same size as the good one..
 
 The output is the metrics-matter result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the metrics-matter result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Every metric answers a decision
-- [ ] Pair growth with quality
-- [ ] Rates over raw counts cohorts over totals
-- [ ] Define each metric in writing
-- [ ] Segment before concluding
-- [ ] Report the bad number in the same size as
+- [ ] Every metric answers a decision: if it moves, what do we do differently?
+- [ ] Pair growth with quality: signups with activation, revenue with refunds, traffic with conversion
+- [ ] Rates over raw counts, cohorts over totals, trends over single days
+- [ ] Define each metric in writing; same name, same formula, everywhere
+- [ ] Segment before concluding; averages hide the group that is failing
+- [ ] Report the bad number in the same size as the good one
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 531 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 399 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for metrics matter: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After metrics-matter: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: every metric answers a decision: if it moves, what do we do differently? skipped, output looks finished, mistakes surface late.
+After metrics-matter: report the bad number in the same size as the good one is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

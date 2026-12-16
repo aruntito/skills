@@ -1,6 +1,6 @@
 ---
 name: learn-building
-description: "Learn skills by building real things instead of consuming courses. Use when starting a new field, planning study, or stuck in tutorial loops without output. Covers pick one small real project that needs the skill; ship ugly v1 fast; timebox tutorials; keep a mistakes log. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Learn skills by building real things instead of consuming courses. Use when starting a new field, planning study, or stuck in tutorial loops without output. Covers pick one small real project that needs the skill; ship ugly v1 fast; timebox tutorials; keep a mistakes log. For anyone doing learn building with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in learn building must leave evidence the next b
 
 Scenario: you are starting a new field, planning study, or stuck in tutorial loops without output. A careful run:
 
-1. Pick one small real project that needs the skill; learn only what it demands, in sequence.. Evidence noted before moving on.
-2. Ship ugly v1 fast; feedback from a working thing beats perfect notes.. Evidence noted before moving on.
-3. Timebox tutorials: build at least as long as you watch.. Evidence noted before moving on.
-4. Keep a mistakes log; each error becomes a checklist item, then a skill.. Evidence noted before moving on.
-5. Teach or publish what you built; explaining exposes the gaps.. Evidence noted before moving on.
-6. Raise difficulty one variable at a time so failures stay diagnosable.. Evidence noted before moving on.
+1. Pick one small real project that needs the skill; learn only what it demands, in sequence..
+2. Ship ugly v1 fast; feedback from a working thing beats perfect notes..
+3. Timebox tutorials: build at least as long as you watch..
+4. Keep a mistakes log; each error becomes a checklist item, then a skill..
+5. Teach or publish what you built; explaining exposes the gaps..
+6. Raise difficulty one variable at a time so failures stay diagnosable..
 
 The output is the learn-building result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the learn-building result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Pick one small real project that needs the
-- [ ] Ship ugly v1 fast
-- [ ] Timebox tutorials
-- [ ] Keep a mistakes log
-- [ ] Teach or publish what you built
-- [ ] Raise difficulty one variable at a time so
+- [ ] Pick one small real project that needs the skill; learn only what it demands, in sequence
+- [ ] Ship ugly v1 fast; feedback from a working thing beats perfect notes
+- [ ] Timebox tutorials: build at least as long as you watch
+- [ ] Keep a mistakes log; each error becomes a checklist item, then a skill
+- [ ] Teach or publish what you built; explaining exposes the gaps
+- [ ] Raise difficulty one variable at a time so failures stay diagnosable
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 484 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 352 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for learn building: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After learn-building: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: pick one small real project that needs the skill; learn only what it demands, in sequence skipped, output looks finished, mistakes surface late.
+After learn-building: raise difficulty one variable at a time so failures stay diagnosable is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: deps-audit
-description: "Audit dependencies and supply chain risk before they audit you. Use when adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. Covers prefer fewer, maintained dependencies; pin versions with a lockfile; run vulnerability scanning in CI; check new packages. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Audit dependencies and supply chain risk before they audit you. Use when adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. Covers prefer fewer, maintained dependencies; pin versions with a lockfile; run vulnerability scanning in CI; check new packages. For anyone doing deps audit with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in deps audit must leave evidence the next box c
 
 Scenario: you are adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. A careful run:
 
-1. Prefer fewer, maintained dependencies; every package is attack surface and maintenance.. Evidence noted before moving on.
-2. Pin versions with a lockfile; review updates like code, changelogs first.. Evidence noted before moving on.
-3. Run vulnerability scanning in CI; fix criticals on a clock, not someday.. Evidence noted before moving on.
-4. Check new packages: maintainer, downloads, last release, install scripts, licence.. Evidence noted before moving on.
-5. Remove unused dependencies; dead packages still carry live CVEs.. Evidence noted before moving on.
-6. Know your transitive tree; the riskiest code is the code you never chose directly.. Evidence noted before moving on.
+1. Prefer fewer, maintained dependencies; every package is attack surface and maintenance..
+2. Pin versions with a lockfile; review updates like code, changelogs first..
+3. Run vulnerability scanning in CI; fix criticals on a clock, not someday..
+4. Check new packages: maintainer, downloads, last release, install scripts, licence..
+5. Remove unused dependencies; dead packages still carry live CVEs..
+6. Know your transitive tree; the riskiest code is the code you never chose directly..
 
 The output is the deps-audit result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the deps-audit result plus its evidence trail: checked, changed, s
 
 ## Finish checklist
 
-- [ ] Prefer fewer maintained dependencies
-- [ ] Pin versions with a lockfile
-- [ ] Run vulnerability scanning in CI
-- [ ] Check new packages
-- [ ] Remove unused dependencies
-- [ ] Know your transitive tree
+- [ ] Prefer fewer, maintained dependencies; every package is attack surface and maintenance
+- [ ] Pin versions with a lockfile; review updates like code, changelogs first
+- [ ] Run vulnerability scanning in CI; fix criticals on a clock, not someday
+- [ ] Check new packages: maintainer, downloads, last release, install scripts, licence
+- [ ] Remove unused dependencies; dead packages still carry live CVEs
+- [ ] Know your transitive tree; the riskiest code is the code you never chose directly
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 509 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 373 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for deps audit: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After deps-audit: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: prefer fewer, maintained dependencies; every package is attack surface and maintenance skipped, output looks finished, mistakes surface late.
+After deps-audit: know your transitive tree; the riskiest code is the code you never chose directly is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

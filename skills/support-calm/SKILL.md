@@ -1,6 +1,6 @@
 ---
 name: support-calm
-description: "Handle customer support that calms people and fixes root causes. Use when replying to angry customers, refunds, outages, complaints or repeated tickets. Covers answer the actual problem first, in plain words, with what happens; own the mistake without blaming the customer, the system or a; give the remedy in the first reply where policy allows; never promise a fix time you do not control. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Handle customer support that calms people and fixes root causes. Use when replying to angry customers, refunds, outages, complaints or repeated tickets. Covers answer the actual problem first, in plain words, with what happens; own the mistake without blaming the customer, the system or a; give the remedy in the first reply where policy allows; never promise a fix time you do not control. For anyone doing support calm with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in support calm must leave evidence the next box
 
 Scenario: you are replying to angry customers, refunds, outages, complaints or repeated tickets. A careful run:
 
-1. Answer the actual problem first, in plain words, with what happens next and when.. Evidence noted before moving on.
-2. Own the mistake without blaming the customer, the system or a colleague.. Evidence noted before moving on.
-3. Give the remedy in the first reply where policy allows: refund, fix, workaround.. Evidence noted before moving on.
-4. Never promise a fix time you do not control; promise an update time you do.. Evidence noted before moving on.
-5. Tag repeat tickets by root cause and feed them to product weekly.. Evidence noted before moving on.
-6. Close the loop after resolution; check the fix worked for them.. Evidence noted before moving on.
+1. Answer the actual problem first, in plain words, with what happens next and when..
+2. Own the mistake without blaming the customer, the system or a colleague..
+3. Give the remedy in the first reply where policy allows: refund, fix, workaround..
+4. Never promise a fix time you do not control; promise an update time you do..
+5. Tag repeat tickets by root cause and feed them to product weekly..
+6. Close the loop after resolution; check the fix worked for them..
 
 The output is the support-calm result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the support-calm result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Answer the actual problem first in plain w
-- [ ] Own the mistake without blaming the custom
-- [ ] Give the remedy in the first reply where p
-- [ ] Never promise a fix time you do not contro
-- [ ] Tag repeat tickets by root cause and feed
-- [ ] Close the loop after resolution
+- [ ] Answer the actual problem first, in plain words, with what happens next and when
+- [ ] Own the mistake without blaming the customer, the system or a colleague
+- [ ] Give the remedy in the first reply where policy allows: refund, fix, workaround
+- [ ] Never promise a fix time you do not control; promise an update time you do
+- [ ] Tag repeat tickets by root cause and feed them to product weekly
+- [ ] Close the loop after resolution; check the fix worked for them
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 603 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 469 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for support calm: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After support-calm: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: answer the actual problem first, in plain words, with what happens next and when skipped, output looks finished, mistakes surface late.
+After support-calm: close the loop after resolution; check the fix worked for them is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: meetings-end
-description: "Run meetings that end with decisions and owners. Use when meetings multiply, decisions stall, or updates could have been messages. Covers purpose and decision needed in the invite, or cancel it; pre-read instead of presenting; one owner per action with a date, read back before ending; default 25 or 50 minutes. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Run meetings that end with decisions and owners. Use when meetings multiply, decisions stall, or updates could have been messages. Covers purpose and decision needed in the invite, or cancel it; pre-read instead of presenting; one owner per action with a date, read back before ending; default 25 or 50 minutes. For anyone doing meetings end with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in meetings end must leave evidence the next box
 
 Scenario: you are meetings multiply, decisions stall, or updates could have been messages. A careful run:
 
-1. Purpose and decision needed in the invite, or cancel it.. Evidence noted before moving on.
-2. Pre-read instead of presenting; meeting time is for disagreement and decisions.. Evidence noted before moving on.
-3. One owner per action with a date, read back before ending.. Evidence noted before moving on.
-4. Default 25 or 50 minutes; Parkinson fills whatever you book.. Evidence noted before moving on.
-5. Notes shared same day: decisions, owners, deadlines, open questions.. Evidence noted before moving on.
-6. Recurring meetings re-justify themselves monthly or die.. Evidence noted before moving on.
+1. Purpose and decision needed in the invite, or cancel it..
+2. Pre-read instead of presenting; meeting time is for disagreement and decisions..
+3. One owner per action with a date, read back before ending..
+4. Default 25 or 50 minutes; Parkinson fills whatever you book..
+5. Notes shared same day: decisions, owners, deadlines, open questions..
+6. Recurring meetings re-justify themselves monthly or die..
 
 The output is the meetings-end result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the meetings-end result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Purpose and decision needed in the invite
-- [ ] Preread instead of presenting
-- [ ] One owner per action with a date read back
-- [ ] Default 25 or 50 minutes
-- [ ] Notes shared same day
-- [ ] Recurring meetings rejustify themselves mo
+- [ ] Purpose and decision needed in the invite, or cancel it
+- [ ] Pre-read instead of presenting; meeting time is for disagreement and decisions
+- [ ] One owner per action with a date, read back before ending
+- [ ] Default 25 or 50 minutes; Parkinson fills whatever you book
+- [ ] Notes shared same day: decisions, owners, deadlines, open questions
+- [ ] Recurring meetings re-justify themselves monthly or die
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 523 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 389 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for meetings end: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After meetings-end: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: purpose and decision needed in the invite, or cancel it skipped, output looks finished, mistakes surface late.
+After meetings-end: recurring meetings re-justify themselves monthly or die is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

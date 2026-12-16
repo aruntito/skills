@@ -1,6 +1,6 @@
 ---
 name: handover-clean
-description: "Hand work to another AI, agent or person without losing decisions, context or state. Use when switching tools or models, delegating to a coding agent, writing a handover or briefing document, or when a new session keeps re-asking settled questions. Covers Decisions; State with evidence; Failed attempts; Constraints and guardrails. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Hand work to another AI, agent or person without losing decisions, context or state. Use when switching tools or models, delegating to a coding agent, writing a handover or briefing document, or when a new session keeps re-asking settled questions. Covers Decisions; State with evidence; Failed attempts; Constraints and guardrails. For anyone doing handover clean with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -68,13 +68,13 @@ Read it top to bottom. Each box in handover clean must leave evidence the next b
 
 Scenario: you are switching tools or models, delegating to a coding agent, writing a handover or briefing document, or when a new session keeps re-asking settled questions. A careful run:
 
-1. **Decisions:** each settled decision in one line, with who made it and when. Mark proposals and assumptions separately; never upgrade them to decisions.. Evidence noted before moving on.
-2. **State with evidence:** done and verified (with proof: link, commit, screenshot, confirmation), done but unverified, in progress, blocked and on whom.. Evidence noted before moving on.
-3. **Failed attempts:** what was tried, what happened, and what not to retry blindly.. Evidence noted before moving on.
-4. **Constraints and guardrails:** approval gates, budgets, stop conditions, things that must not change.. Evidence noted before moving on.
-5. **Source material:** the user's own words and files outrank any AI summary of them. Link originals, do not paraphrase facts that matter.. Evidence noted before moving on.
-6. **Next action:** the single next step, its owner, and what approval it needs.. Evidence noted before moving on.
-7. **Secrets stay out:** name where a credential lives, never its value.. Evidence noted before moving on.
+1. **Decisions:** each settled decision in one line, with who made it and when. Mark proposals and assumptions separately; never upgrade them to decisions..
+2. **State with evidence:** done and verified (with proof: link, commit, screenshot, confirmation), done but unverified, in progress, blocked and on whom..
+3. **Failed attempts:** what was tried, what happened, and what not to retry blindly..
+4. **Constraints and guardrails:** approval gates, budgets, stop conditions, things that must not change..
+5. **Source material:** the user's own words and files outrank any AI summary of them. Link originals, do not paraphrase facts that matter..
+6. **Next action:** the single next step, its owner, and what approval it needs..
+7. **Secrets stay out:** name where a credential lives, never its value..
 
 The output is the handover-clean result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -87,13 +87,13 @@ The output is the handover-clean result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Decisions
-- [ ] State with evidence
-- [ ] Failed attempts
-- [ ] Constraints and guardrails
-- [ ] Source material
-- [ ] Next action
-- [ ] Secrets stay out
+- [ ] **Decisions:** each settled decision in one line, with who made it and when. Mark proposals and assumptions separately; never upgrade them to decisions
+- [ ] **State with evidence:** done and verified (with proof: link, commit, screenshot, confirmation), done but unverified, in progress, blocked and on whom
+- [ ] **Failed attempts:** what was tried, what happened, and what not to retry blindly
+- [ ] **Constraints and guardrails:** approval gates, budgets, stop conditions, things that must not change
+- [ ] **Source material:** the user's own words and files outrank any AI summary of them. Link originals, do not paraphrase facts that matter
+- [ ] **Next action:** the single next step, its owner, and what approval it needs
+- [ ] **Secrets stay out:** name where a credential lives, never its value
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -108,7 +108,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 544 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 412 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for handover clean: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -159,8 +159,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After handover-clean: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Decisions:** each settled decision in one line, with who made it and when. Mark proposals and assumptions separately; never upgrade them to decisions skipped, output looks finished, mistakes surface late.
+After handover-clean: **Secrets stay out:** name where a credential lives, never its value is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: a11y-default
-description: "Build accessible interfaces from the start. Use when creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. Covers Semantic HTML first; every input has a visible label; contrast passes WCAG AA; Full keyboard path. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build accessible interfaces from the start. Use when creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. Covers Semantic HTML first; every input has a visible label; contrast passes WCAG AA; Full keyboard path. For anyone doing a11y default with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in a11y default must leave evidence the next box
 
 Scenario: you are creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. A careful run:
 
-1. **Semantic HTML first:** buttons are buttons, links are links, headings in order.. Evidence noted before moving on.
-2. Every input has a visible label; errors are text, not colour alone.. Evidence noted before moving on.
-3. Contrast passes WCAG AA; focus is visible and order makes sense.. Evidence noted before moving on.
-4. **Full keyboard path:** everything reachable, operable and escapable without a mouse.. Evidence noted before moving on.
-5. Alt text describes purpose; decorative images are marked decorative.. Evidence noted before moving on.
-6. Touch targets at least 44px; text survives 200 percent zoom.. Evidence noted before moving on.
+1. **Semantic HTML first:** buttons are buttons, links are links, headings in order..
+2. Every input has a visible label; errors are text, not colour alone..
+3. Contrast passes WCAG AA; focus is visible and order makes sense..
+4. **Full keyboard path:** everything reachable, operable and escapable without a mouse..
+5. Alt text describes purpose; decorative images are marked decorative..
+6. Touch targets at least 44px; text survives 200 percent zoom..
 
 The output is the a11y-default result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the a11y-default result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Semantic HTML first
-- [ ] Every input has a visible label
-- [ ] Contrast passes WCAG AA
-- [ ] Full keyboard path
-- [ ] Alt text describes purpose
-- [ ] Touch targets at least 44px
+- [ ] **Semantic HTML first:** buttons are buttons, links are links, headings in order
+- [ ] Every input has a visible label; errors are text, not colour alone
+- [ ] Contrast passes WCAG AA; focus is visible and order makes sense
+- [ ] **Full keyboard path:** everything reachable, operable and escapable without a mouse
+- [ ] Alt text describes purpose; decorative images are marked decorative
+- [ ] Touch targets at least 44px; text survives 200 percent zoom
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 481 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 347 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for a11y default: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After a11y-default: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Semantic HTML first:** buttons are buttons, links are links, headings in order skipped, output looks finished, mistakes surface late.
+After a11y-default: touch targets at least 44px; text survives 200 percent zoom is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

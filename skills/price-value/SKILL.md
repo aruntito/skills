@@ -1,6 +1,6 @@
 ---
 name: price-value
-description: "Price products and services on value and costs, not fear. Use when setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. Covers know your floor; price the outcome the buyer gets, anchored against their alternative,; package by value tiers; discounts trade for something. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Price products and services on value and costs, not fear. Use when setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. Covers know your floor; price the outcome the buyer gets, anchored against their alternative,; package by value tiers; discounts trade for something. For anyone doing price value with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in price value must leave evidence the next box 
 
 Scenario: you are setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. A careful run:
 
-1. Know your floor: full cost per customer including support, fees and your time.. Evidence noted before moving on.
-2. Price the outcome the buyer gets, anchored against their alternative, not your hours.. Evidence noted before moving on.
-3. Package by value tiers; make the middle tier the obvious choice.. Evidence noted before moving on.
-4. Discounts trade for something: commitment, volume, prepay. Never free.. Evidence noted before moving on.
-5. Raise prices for new customers first; measure churn before rolling wider.. Evidence noted before moving on.
-6. Say the price plainly with what is included. Hidden pricing reads as fear.. Evidence noted before moving on.
+1. Know your floor: full cost per customer including support, fees and your time..
+2. Price the outcome the buyer gets, anchored against their alternative, not your hours..
+3. Package by value tiers; make the middle tier the obvious choice..
+4. Discounts trade for something: commitment, volume, prepay. Never free..
+5. Raise prices for new customers first; measure churn before rolling wider..
+6. Say the price plainly with what is included. Hidden pricing reads as fear..
 
 The output is the price-value result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the price-value result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Know your floor
-- [ ] Price the outcome the buyer gets anchored
-- [ ] Package by value tiers
-- [ ] Discounts trade for something
-- [ ] Raise prices for new customers first
-- [ ] Say the price plainly with what is include
+- [ ] Know your floor: full cost per customer including support, fees and your time
+- [ ] Price the outcome the buyer gets, anchored against their alternative, not your hours
+- [ ] Package by value tiers; make the middle tier the obvious choice
+- [ ] Discounts trade for something: commitment, volume, prepay. Never free
+- [ ] Raise prices for new customers first; measure churn before rolling wider
+- [ ] Say the price plainly with what is included. Hidden pricing reads as fear
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 545 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 410 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for price value: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After price-value: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: know your floor: full cost per customer including support, fees and your time skipped, output looks finished, mistakes surface late.
+After price-value: say the price plainly with what is included. Hidden pricing reads as fear is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

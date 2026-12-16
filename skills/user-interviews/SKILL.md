@@ -1,6 +1,6 @@
 ---
 name: user-interviews
-description: "Interview users to learn truth instead of collecting compliments. Use when validating ideas, researching problems, or when feedback is polite and useless. Covers ask about specific recent behaviour; never pitch during research; follow pain and money; five honest interviews beat fifty survey maybes for direction. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Interview users to learn truth instead of collecting compliments. Use when validating ideas, researching problems, or when feedback is polite and useless. Covers ask about specific recent behaviour; never pitch during research; follow pain and money; five honest interviews beat fifty survey maybes for direction. For anyone doing user interviews with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in user interviews must leave evidence the next 
 
 Scenario: you are validating ideas, researching problems, or when feedback is polite and useless. A careful run:
 
-1. Ask about specific recent behaviour: last time, what happened, what it cost.. Evidence noted before moving on.
-2. Never pitch during research; compliments are data-free.. Evidence noted before moving on.
-3. Follow pain and money: what have they tried, paid for, hacked together.. Evidence noted before moving on.
-4. Five honest interviews beat fifty survey maybes for direction.. Evidence noted before moving on.
-5. Record with permission, quote exactly, separate observation from interpretation.. Evidence noted before moving on.
-6. End with who else suffers this; referrals beat cold outreach.. Evidence noted before moving on.
+1. Ask about specific recent behaviour: last time, what happened, what it cost..
+2. Never pitch during research; compliments are data-free..
+3. Follow pain and money: what have they tried, paid for, hacked together..
+4. Five honest interviews beat fifty survey maybes for direction..
+5. Record with permission, quote exactly, separate observation from interpretation..
+6. End with who else suffers this; referrals beat cold outreach..
 
 The output is the user-interviews result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the user-interviews result plus its evidence trail: checked, chang
 
 ## Finish checklist
 
-- [ ] Ask about specific recent behaviour
-- [ ] Never pitch during research
-- [ ] Follow pain and money
-- [ ] Five honest interviews beat fifty survey m
-- [ ] Record with permission quote exactly separ
-- [ ] End with who else suffers this
+- [ ] Ask about specific recent behaviour: last time, what happened, what it cost
+- [ ] Never pitch during research; compliments are data-free
+- [ ] Follow pain and money: what have they tried, paid for, hacked together
+- [ ] Five honest interviews beat fifty survey maybes for direction
+- [ ] Record with permission, quote exactly, separate observation from interpretation
+- [ ] End with who else suffers this; referrals beat cold outreach
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 525 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 394 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for user interviews: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After user-interviews: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: ask about specific recent behaviour: last time, what happened, what it cost skipped, output looks finished, mistakes surface late.
+After user-interviews: end with who else suffers this; referrals beat cold outreach is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

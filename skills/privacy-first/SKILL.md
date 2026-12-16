@@ -1,6 +1,6 @@
 ---
 name: privacy-first
-description: "Build privacy into products instead of bolting on a policy. Use when collecting user data, adding analytics or tracking, sharing data with vendors, or writing privacy terms. Covers collect the minimum for a named purpose; consent is specific and revocable; know every vendor that touches data and what they do with it; users can export and delete their data without begging support. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build privacy into products instead of bolting on a policy. Use when collecting user data, adding analytics or tracking, sharing data with vendors, or writing privacy terms. Covers collect the minimum for a named purpose; consent is specific and revocable; know every vendor that touches data and what they do with it; users can export and delete their data without begging support. For anyone doing privacy first with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in privacy first must leave evidence the next bo
 
 Scenario: you are collecting user data, adding analytics or tracking, sharing data with vendors, or writing privacy terms. A careful run:
 
-1. Collect the minimum for a named purpose; delete by default on a schedule.. Evidence noted before moving on.
-2. Consent is specific and revocable; dark patterns are a trust and legal risk.. Evidence noted before moving on.
-3. Know every vendor that touches data and what they do with it.. Evidence noted before moving on.
-4. Users can export and delete their data without begging support.. Evidence noted before moving on.
-5. Separate identity from behaviour data where analytics allows.. Evidence noted before moving on.
-6. Write the privacy policy from the actual data map, not a template.. Evidence noted before moving on.
+1. Collect the minimum for a named purpose; delete by default on a schedule..
+2. Consent is specific and revocable; dark patterns are a trust and legal risk..
+3. Know every vendor that touches data and what they do with it..
+4. Users can export and delete their data without begging support..
+5. Separate identity from behaviour data where analytics allows..
+6. Write the privacy policy from the actual data map, not a template..
 
 The output is the privacy-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the privacy-first result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Collect the minimum for a named purpose
-- [ ] Consent is specific and revocable
-- [ ] Know every vendor that touches data and wh
-- [ ] Users can export and delete their data wit
-- [ ] Separate identity from behaviour data wher
-- [ ] Write the privacy policy from the actual d
+- [ ] Collect the minimum for a named purpose; delete by default on a schedule
+- [ ] Consent is specific and revocable; dark patterns are a trust and legal risk
+- [ ] Know every vendor that touches data and what they do with it
+- [ ] Users can export and delete their data without begging support
+- [ ] Separate identity from behaviour data where analytics allows
+- [ ] Write the privacy policy from the actual data map, not a template
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 594 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 461 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for privacy first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After privacy-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: collect the minimum for a named purpose; delete by default on a schedule skipped, output looks finished, mistakes surface late.
+After privacy-first: write the privacy policy from the actual data map, not a template is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

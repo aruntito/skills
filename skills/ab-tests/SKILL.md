@@ -1,6 +1,6 @@
 ---
 name: ab-tests
-description: "Run A/B tests that produce decisions, not noise. Use when testing pricing, pages, onboarding or features, or when results look too good. Covers hypothesis, primary metric and minimum effect written before launch; sample size and duration calculated; no peeking and stopping early on luck; one change per test. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Run A/B tests that produce decisions, not noise. Use when testing pricing, pages, onboarding or features, or when results look too good. Covers hypothesis, primary metric and minimum effect written before launch; sample size and duration calculated; no peeking and stopping early on luck; one change per test. For anyone doing ab tests with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -64,13 +64,13 @@ Read it top to bottom. Each box in ab tests must leave evidence the next box can
 
 Scenario: you are testing pricing, pages, onboarding or features, or when results look too good. A careful run:
 
-1. Hypothesis, primary metric and minimum effect written before launch.. Evidence noted before moving on.
-2. Sample size and duration calculated.. Evidence noted before moving on.
-3. No peeking and stopping early on luck.. Evidence noted before moving on.
-4. One change per test.. Evidence noted before moving on.
-5. Segments defined in advance.. Evidence noted before moving on.
-6. Ship, iterate or kill based on result.. Evidence noted before moving on.
-7. Record it either way.. Evidence noted before moving on.
+1. Hypothesis, primary metric and minimum effect written before launch..
+2. Sample size and duration calculated..
+3. No peeking and stopping early on luck..
+4. One change per test..
+5. Segments defined in advance..
+6. Ship, iterate or kill based on result..
+7. Record it either way..
 
 The output is the ab-tests result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -82,14 +82,14 @@ The output is the ab-tests result plus its evidence trail: checked, changed, sti
 
 ## Finish checklist
 
-- [ ] Hypothesis primary metric and minimum effe
+- [ ] Hypothesis, primary metric and minimum effect written before launch
 - [ ] Sample size and duration calculated
 - [ ] No peeking and stopping early on luck
 - [ ] One change per test
 - [ ] Segments defined in advance
-- [ ] Ship iterate or kill based on result
+- [ ] Ship, iterate or kill based on result
 - [ ] Record it either way
-- [ ] Guardrail metrics watched
+- [ ] Guardrail metrics watched: refunds, complaints, performance
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 11. Description length: 521 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 383 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ab tests: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -155,8 +155,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After ab-tests: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: hypothesis, primary metric and minimum effect written before launch skipped, output looks finished, mistakes surface late.
+After ab-tests: guardrail metrics watched: refunds, complaints, performance is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

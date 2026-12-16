@@ -1,6 +1,6 @@
 ---
 name: brand-identity
-description: "Build a brand identity people recognise and trust. Use when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Covers position first; name short, ownable, spellable aloud, checked for trademark and; visual identity from a named thesis, not trend copies; voice defined with examples. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build a brand identity people recognise and trust. Use when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Covers position first; name short, ownable, spellable aloud, checked for trademark and; visual identity from a named thesis, not trend copies; voice defined with examples. For anyone doing brand identity with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in brand identity must leave evidence the next b
 
 Scenario: you are naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. A careful run:
 
-1. Position first: who it is for, what it replaces, why it wins, in one sentence.. Evidence noted before moving on.
-2. Name short, ownable, spellable aloud, checked for trademark and domain conflicts.. Evidence noted before moving on.
-3. Visual identity from a named thesis, not trend copies; consistent across every surface.. Evidence noted before moving on.
-4. Voice defined with examples: words you use, words you never use.. Evidence noted before moving on.
-5. Apply everywhere or nowhere; half-branded reads as unfinished.. Evidence noted before moving on.
-6. Never invent history, users or awards to look established.. Evidence noted before moving on.
+1. Position first: who it is for, what it replaces, why it wins, in one sentence..
+2. Name short, ownable, spellable aloud, checked for trademark and domain conflicts..
+3. Visual identity from a named thesis, not trend copies; consistent across every surface..
+4. Voice defined with examples: words you use, words you never use..
+5. Apply everywhere or nowhere; half-branded reads as unfinished..
+6. Never invent history, users or awards to look established..
 
 The output is the brand-identity result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the brand-identity result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Position first
-- [ ] Name short ownable spellable aloud checked
-- [ ] Visual identity from a named thesis not tr
-- [ ] Voice defined with examples
-- [ ] Apply everywhere or nowhere
-- [ ] Never invent history users or awards to lo
+- [ ] Position first: who it is for, what it replaces, why it wins, in one sentence
+- [ ] Name short, ownable, spellable aloud, checked for trademark and domain conflicts
+- [ ] Visual identity from a named thesis, not trend copies; consistent across every surface
+- [ ] Voice defined with examples: words you use, words you never use
+- [ ] Apply everywhere or nowhere; half-branded reads as unfinished
+- [ ] Never invent history, users or awards to look established
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 540 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 408 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for brand identity: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After brand-identity: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: position first: who it is for, what it replaces, why it wins, in one sentence skipped, output looks finished, mistakes surface late.
+After brand-identity: never invent history, users or awards to look established is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

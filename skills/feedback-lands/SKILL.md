@@ -1,6 +1,6 @@
 ---
 name: feedback-lands
-description: "Give and receive feedback that improves work without damaging people. Use when reviewing work, managing, mentoring, or when feedback keeps causing defensiveness. Covers specific observation, impact, then request; timely and private for correction; ask for their view first; one or two points per conversation. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Give and receive feedback that improves work without damaging people. Use when reviewing work, managing, mentoring, or when feedback keeps causing defensiveness. Covers specific observation, impact, then request; timely and private for correction; ask for their view first; one or two points per conversation. For anyone doing feedback lands with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in feedback lands must leave evidence the next b
 
 Scenario: you are reviewing work, managing, mentoring, or when feedback keeps causing defensiveness. A careful run:
 
-1. Specific observation, impact, then request: what happened, why it matters, what to change.. Evidence noted before moving on.
-2. Timely and private for correction; public for credit.. Evidence noted before moving on.
-3. Ask for their view first; context changes conclusions.. Evidence noted before moving on.
-4. One or two points per conversation; a list of ten is a verdict.. Evidence noted before moving on.
-5. Receiving: listen fully, clarify, thank, decide later what to act on.. Evidence noted before moving on.
-6. Follow up on agreed changes; feedback without follow-up is commentary.. Evidence noted before moving on.
+1. Specific observation, impact, then request: what happened, why it matters, what to change..
+2. Timely and private for correction; public for credit..
+3. Ask for their view first; context changes conclusions..
+4. One or two points per conversation; a list of ten is a verdict..
+5. Receiving: listen fully, clarify, thank, decide later what to act on..
+6. Follow up on agreed changes; feedback without follow-up is commentary..
 
 The output is the feedback-lands result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the feedback-lands result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Specific observation impact then request
-- [ ] Timely and private for correction
-- [ ] Ask for their view first
-- [ ] One or two points per conversation
-- [ ] Receiving
-- [ ] Follow up on agreed changes
+- [ ] Specific observation, impact, then request: what happened, why it matters, what to change
+- [ ] Timely and private for correction; public for credit
+- [ ] Ask for their view first; context changes conclusions
+- [ ] One or two points per conversation; a list of ten is a verdict
+- [ ] Receiving: listen fully, clarify, thank, decide later what to act on
+- [ ] Follow up on agreed changes; feedback without follow-up is commentary
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 521 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 389 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for feedback lands: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After feedback-lands: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: specific observation, impact, then request: what happened, why it matters, what to change skipped, output looks finished, mistakes surface late.
+After feedback-lands: follow up on agreed changes; feedback without follow-up is commentary is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

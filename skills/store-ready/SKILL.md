@@ -1,6 +1,6 @@
 ---
 name: store-ready
-description: "Prepare app store listings and submissions that pass review. Use when submitting to App Store or Play Store, fixing rejections, or writing store pages that convert. Covers screenshots show real value in first two frames; title and subtitle carry keywords honestly; privacy labels match actual data collection exactly; test account and review notes ready for reviewers. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Prepare app store listings and submissions that pass review. Use when submitting to App Store or Play Store, fixing rejections, or writing store pages that convert. Covers screenshots show real value in first two frames; title and subtitle carry keywords honestly; privacy labels match actual data collection exactly; test account and review notes ready for reviewers. For anyone doing store ready with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -63,13 +63,13 @@ Read it top to bottom. Each box in store ready must leave evidence the next box 
 
 Scenario: you are submitting to App Store or Play Store, fixing rejections, or writing store pages that convert. A careful run:
 
-1. Screenshots show real value in first two frames.. Evidence noted before moving on.
-2. Title and subtitle carry keywords honestly.. Evidence noted before moving on.
-3. Privacy labels match actual data collection exactly.. Evidence noted before moving on.
-4. Test account and review notes ready for reviewers.. Evidence noted before moving on.
-5. Metadata, age rating, permissions justified in plain words.. Evidence noted before moving on.
-6. Plan review time into launch.. Evidence noted before moving on.
-7. Expedited review is not a strategy.. Evidence noted before moving on.
+1. Screenshots show real value in first two frames..
+2. Title and subtitle carry keywords honestly..
+3. Privacy labels match actual data collection exactly..
+4. Test account and review notes ready for reviewers..
+5. Metadata, age rating, permissions justified in plain words..
+6. Plan review time into launch..
+7. Expedited review is not a strategy..
 
 The output is the store-ready result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -81,11 +81,11 @@ The output is the store-ready result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Screenshots show real value in first two f
+- [ ] Screenshots show real value in first two frames
 - [ ] Title and subtitle carry keywords honestly
-- [ ] Privacy labels match actual data collectio
-- [ ] Test account and review notes ready for re
-- [ ] Metadata age rating permissions justified
+- [ ] Privacy labels match actual data collection exactly
+- [ ] Test account and review notes ready for reviewers
+- [ ] Metadata, age rating, permissions justified in plain words
 - [ ] Plan review time into launch
 - [ ] Expedited review is not a strategy
 - [ ] Result verified against the original request, not against effort spent
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 10. Description length: 580 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 445 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for store ready: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After store-ready: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: screenshots show real value in first two frames skipped, output looks finished, mistakes surface late.
+After store-ready: expedited review is not a strategy is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

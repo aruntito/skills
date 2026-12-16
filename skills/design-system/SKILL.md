@@ -1,6 +1,6 @@
 ---
 name: design-system
-description: "Build a design system with tokens and shared components. Use when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Covers tokens first; one shared header, footer, button, card, form set; light and dark from the same tokens; document usage with do and do-not examples beside each component. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Build a design system with tokens and shared components. Use when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Covers tokens first; one shared header, footer, button, card, form set; light and dark from the same tokens; document usage with do and do-not examples beside each component. For anyone doing design system with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in design system must leave evidence the next bo
 
 Scenario: you are UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. A careful run:
 
-1. Tokens first: colour, type, spacing, radius, motion as named variables.. Evidence noted before moving on.
-2. One shared header, footer, button, card, form set; pages compose, never restyle.. Evidence noted before moving on.
-3. Light and dark from the same tokens; theme state cached and identical everywhere.. Evidence noted before moving on.
-4. Document usage with do and do-not examples beside each component.. Evidence noted before moving on.
-5. Fix at the shared layer; audit every route after a system change.. Evidence noted before moving on.
-6. Version the system; breaking token changes get migration notes.. Evidence noted before moving on.
+1. Tokens first: colour, type, spacing, radius, motion as named variables..
+2. One shared header, footer, button, card, form set; pages compose, never restyle..
+3. Light and dark from the same tokens; theme state cached and identical everywhere..
+4. Document usage with do and do-not examples beside each component..
+5. Fix at the shared layer; audit every route after a system change..
+6. Version the system; breaking token changes get migration notes..
 
 The output is the design-system result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the design-system result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-- [ ] Tokens first
-- [ ] One shared header footer button card form
-- [ ] Light and dark from the same tokens
-- [ ] Document usage with do and donot examples
-- [ ] Fix at the shared layer
-- [ ] Version the system
+- [ ] Tokens first: colour, type, spacing, radius, motion as named variables
+- [ ] One shared header, footer, button, card, form set; pages compose, never restyle
+- [ ] Light and dark from the same tokens; theme state cached and identical everywhere
+- [ ] Document usage with do and do-not examples beside each component
+- [ ] Fix at the shared layer; audit every route after a system change
+- [ ] Version the system; breaking token changes get migration notes
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 547 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 414 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for design system: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After design-system: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: tokens first: colour, type, spacing, radius, motion as named variables skipped, output looks finished, mistakes surface late.
+After design-system: version the system; breaking token changes get migration notes is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

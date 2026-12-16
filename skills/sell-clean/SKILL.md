@@ -1,6 +1,6 @@
 ---
 name: sell-clean
-description: "Sell and do outreach without spam, fake urgency or burned trust. Use when writing outreach, follow-ups, launch posts or sales pages, or when growth tactics feel dirty. Covers one relevant reason per message, specific to that person, proven from; say who you are, what it is, and the one next step. No fake; follow up twice with new value each time, then stop. Silence is an; never fake scarcity, deadlines, reviews, users or results. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Sell and do outreach without spam, fake urgency or burned trust. Use when writing outreach, follow-ups, launch posts or sales pages, or when growth tactics feel dirty. Covers one relevant reason per message, specific to that person, proven from; say who you are, what it is, and the one next step. No fake; follow up twice with new value each time, then stop. Silence is an; never fake scarcity, deadlines, reviews, users or results. For anyone doing sell clean with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in sell clean must leave evidence the next box c
 
 Scenario: you are writing outreach, follow-ups, launch posts or sales pages, or when growth tactics feel dirty. A careful run:
 
-1. One relevant reason per message, specific to that person, proven from their own material.. Evidence noted before moving on.
-2. Say who you are, what it is, and the one next step. No fake familiarity.. Evidence noted before moving on.
-3. Follow up twice with new value each time, then stop. Silence is an answer.. Evidence noted before moving on.
-4. Never fake scarcity, deadlines, reviews, users or results.. Evidence noted before moving on.
-5. Make saying no easy and final; honour opt-outs immediately.. Evidence noted before moving on.
-6. Measure replies and trust, not just sends. Volume without relevance is spam with metrics.. Evidence noted before moving on.
+1. One relevant reason per message, specific to that person, proven from their own material..
+2. Say who you are, what it is, and the one next step. No fake familiarity..
+3. Follow up twice with new value each time, then stop. Silence is an answer..
+4. Never fake scarcity, deadlines, reviews, users or results..
+5. Make saying no easy and final; honour opt-outs immediately..
+6. Measure replies and trust, not just sends. Volume without relevance is spam with metrics..
 
 The output is the sell-clean result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the sell-clean result plus its evidence trail: checked, changed, s
 
 ## Finish checklist
 
-- [ ] One relevant reason per message specific t
-- [ ] Say who you are what it is and the one nex
-- [ ] Follow up twice with new value each time t
-- [ ] Never fake scarcity deadlines reviews user
-- [ ] Make saying no easy and final
-- [ ] Measure replies and trust not just sends V
+- [ ] One relevant reason per message, specific to that person, proven from their own material
+- [ ] Say who you are, what it is, and the one next step. No fake familiarity
+- [ ] Follow up twice with new value each time, then stop. Silence is an answer
+- [ ] Never fake scarcity, deadlines, reviews, users or results
+- [ ] Make saying no easy and final; honour opt-outs immediately
+- [ ] Measure replies and trust, not just sends. Volume without relevance is spam with metrics
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 645 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 509 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for sell clean: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After sell-clean: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: one relevant reason per message, specific to that person, proven from their own material skipped, output looks finished, mistakes surface late.
+After sell-clean: measure replies and trust, not just sends. Volume without relevance is spam with metrics is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

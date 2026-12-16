@@ -1,6 +1,6 @@
 ---
 name: status-updates
-description: "Write updates stakeholders actually read and trust. Use for weekly reports, investor updates, client status, launch comms or bad-news delivery. Covers lead with status in one line; progress with evidence, then risks, then decisions needed with; bad news early and plain, with impact and the plan; numbers consistent with last update. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Write updates stakeholders actually read and trust. Use for weekly reports, investor updates, client status, launch comms or bad-news delivery. Covers lead with status in one line; progress with evidence, then risks, then decisions needed with; bad news early and plain, with impact and the plan; numbers consistent with last update. For anyone doing status updates with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in status updates must leave evidence the next b
 
 Scenario: you are for weekly reports, investor updates, client status, launch comms or bad-news delivery. A careful run:
 
-1. Lead with status in one line: on track, at risk, or blocked, and why.. Evidence noted before moving on.
-2. Progress with evidence, then risks, then decisions needed with deadlines.. Evidence noted before moving on.
-3. Bad news early and plain, with impact and the plan; surprises destroy trust.. Evidence noted before moving on.
-4. Numbers consistent with last update; explain definition changes.. Evidence noted before moving on.
-5. Same format every time so changes are visible at a glance.. Evidence noted before moving on.
-6. End with what happens next and when they will hear again.. Evidence noted before moving on.
+1. Lead with status in one line: on track, at risk, or blocked, and why..
+2. Progress with evidence, then risks, then decisions needed with deadlines..
+3. Bad news early and plain, with impact and the plan; surprises destroy trust..
+4. Numbers consistent with last update; explain definition changes..
+5. Same format every time so changes are visible at a glance..
+6. End with what happens next and when they will hear again..
 
 The output is the status-updates result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the status-updates result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Lead with status in one line
-- [ ] Progress with evidence then risks then dec
-- [ ] Bad news early and plain with impact and t
-- [ ] Numbers consistent with last update
-- [ ] Same format every time so changes are visi
-- [ ] End with what happens next and when they w
+- [ ] Lead with status in one line: on track, at risk, or blocked, and why
+- [ ] Progress with evidence, then risks, then decisions needed with deadlines
+- [ ] Bad news early and plain, with impact and the plan; surprises destroy trust
+- [ ] Numbers consistent with last update; explain definition changes
+- [ ] Same format every time so changes are visible at a glance
+- [ ] End with what happens next and when they will hear again
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 545 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 413 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for status updates: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After status-updates: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: lead with status in one line: on track, at risk, or blocked, and why skipped, output looks finished, mistakes surface late.
+After status-updates: end with what happens next and when they will hear again is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 
