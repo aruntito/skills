@@ -1,5 +1,20 @@
 # skills
 
+99 Agent Skills. Locked. One stop, so you need no other skills.
+
+Install all 99:
+
+```bash
+npx skills add aruntito/skills --all
+```
+
+Or pick a category at [aruntito.com/skills](https://aruntito.com/skills/#install). Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
+
+Every skill explains itself fully: what, why, who, how, when, where, why yes, why not, a diagram, a worked example, anti-patterns, a finish checklist, real numbers, quick start, do and do not, common mistakes, recovery and FAQ. Plain English. No invented statistics.
+
+Categories: foundation, operator, craft, business and data, security, planning, design, marketing, career, communication, commerce, community, mobile, ops, product and life.
+
+
 The complete kit: Agent Skills by [Arun Dharavath](https://github.com/aruntito), Founder & CEO of TITORA. Plain Markdown, no dependencies, MIT licensed.
 
 Built from real mistakes: acting on assumptions, sending to the wrong thread, calling work done on a success screen, sounding like a template, trusting the first AI answer. Everyone makes these mistakes with AI. These skills exist so beginners skip them and work like advanced operators: brief clearly, think before acting, verify before claiming, write like a human, stay safe.
