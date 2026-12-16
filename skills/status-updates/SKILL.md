@@ -140,6 +140,19 @@ Stop before the damage spreads. For status-updates, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: end with what happens next and when they will hear again. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use status-updates when the request sounds like: "this work comes up", "help me with status updates", or any task where skipping lead with status in one line: on track, at risk, or blocked, and why would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For status-updates, the evidence must cover the final step: end with what happens next and when they will hear again.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After status-updates: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair status-updates with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

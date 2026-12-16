@@ -140,6 +140,19 @@ Stop before the damage spreads. For plan-backwards, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: check weekly against the backward chain; re-plan the path, never move the outcome silently. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use plan-backwards when the request sounds like: "this work comes up", "help me with plan backwards", or any task where skipping write the finished state in one sentence, with date and evidence it is done would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For plan-backwards, the evidence must cover the final step: check weekly against the backward chain; re-plan the path, never move the outcome silently.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After plan-backwards: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair plan-backwards with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

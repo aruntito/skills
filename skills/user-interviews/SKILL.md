@@ -140,6 +140,19 @@ Stop before the damage spreads. For user-interviews, first protect what cannot b
 
 **How do I know it worked?** The last step is done and evidenced: end with who else suffers this; referrals beat cold outreach. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use user-interviews when the request sounds like: "feedback is polite and useless", "help me with user interviews", or any task where skipping ask about specific recent behaviour: last time, what happened, what it cost would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For user-interviews, the evidence must cover the final step: end with who else suffers this; referrals beat cold outreach.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After user-interviews: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair user-interviews with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

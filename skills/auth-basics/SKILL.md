@@ -140,6 +140,19 @@ Stop before the damage spreads. For auth-basics, first protect what cannot be re
 
 **How do I know it worked?** The last step is done and evidenced: never put secrets, tokens or personal data in URLs, logs or client storage you do not control. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use auth-basics when the request sounds like: "this work comes up", "help me with auth basics", or any task where skipping use a proven provider or library. Never roll your own password hashing, token format or session logic would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For auth-basics, the evidence must cover the final step: never put secrets, tokens or personal data in URLs, logs or client storage you do not control.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After auth-basics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair auth-basics with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

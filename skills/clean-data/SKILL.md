@@ -143,6 +143,19 @@ Stop before the damage spreads. For clean-data, first protect what cannot be rec
 
 **How do I know it worked?** The last step is done and evidenced: document transformations so anyone can reproduce. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use clean-data when the request sounds like: "this work comes up", "help me with clean data", or any task where skipping keep raw original untouched would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For clean-data, the evidence must cover the final step: document transformations so anyone can reproduce.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After clean-data: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair clean-data with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

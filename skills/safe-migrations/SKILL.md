@@ -140,6 +140,19 @@ Stop before the damage spreads. For safe-migrations, first protect what cannot b
 
 **How do I know it worked?** The last step is done and evidenced: monitor errors through the window. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use safe-migrations when the request sounds like: "this work comes up", "help me with safe migrations", or any task where skipping backup and proven restore before touching production data would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For safe-migrations, the evidence must cover the final step: monitor errors through the window.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After safe-migrations: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair safe-migrations with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

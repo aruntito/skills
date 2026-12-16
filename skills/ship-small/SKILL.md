@@ -140,6 +140,19 @@ Stop before the damage spreads. For ship-small, first protect what cannot be rec
 
 **How do I know it worked?** The last step is done and evidenced: learn from the slice before building the next one; plans change with evidence. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use ship-small when the request sounds like: "this work comes up", "help me with ship small", or any task where skipping define the smallest version a real user can use end to end, then cut everything else to a later list would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For ship-small, the evidence must cover the final step: learn from the slice before building the next one; plans change with evidence.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After ship-small: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair ship-small with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

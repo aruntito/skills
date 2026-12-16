@@ -147,6 +147,19 @@ Stop before the damage spreads. For automate, first protect what cannot be recre
 
 **How do I know it worked?** The last step is done and evidenced: delete obsolete ones. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use automate when the request sounds like: "this work comes up", "help me with automate", or any task where skipping list recurring tasks with time cost would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For automate, the evidence must cover the final step: delete obsolete ones.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After automate: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair automate with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

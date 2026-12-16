@@ -142,6 +142,19 @@ Stop before the damage spreads. For deep-work, first protect what cannot be recr
 
 **How do I know it worked?** The last step is done and evidenced: measure finished hard things, not hours seated. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use deep-work when the request sounds like: "this work comes up", "help me with deep work", or any task where skipping one deep block daily, calendar-protected, phone elsewhere would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For deep-work, the evidence must cover the final step: measure finished hard things, not hours seated.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After deep-work: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair deep-work with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

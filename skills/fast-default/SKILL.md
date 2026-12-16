@@ -140,6 +140,19 @@ Stop before the damage spreads. For fast-default, first protect what cannot be r
 
 **How do I know it worked?** The last step is done and evidenced: set a budget and check it in CI; regressions need a named reason. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use fast-default when the request sounds like: "load time and Core Web Vitals are hurting users and ranking", "help me with fast default", or any task where skipping **Ship less:** every script, font and image must earn its bytes would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For fast-default, the evidence must cover the final step: set a budget and check it in CI; regressions need a named reason.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After fast-default: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair fast-default with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

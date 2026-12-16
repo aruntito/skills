@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2.0 - 2026-12-16
+
+- Every skill upgraded inside the locked 99: trigger phrases, output format, before and after.
+- READMEs explain each skill fully. Real numbers corrected. Security and CI setup.
+
 All notable changes to this kit and its dedicated mirror repos are recorded here and published as GitHub Releases. Fixes land through pull requests, never silent edits.
 
 ## v1.1.0 - 2026-12-16

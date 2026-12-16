@@ -140,6 +140,19 @@ Stop before the damage spreads. For a11y-default, first protect what cannot be r
 
 **How do I know it worked?** The last step is done and evidenced: touch targets at least 44px; text survives 200 percent zoom. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use a11y-default when the request sounds like: "this work comes up", "help me with a11y default", or any task where skipping **Semantic HTML first:** buttons are buttons, links are links, headings in order would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For a11y-default, the evidence must cover the final step: touch targets at least 44px; text survives 200 percent zoom.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After a11y-default: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair a11y-default with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

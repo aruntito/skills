@@ -140,6 +140,19 @@ Stop before the damage spreads. For scope-guard, first protect what cannot be re
 
 **How do I know it worked?** The last step is done and evidenced: charge or schedule change requests through the same door every time. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use scope-guard when the request sounds like: "this work comes up", "help me with scope guard", or any task where skipping write scope in and out explicitly before work starts; out list matters more would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For scope-guard, the evidence must cover the final step: charge or schedule change requests through the same door every time.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After scope-guard: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair scope-guard with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

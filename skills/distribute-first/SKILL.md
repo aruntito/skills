@@ -147,6 +147,19 @@ Stop before the damage spreads. For distribute-first, first protect what cannot 
 
 **How do I know it worked?** The last step is done and evidenced: **Maintenance signal:** changelog, releases and visible recent activity. Dead-looking projects do not get adopted. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use distribute-first when the request sounds like: "good work gets no discovery, or when preparing search indexing, directories, registries and launch channels", "help me with distribute first", or any task where skipping **One canonical home:** a public page with a clear title, meta description, canonical URL and structured data describing what it is, who made it and who it is for would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For distribute-first, the evidence must cover the final step: **Maintenance signal:** changelog, releases and visible recent activity. Dead-looking projects do not get adopted.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After distribute-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair distribute-first with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

@@ -143,6 +143,19 @@ Stop before the damage spreads. For devops-basics, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: production changes logged with who and why. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use devops-basics when the request sounds like: "ops is manual and fragile", "help me with devops basics", or any task where skipping environments separated: dev, staging, production with separate secrets and data would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For devops-basics, the evidence must cover the final step: production changes logged with who and why.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After devops-basics: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair devops-basics with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

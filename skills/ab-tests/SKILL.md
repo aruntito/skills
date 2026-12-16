@@ -145,6 +145,19 @@ Stop before the damage spreads. For ab-tests, first protect what cannot be recre
 
 **How do I know it worked?** The last step is done and evidenced: guardrail metrics watched: refunds, complaints, performance. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use ab-tests when the request sounds like: "results look too good", "help me with ab tests", or any task where skipping hypothesis, primary metric and minimum effect written before launch would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For ab-tests, the evidence must cover the final step: guardrail metrics watched: refunds, complaints, performance.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After ab-tests: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair ab-tests with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

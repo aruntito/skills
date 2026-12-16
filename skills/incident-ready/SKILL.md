@@ -140,6 +140,19 @@ Stop before the damage spreads. For incident-ready, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: write the postmortem blameless and specific; every lesson becomes a checklist or test. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use incident-ready when the request sounds like: "this work comes up", "help me with incident ready", or any task where skipping contain first: revoke keys, block traffic, take the feature offline if needed. Stop the bleeding before diagnosing would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For incident-ready, the evidence must cover the final step: write the postmortem blameless and specific; every lesson becomes a checklist or test.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After incident-ready: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair incident-ready with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

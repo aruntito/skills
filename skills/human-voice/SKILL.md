@@ -154,6 +154,19 @@ Stop before the damage spreads. For human-voice, first protect what cannot be re
 
 **How do I know it worked?** The last step is done and evidenced: **End with something real:** a genuine question, a clear next step, or a clean stop. Never a motivational slogan. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use human-voice when the request sounds like: "output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first", "help me with human voice", or any task where skipping **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For human-voice, the evidence must cover the final step: **End with something real:** a genuine question, a clear next step, or a clean stop. Never a motivational slogan.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After human-voice: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair human-voice with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

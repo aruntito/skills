@@ -142,6 +142,19 @@ Stop before the damage spreads. For search-works, first protect what cannot be r
 
 **How do I know it worked?** The last step is done and evidenced: fast: results under a second, debounced, cached popular queries. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use search-works when the request sounds like: "this work comes up", "help me with search works", or any task where skipping index titles, synonyms and common misspellings from real queries would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For search-works, the evidence must cover the final step: fast: results under a second, debounced, cached popular queries.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After search-works: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair search-works with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

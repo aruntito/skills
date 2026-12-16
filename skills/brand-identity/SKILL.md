@@ -140,6 +140,19 @@ Stop before the damage spreads. For brand-identity, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: never invent history, users or awards to look established. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use brand-identity when the request sounds like: "a product looks generic and forgettable", "help me with brand identity", or any task where skipping position first: who it is for, what it replaces, why it wins, in one sentence would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For brand-identity, the evidence must cover the final step: never invent history, users or awards to look established.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After brand-identity: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair brand-identity with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

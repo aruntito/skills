@@ -140,6 +140,19 @@ Stop before the damage spreads. For landing-pages, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: test one change at a time against conversion, not opinions. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use landing-pages when the request sounds like: "this work comes up", "help me with landing pages", or any task where skipping headline states outcome for a named audience; subhead explains how would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For landing-pages, the evidence must cover the final step: test one change at a time against conversion, not opinions.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After landing-pages: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair landing-pages with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

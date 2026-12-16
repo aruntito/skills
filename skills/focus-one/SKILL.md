@@ -140,6 +140,19 @@ Stop before the damage spreads. For focus-one, first protect what cannot be recr
 
 **How do I know it worked?** The last step is done and evidenced: killing a project cleanly beats starving five slowly. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use focus-one when the request sounds like: "progress is spread thin everywhere", "help me with focus one", or any task where skipping list everything, then rank by consequence of delay, not loudness would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For focus-one, the evidence must cover the final step: killing a project cleanly beats starving five slowly.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After focus-one: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair focus-one with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

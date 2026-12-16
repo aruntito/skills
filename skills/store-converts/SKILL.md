@@ -140,6 +140,19 @@ Stop before the damage spreads. For store-converts, first protect what cannot be
 
 **How do I know it worked?** The last step is done and evidenced: measure funnel step by step; fix the biggest leak first. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use store-converts when the request sounds like: "this work comes up", "help me with store converts", or any task where skipping product page answers: what, for whom, price total, delivery time, returns would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For store-converts, the evidence must cover the final step: measure funnel step by step; fix the biggest leak first.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After store-converts: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair store-converts with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

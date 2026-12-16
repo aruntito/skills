@@ -140,6 +140,19 @@ Stop before the damage spreads. For honest-estimates, first protect what cannot 
 
 **How do I know it worked?** The last step is done and evidenced: never let the desired date edit the estimate; negotiate scope instead. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use honest-estimates when the request sounds like: "AI gives suspiciously precise estimates", "help me with honest estimates", or any task where skipping break work into pieces you have done before; estimate pieces, not the whole would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For honest-estimates, the evidence must cover the final step: never let the desired date edit the estimate; negotiate scope instead.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After honest-estimates: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair honest-estimates with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

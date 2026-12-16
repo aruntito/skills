@@ -140,6 +140,19 @@ Stop before the damage spreads. For secure-review, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: flag risky patterns even outside the diff; note them, do not silently expand scope. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use secure-review when the request sounds like: "this work comes up", "help me with secure review", or any task where skipping trace data flow: where does input enter, where does it land, what checks it between? would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For secure-review, the evidence must cover the final step: flag risky patterns even outside the diff; note them, do not silently expand scope.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After secure-review: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair secure-review with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

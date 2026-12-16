@@ -145,6 +145,19 @@ Stop before the damage spreads. For architecture, first protect what cannot be r
 
 **How do I know it worked?** The last step is done and evidenced: record architecture decisions with alternatives and revisit triggers. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use architecture when the request sounds like: "this work comes up", "help me with architecture", or any task where skipping boundaries around business capabilities, not technical layers alone would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For architecture, the evidence must cover the final step: record architecture decisions with alternatives and revisit triggers.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After architecture: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair architecture with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

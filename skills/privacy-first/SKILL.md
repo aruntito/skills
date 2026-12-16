@@ -140,6 +140,19 @@ Stop before the damage spreads. For privacy-first, first protect what cannot be 
 
 **How do I know it worked?** The last step is done and evidenced: write the privacy policy from the actual data map, not a template. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use privacy-first when the request sounds like: "this work comes up", "help me with privacy first", or any task where skipping collect the minimum for a named purpose; delete by default on a schedule would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For privacy-first, the evidence must cover the final step: write the privacy policy from the actual data map, not a template.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After privacy-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair privacy-first with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
