@@ -44,7 +44,7 @@ Use debug-evidence when something is broken, flaky, slow or behaving differently
 
 **Who:** Anyone doing this work with an AI agent, especially when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -65,23 +65,23 @@ Read it top to bottom. Each box in debug evidence must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. A careful run:
 
-1. **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching.
-2. **One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing.
-3. **Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause.
-4. **Check what changed.** Recent commits, deploys, config, data and dependencies. Most regressions have a birthday.
-5. **Fix at the cause, not the symptom.** If the fix is a workaround, label it as one and name the real cause still open.
-6. **Prove the fix.** Same reproduction now passes, related paths still work, and the test that would have caught it exists.
-7. **Report honestly.** Cause, fix, evidence, and what remains untested.
+1. **Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching.. Evidence noted before moving on.
+2. **One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing.. Evidence noted before moving on.
+3. **Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause.. Evidence noted before moving on.
+4. **Check what changed.** Recent commits, deploys, config, data and dependencies. Most regressions have a birthday.. Evidence noted before moving on.
+5. **Fix at the cause, not the symptom.** If the fix is a workaround, label it as one and name the real cause still open.. Evidence noted before moving on.
+6. **Prove the fix.** Same reproduction now passes, related paths still work, and the test that would have caught it exists.. Evidence noted before moving on.
+7. **Report honestly.** Cause, fix, evidence, and what remains untested.. Evidence noted before moving on.
 
-The output is the debug evidence result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the debug-evidence result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Never claim fixed from absence of the error alone; absence after one try is not proof.
-- Keep the broken state reproducible until the cause is known. Destroying evidence to feel productive is the expensive path.
-- Teach the reflex in one line: reproduce, hypothesise, change one thing, prove it.
+- Ignoring this rule: never claim fixed from absence of the error alone; absence after one try is not proof.
+- Ignoring this rule: keep the broken state reproducible until the cause is known. Destroying evidence to feel productive is the expensive path.
+- Ignoring this rule: teach the reflex in one line: reproduce, hypothesise, change one thing, prove it.
 
 ## Finish checklist
 
@@ -100,13 +100,13 @@ The output is the debug evidence result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 720 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 719 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for debug evidence: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -131,9 +131,9 @@ You get at the end: the debug evidence work finished, proof it was checked live,
 
 ## Common mistakes
 
-- Never claim fixed from absence of the error alone; absence after one try is not proof.
-- Keep the broken state reproducible until the cause is known. Destroying evidence to feel productive is the expensive path.
-- Teach the reflex in one line: reproduce, hypothesise, change one thing, prove it.
+- Rushing past step 1 (**Reproduce first.** Get the failure to happen on demand, smallest case possible. If you cannot reproduce it, say so and gather logs, versions and exact steps instead of patching.) because the output already looks finished.
+- Rushing past step 2 (**One hypothesis, one change.** State what you believe is wrong and what evidence would prove it, before editing.) because the output already looks finished.
+- Rushing past step 3 (**Read the actual error.** Full message, stack, logs and the code path involved. Summaries of errors hide the cause.) because the output already looks finished.
 
 ## If it goes wrong
 

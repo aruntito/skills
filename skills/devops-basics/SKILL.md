@@ -17,9 +17,9 @@ Boring infrastructure is a compliment. Automate the repeatable, document the res
 2. Deploys automated from git with rollback one step.
 3. Infrastructure described in code or runbooks, never only in one head.
 4. Backups automated and restore tested.
-5. domains and SSL expiry monitored.
+5. Domains and SSL expiry monitored.
 6. Least privilege access.
-7. production changes logged with who and why.
+7. Production changes logged with who and why.
 
 ## Rules
 
@@ -40,7 +40,7 @@ Use devops-basics when setting up servers, environments, deploys, domains, SSL o
 
 **Who:** Anyone doing this work with an AI agent, especially when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Environments separated: dev, staging, production with separate secrets and data. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Environments separated: dev, staging, production with separate secrets and data. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -61,23 +61,23 @@ Read it top to bottom. Each box in devops basics must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. A careful run:
 
-1. Environments separated: dev, staging, production with separate secrets and data.
-2. Deploys automated from git with rollback one step.
-3. Infrastructure described in code or runbooks, never only in one head.
-4. Backups automated and restore tested.
-5. domains and SSL expiry monitored.
-6. Least privilege access.
-7. production changes logged with who and why.
+1. Environments separated: dev, staging, production with separate secrets and data.. Evidence noted before moving on.
+2. Deploys automated from git with rollback one step.. Evidence noted before moving on.
+3. Infrastructure described in code or runbooks, never only in one head.. Evidence noted before moving on.
+4. Backups automated and restore tested.. Evidence noted before moving on.
+5. Domains and SSL expiry monitored.. Evidence noted before moving on.
+6. Least privilege access.. Evidence noted before moving on.
+7. Production changes logged with who and why.. Evidence noted before moving on.
 
-The output is the devops basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the devops-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Manual production edits are incidents waiting for a witness.
-- If only one person can deploy, that is the risk.
-- Teach the reflex: automated deploy, tested restore, logged changes.
+- Ignoring this rule: manual production edits are incidents waiting for a witness.
+- Ignoring this rule: if only one person can deploy, that is the risk.
+- Ignoring this rule: teach the reflex: automated deploy, tested restore, logged changes.
 
 ## Finish checklist
 
@@ -85,9 +85,9 @@ The output is the devops basics result plus its evidence trail: checked, changed
 - [ ] Deploys automated from git with rollback o
 - [ ] Infrastructure described in code or runboo
 - [ ] Backups automated and restore tested
-- [ ] domains and SSL expiry monitored
+- [ ] Domains and SSL expiry monitored
 - [ ] Least privilege access
-- [ ] production changes logged with who and why
+- [ ] Production changes logged with who and why
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -96,13 +96,13 @@ The output is the devops basics result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 542 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 541 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for devops basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -127,9 +127,9 @@ You get at the end: the devops basics work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Manual production edits are incidents waiting for a witness.
-- If only one person can deploy, that is the risk.
-- Teach the reflex: automated deploy, tested restore, logged changes.
+- Rushing past step 1 (environments separated: dev, staging, production with separate secrets and data.) because the output already looks finished.
+- Rushing past step 2 (deploys automated from git with rollback one step.) because the output already looks finished.
+- Rushing past step 3 (infrastructure described in code or runbooks, never only in one head.) because the output already looks finished.
 
 ## If it goes wrong
 

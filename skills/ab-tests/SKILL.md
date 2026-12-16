@@ -15,11 +15,11 @@ Most A/B tests are underpowered stories. Design for a decision before starting.
 
 1. Hypothesis, primary metric and minimum effect written before launch.
 2. Sample size and duration calculated.
-3. no peeking and stopping early on luck.
+3. No peeking and stopping early on luck.
 4. One change per test.
-5. segments defined in advance.
+5. Segments defined in advance.
 6. Ship, iterate or kill based on result.
-7. record it either way.
+7. Record it either way.
 8. Guardrail metrics watched: refunds, complaints, performance.
 
 ## Rules
@@ -41,7 +41,7 @@ Use ab-tests when testing pricing, pages, onboarding or features, or when result
 
 **Who:** Anyone doing this work with an AI agent, especially when testing pricing, pages, onboarding or features, or when results look too good, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 16 method steps below in order, starting with: Hypothesis, primary metric and minimum effect written before launch. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Hypothesis, primary metric and minimum effect written before launch. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when testing pricing, pages, onboarding or features, or when results look too good. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -62,34 +62,33 @@ Read it top to bottom. Each box in ab tests must leave evidence the next box can
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are testing pricing, pages, onboarding or features, or when results look too good. A careful run:
 
-1. Hypothesis, primary metric and minimum effect written before launch.
-2. Sample size and duration calculated.
-3. no peeking and stopping early on luck.
-4. One change per test.
-5. segments defined in advance.
-6. Ship, iterate or kill based on result.
-7. record it either way.
-8. Guardrail metrics watched: refunds, complaints, performance.
+1. Hypothesis, primary metric and minimum effect written before launch.. Evidence noted before moving on.
+2. Sample size and duration calculated.. Evidence noted before moving on.
+3. No peeking and stopping early on luck.. Evidence noted before moving on.
+4. One change per test.. Evidence noted before moving on.
+5. Segments defined in advance.. Evidence noted before moving on.
+6. Ship, iterate or kill based on result.. Evidence noted before moving on.
+7. Record it either way.. Evidence noted before moving on.
 
-The output is the ab tests result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the ab-tests result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Statistical significance is not business significance.
-- Testing tiny traffic produces confident nonsense.
-- Teach the reflex: hypothesis first, powered, decided.
+- Ignoring this rule: statistical significance is not business significance.
+- Ignoring this rule: testing tiny traffic produces confident nonsense.
+- Ignoring this rule: teach the reflex: hypothesis first, powered, decided.
 
 ## Finish checklist
 
 - [ ] Hypothesis primary metric and minimum effe
 - [ ] Sample size and duration calculated
-- [ ] no peeking and stopping early on luck
+- [ ] No peeking and stopping early on luck
 - [ ] One change per test
-- [ ] segments defined in advance
+- [ ] Segments defined in advance
 - [ ] Ship iterate or kill based on result
-- [ ] record it either way
+- [ ] Record it either way
 - [ ] Guardrail metrics watched
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -99,13 +98,13 @@ The output is the ab tests result plus its evidence trail: checked, changed, sti
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 16. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 19. Description length: 522 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 521 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ab tests: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -130,9 +129,9 @@ You get at the end: the ab tests work finished, proof it was checked live, open 
 
 ## Common mistakes
 
-- Statistical significance is not business significance.
-- Testing tiny traffic produces confident nonsense.
-- Teach the reflex: hypothesis first, powered, decided.
+- Rushing past step 1 (hypothesis, primary metric and minimum effect written before launch.) because the output already looks finished.
+- Rushing past step 2 (sample size and duration calculated.) because the output already looks finished.
+- Rushing past step 3 (no peeking and stopping early on luck.) because the output already looks finished.
 
 ## If it goes wrong
 

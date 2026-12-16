@@ -15,12 +15,12 @@ Refactoring changes structure, not behaviour. Prove behaviour stayed.
 
 1. Tests or characterisation checks before touching.
 2. Small steps, each committed green.
-3. never refactor and feature in one change.
+3. Never refactor and feature in one change.
 4. Rename and extract before rewriting.
-5. deletion is the best refactor.
+5. Deletion is the best refactor.
 6. Review diff for accidental behaviour changes line by line.
 7. Stop when the next feature is easier.
-8. perfection is not the goal.
+8. Perfection is not the goal.
 
 ## Rules
 
@@ -41,7 +41,7 @@ Use refactor-safe when cleaning legacy areas, preparing features, or when AI rew
 
 **Who:** Anyone doing this work with an AI agent, especially when cleaning legacy areas, preparing features, or when AI rewrites large code unsupervised, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 16 method steps below in order, starting with: Tests or characterisation checks before touching. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Tests or characterisation checks before touching. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when cleaning legacy areas, preparing features, or when AI rewrites large code unsupervised. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -62,35 +62,34 @@ Read it top to bottom. Each box in refactor safe must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are cleaning legacy areas, preparing features, or when AI rewrites large code unsupervised. A careful run:
 
-1. Tests or characterisation checks before touching.
-2. Small steps, each committed green.
-3. never refactor and feature in one change.
-4. Rename and extract before rewriting.
-5. deletion is the best refactor.
-6. Review diff for accidental behaviour changes line by line.
-7. Stop when the next feature is easier.
-8. perfection is not the goal.
+1. Tests or characterisation checks before touching.. Evidence noted before moving on.
+2. Small steps, each committed green.. Evidence noted before moving on.
+3. Never refactor and feature in one change.. Evidence noted before moving on.
+4. Rename and extract before rewriting.. Evidence noted before moving on.
+5. Deletion is the best refactor.. Evidence noted before moving on.
+6. Review diff for accidental behaviour changes line by line.. Evidence noted before moving on.
+7. Stop when the next feature is easier.. Evidence noted before moving on.
 
-The output is the refactor safe result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the refactor-safe result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Big-bang rewrites fail quietly for months.
-- No tests means refactor is gambling.
-- Teach the reflex: tests first, small steps, behaviour proven.
+- Ignoring this rule: big-bang rewrites fail quietly for months.
+- Ignoring this rule: no tests means refactor is gambling.
+- Ignoring this rule: teach the reflex: tests first, small steps, behaviour proven.
 
 ## Finish checklist
 
 - [ ] Tests or characterisation checks before to
 - [ ] Small steps each committed green
-- [ ] never refactor and feature in one change
+- [ ] Never refactor and feature in one change
 - [ ] Rename and extract before rewriting
-- [ ] deletion is the best refactor
+- [ ] Deletion is the best refactor
 - [ ] Review diff for accidental behaviour chang
 - [ ] Stop when the next feature is easier
-- [ ] perfection is not the goal
+- [ ] Perfection is not the goal
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,13 +98,13 @@ The output is the refactor safe result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 16. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 19. Description length: 522 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 521 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for refactor safe: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -130,9 +129,9 @@ You get at the end: the refactor safe work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Big-bang rewrites fail quietly for months.
-- No tests means refactor is gambling.
-- Teach the reflex: tests first, small steps, behaviour proven.
+- Rushing past step 1 (tests or characterisation checks before touching.) because the output already looks finished.
+- Rushing past step 2 (small steps, each committed green.) because the output already looks finished.
+- Rushing past step 3 (never refactor and feature in one change.) because the output already looks finished.
 
 ## If it goes wrong
 

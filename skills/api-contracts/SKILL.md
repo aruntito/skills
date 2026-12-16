@@ -39,7 +39,7 @@ Use api-contracts when creating endpoints, changing request or response shapes, 
 
 **Who:** Anyone doing this work with an AI agent, especially when creating endpoints, changing request or response shapes, versioning, or integrating a third-party API, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Define the contract first:** inputs, outputs, errors, status codes, examples for each. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Define the contract first:** inputs, outputs, errors, status codes, examples for each. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when creating endpoints, changing request or response shapes, versioning, or integrating a third-party API. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in api contracts must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are creating endpoints, changing request or response shapes, versioning, or integrating a third-party API. A careful run:
 
-1. **Define the contract first:** inputs, outputs, errors, status codes, examples for each.
-2. **Errors are part of the contract:** stable codes, plain messages, no stack traces to clients.
-3. Additive changes are safe; renames, removals and type changes are breaking. Version them.
-4. Validate at the boundary, trust nothing from the client, return the exact field that failed.
-5. Paginate lists, cap payloads, and make writes idempotent where retries happen.
-6. Document with real examples and test the contract, not just the handler.
+1. **Define the contract first:** inputs, outputs, errors, status codes, examples for each.. Evidence noted before moving on.
+2. **Errors are part of the contract:** stable codes, plain messages, no stack traces to clients.. Evidence noted before moving on.
+3. Additive changes are safe; renames, removals and type changes are breaking. Version them.. Evidence noted before moving on.
+4. Validate at the boundary, trust nothing from the client, return the exact field that failed.. Evidence noted before moving on.
+5. Paginate lists, cap payloads, and make writes idempotent where retries happen.. Evidence noted before moving on.
+6. Document with real examples and test the contract, not just the handler.. Evidence noted before moving on.
 
-The output is the api contracts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the api-contracts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Never change a shipped field's meaning to fix a bug; add the new field.
-- If consumers exist, the changelog entry is part of the change.
-- Teach the reflex: contract first, code second, breaking changes versioned.
+- Ignoring this rule: never change a shipped field's meaning to fix a bug; add the new field.
+- Ignoring this rule: if consumers exist, the changelog entry is part of the change.
+- Ignoring this rule: teach the reflex: contract first, code second, breaking changes versioned.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the api contracts result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 538 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 537 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for api contracts: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the api contracts work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Never change a shipped field's meaning to fix a bug; add the new field.
-- If consumers exist, the changelog entry is part of the change.
-- Teach the reflex: contract first, code second, breaking changes versioned.
+- Rushing past step 1 (**Define the contract first:** inputs, outputs, errors, status codes, examples for each.) because the output already looks finished.
+- Rushing past step 2 (**Errors are part of the contract:** stable codes, plain messages, no stack traces to clients.) because the output already looks finished.
+- Rushing past step 3 (additive changes are safe; renames, removals and type changes are breaking. Version them.) because the output already looks finished.
 
 ## If it goes wrong
 

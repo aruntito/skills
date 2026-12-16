@@ -14,10 +14,10 @@ Payments fail in more ways than success. Design every failure path first.
 ## The method
 
 1. Use hosted checkout or proven SDKs.
-2. never touch raw card data.
+2. Never touch raw card data.
 3. Webhooks verified by signature, idempotent, reconciled against orders daily.
 4. States explicit: pending, paid, failed, refunded, disputed.
-5. never guess from redirects.
+5. Never guess from redirects.
 6. Test failure modes: decline, timeout, duplicate webhook, partial refund.
 7. Receipts, invoices, tax and refund policy clear before launch.
 
@@ -40,7 +40,7 @@ Use payments when adding checkout, subscriptions, refunds, webhooks or choosing 
 
 **Who:** Anyone doing this work with an AI agent, especially when adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Use hosted checkout or proven SDKs. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Use hosted checkout or proven SDKs. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -61,31 +61,31 @@ Read it top to bottom. Each box in payments must leave evidence the next box can
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway. A careful run:
 
-1. Use hosted checkout or proven SDKs.
-2. never touch raw card data.
-3. Webhooks verified by signature, idempotent, reconciled against orders daily.
-4. States explicit: pending, paid, failed, refunded, disputed.
-5. never guess from redirects.
-6. Test failure modes: decline, timeout, duplicate webhook, partial refund.
-7. Receipts, invoices, tax and refund policy clear before launch.
+1. Use hosted checkout or proven SDKs.. Evidence noted before moving on.
+2. Never touch raw card data.. Evidence noted before moving on.
+3. Webhooks verified by signature, idempotent, reconciled against orders daily.. Evidence noted before moving on.
+4. States explicit: pending, paid, failed, refunded, disputed.. Evidence noted before moving on.
+5. Never guess from redirects.. Evidence noted before moving on.
+6. Test failure modes: decline, timeout, duplicate webhook, partial refund.. Evidence noted before moving on.
+7. Receipts, invoices, tax and refund policy clear before launch.. Evidence noted before moving on.
 
 The output is the payments result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A success redirect is not proof of payment.
-- Reconciliation catches what dashboards hide.
-- Teach the reflex: webhook truth, idempotent, reconciled.
+- Ignoring this rule: a success redirect is not proof of payment.
+- Ignoring this rule: reconciliation catches what dashboards hide.
+- Ignoring this rule: teach the reflex: webhook truth, idempotent, reconciled.
 
 ## Finish checklist
 
 - [ ] Use hosted checkout or proven SDKs
-- [ ] never touch raw card data
+- [ ] Never touch raw card data
 - [ ] Webhooks verified by signature idempotent
 - [ ] States explicit
-- [ ] never guess from redirects
+- [ ] Never guess from redirects
 - [ ] Test failure modes
 - [ ] Receipts invoices tax and refund policy cl
 - [ ] Result verified against the original request, not against effort spent
@@ -96,13 +96,13 @@ The output is the payments result plus its evidence trail: checked, changed, sti
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 506 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 505 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for payments: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -127,9 +127,9 @@ You get at the end: the payments work finished, proof it was checked live, open 
 
 ## Common mistakes
 
-- A success redirect is not proof of payment.
-- Reconciliation catches what dashboards hide.
-- Teach the reflex: webhook truth, idempotent, reconciled.
+- Rushing past step 1 (use hosted checkout or proven SDKs.) because the output already looks finished.
+- Rushing past step 2 (never touch raw card data.) because the output already looks finished.
+- Rushing past step 3 (webhooks verified by signature, idempotent, reconciled against orders daily.) because the output already looks finished.
 
 ## If it goes wrong
 

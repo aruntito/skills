@@ -14,14 +14,14 @@ Automate the boring, keep humans on judgement. In that order.
 ## The method
 
 1. List recurring tasks with time cost.
-2. automate highest repeat first.
+2. Automate highest repeat first.
 3. Document manual process before automating it.
-4. automation of chaos is faster chaos.
+4. Automation of chaos is faster chaos.
 5. Human approval gates on money, messages and irreversible steps.
 6. Logs and failure alerts.
-7. silent automation fails silently.
+7. Silent automation fails silently.
 8. Review automations quarterly.
-9. delete obsolete ones.
+9. Delete obsolete ones.
 
 ## Rules
 
@@ -42,7 +42,7 @@ Use automate when tasks repeat weekly, manual copying between tools, or deciding
 
 **Who:** Anyone doing this work with an AI agent, especially when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 18 method steps below in order, starting with: List recurring tasks with time cost. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: List recurring tasks with time cost. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -63,37 +63,35 @@ Read it top to bottom. Each box in automate must leave evidence the next box can
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. A careful run:
 
-1. List recurring tasks with time cost.
-2. automate highest repeat first.
-3. Document manual process before automating it.
-4. automation of chaos is faster chaos.
-5. Human approval gates on money, messages and irreversible steps.
-6. Logs and failure alerts.
-7. silent automation fails silently.
-8. Review automations quarterly.
-9. delete obsolete ones.
+1. List recurring tasks with time cost.. Evidence noted before moving on.
+2. Automate highest repeat first.. Evidence noted before moving on.
+3. Document manual process before automating it.. Evidence noted before moving on.
+4. Automation of chaos is faster chaos.. Evidence noted before moving on.
+5. Human approval gates on money, messages and irreversible steps.. Evidence noted before moving on.
+6. Logs and failure alerts.. Evidence noted before moving on.
+7. Silent automation fails silently.. Evidence noted before moving on.
 
 The output is the automate result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- If it runs once, do it manually well.
-- Automation without monitoring is delegation without supervision.
-- Teach the reflex: repeat cost ranked, gates kept, failures loud.
+- Ignoring this rule: if it runs once, do it manually well.
+- Ignoring this rule: automation without monitoring is delegation without supervision.
+- Ignoring this rule: teach the reflex: repeat cost ranked, gates kept, failures loud.
 
 ## Finish checklist
 
 - [ ] List recurring tasks with time cost
-- [ ] automate highest repeat first
+- [ ] Automate highest repeat first
 - [ ] Document manual process before automating
-- [ ] automation of chaos is faster chaos
+- [ ] Automation of chaos is faster chaos
 - [ ] Human approval gates on money messages and
 - [ ] Logs and failure alerts
-- [ ] silent automation fails silently
+- [ ] Silent automation fails silently
 - [ ] Review automations quarterly
-- [ ] delete obsolete ones
+- [ ] Delete obsolete ones
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -102,13 +100,13 @@ The output is the automate result plus its evidence trail: checked, changed, sti
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 18. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 21. Description length: 507 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 12. Description length: 506 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for automate: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -133,9 +131,9 @@ You get at the end: the automate work finished, proof it was checked live, open 
 
 ## Common mistakes
 
-- If it runs once, do it manually well.
-- Automation without monitoring is delegation without supervision.
-- Teach the reflex: repeat cost ranked, gates kept, failures loud.
+- Rushing past step 1 (list recurring tasks with time cost.) because the output already looks finished.
+- Rushing past step 2 (automate highest repeat first.) because the output already looks finished.
+- Rushing past step 3 (document manual process before automating it.) because the output already looks finished.
 
 ## If it goes wrong
 

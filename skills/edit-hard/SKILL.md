@@ -39,7 +39,7 @@ Use edit-hard when a draft is long, soft, repetitive or corporate, before publis
 
 **Who:** Anyone doing this work with an AI agent, especially when a draft is long, soft, repetitive or corporate, before publishing posts, pages, emails or documents, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Cut the first paragraph and see if anything is lost. Usually it was throat-clearing. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Cut the first paragraph and see if anything is lost. Usually it was throat-clearing. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when a draft is long, soft, repetitive or corporate, before publishing posts, pages, emails or documents. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in edit hard must leave evidence the next box ca
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are a draft is long, soft, repetitive or corporate, before publishing posts, pages, emails or documents. A careful run:
 
-1. Cut the first paragraph and see if anything is lost. Usually it was throat-clearing.
-2. One idea per sentence, one point per paragraph, strongest line first.
-3. **Delete filler:** really, just, very, in order to, due to the fact that.
-4. Replace abstractions with the concrete thing: numbers, names, examples.
-5. Read it aloud. Where you stumble, the reader stops.
-6. End on the point, not a summary of the point.
+1. Cut the first paragraph and see if anything is lost. Usually it was throat-clearing.. Evidence noted before moving on.
+2. One idea per sentence, one point per paragraph, strongest line first.. Evidence noted before moving on.
+3. **Delete filler:** really, just, very, in order to, due to the fact that.. Evidence noted before moving on.
+4. Replace abstractions with the concrete thing: numbers, names, examples.. Evidence noted before moving on.
+5. Read it aloud. Where you stumble, the reader stops.. Evidence noted before moving on.
+6. End on the point, not a summary of the point.. Evidence noted before moving on.
 
-The output is the edit hard result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the edit-hard result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Shorter is not the goal; nothing removable left is the goal.
-- Never edit out the facts to save space; edit out the wrapping.
-- Teach the reflex: cut until removal hurts.
+- Ignoring this rule: shorter is not the goal; nothing removable left is the goal.
+- Ignoring this rule: never edit out the facts to save space; edit out the wrapping.
+- Ignoring this rule: teach the reflex: cut until removal hurts.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the edit hard result plus its evidence trail: checked, changed, st
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 572 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 571 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for edit hard: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the edit hard work finished, proof it was checked live, open
 
 ## Common mistakes
 
-- Shorter is not the goal; nothing removable left is the goal.
-- Never edit out the facts to save space; edit out the wrapping.
-- Teach the reflex: cut until removal hurts.
+- Rushing past step 1 (cut the first paragraph and see if anything is lost. Usually it was throat-clearing.) because the output already looks finished.
+- Rushing past step 2 (one idea per sentence, one point per paragraph, strongest line first.) because the output already looks finished.
+- Rushing past step 3 (**Delete filler:** really, just, very, in order to, due to the fact that.) because the output already looks finished.
 
 ## If it goes wrong
 

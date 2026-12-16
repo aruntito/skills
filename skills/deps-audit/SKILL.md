@@ -39,7 +39,7 @@ Use deps-audit when adding packages, updating libraries, reviewing lockfiles, or
 
 **Who:** Anyone doing this work with an AI agent, especially when adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Prefer fewer, maintained dependencies; every package is attack surface and maintenance. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Prefer fewer, maintained dependencies; every package is attack surface and maintenance. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in deps audit must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. A careful run:
 
-1. Prefer fewer, maintained dependencies; every package is attack surface and maintenance.
-2. Pin versions with a lockfile; review updates like code, changelogs first.
-3. Run vulnerability scanning in CI; fix criticals on a clock, not someday.
-4. Check new packages: maintainer, downloads, last release, install scripts, licence.
-5. Remove unused dependencies; dead packages still carry live CVEs.
-6. Know your transitive tree; the riskiest code is the code you never chose directly.
+1. Prefer fewer, maintained dependencies; every package is attack surface and maintenance.. Evidence noted before moving on.
+2. Pin versions with a lockfile; review updates like code, changelogs first.. Evidence noted before moving on.
+3. Run vulnerability scanning in CI; fix criticals on a clock, not someday.. Evidence noted before moving on.
+4. Check new packages: maintainer, downloads, last release, install scripts, licence.. Evidence noted before moving on.
+5. Remove unused dependencies; dead packages still carry live CVEs.. Evidence noted before moving on.
+6. Know your transitive tree; the riskiest code is the code you never chose directly.. Evidence noted before moving on.
 
-The output is the deps audit result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the deps-audit result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A package with install scripts runs code on your machine by design. Read before trusting.
-- Updating everything blindly and never updating are both failures.
-- Teach the reflex: fewer deps, pinned, scanned, reviewed.
+- Ignoring this rule: a package with install scripts runs code on your machine by design. Read before trusting.
+- Ignoring this rule: updating everything blindly and never updating are both failures.
+- Ignoring this rule: teach the reflex: fewer deps, pinned, scanned, reviewed.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the deps audit result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 510 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 509 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for deps audit: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the deps audit work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- A package with install scripts runs code on your machine by design. Read before trusting.
-- Updating everything blindly and never updating are both failures.
-- Teach the reflex: fewer deps, pinned, scanned, reviewed.
+- Rushing past step 1 (prefer fewer, maintained dependencies; every package is attack surface and maintenance.) because the output already looks finished.
+- Rushing past step 2 (pin versions with a lockfile; review updates like code, changelogs first.) because the output already looks finished.
+- Rushing past step 3 (run vulnerability scanning in CI; fix criticals on a clock, not someday.) because the output already looks finished.
 
 ## If it goes wrong
 

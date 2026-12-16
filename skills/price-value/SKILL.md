@@ -39,7 +39,7 @@ Use price-value when setting or raising prices, packaging plans, discounting, or
 
 **Who:** Anyone doing this work with an AI agent, especially when setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Know your floor: full cost per customer including support, fees and your time. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Know your floor: full cost per customer including support, fees and your time. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in price value must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. A careful run:
 
-1. Know your floor: full cost per customer including support, fees and your time.
-2. Price the outcome the buyer gets, anchored against their alternative, not your hours.
-3. Package by value tiers; make the middle tier the obvious choice.
-4. Discounts trade for something: commitment, volume, prepay. Never free.
-5. Raise prices for new customers first; measure churn before rolling wider.
-6. Say the price plainly with what is included. Hidden pricing reads as fear.
+1. Know your floor: full cost per customer including support, fees and your time.. Evidence noted before moving on.
+2. Price the outcome the buyer gets, anchored against their alternative, not your hours.. Evidence noted before moving on.
+3. Package by value tiers; make the middle tier the obvious choice.. Evidence noted before moving on.
+4. Discounts trade for something: commitment, volume, prepay. Never free.. Evidence noted before moving on.
+5. Raise prices for new customers first; measure churn before rolling wider.. Evidence noted before moving on.
+6. Say the price plainly with what is included. Hidden pricing reads as fear.. Evidence noted before moving on.
 
-The output is the price value result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the price-value result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Copying a competitor's price copies their costs and strategy too.
-- Cheap attracts the most expensive customers.
-- Teach the reflex: floor from costs, ceiling from value.
+- Ignoring this rule: copying a competitor's price copies their costs and strategy too.
+- Ignoring this rule: cheap attracts the most expensive customers.
+- Ignoring this rule: teach the reflex: floor from costs, ceiling from value.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the price value result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 546 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 545 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for price value: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the price value work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Copying a competitor's price copies their costs and strategy too.
-- Cheap attracts the most expensive customers.
-- Teach the reflex: floor from costs, ceiling from value.
+- Rushing past step 1 (know your floor: full cost per customer including support, fees and your time.) because the output already looks finished.
+- Rushing past step 2 (price the outcome the buyer gets, anchored against their alternative, not your hours.) because the output already looks finished.
+- Rushing past step 3 (package by value tiers; make the middle tier the obvious choice.) because the output already looks finished.
 
 ## If it goes wrong
 

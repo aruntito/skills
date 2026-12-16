@@ -16,14 +16,14 @@ Search is a promise: type what you want, get it. Broken search reads as broken p
 1. Index titles, synonyms and common misspellings from real queries.
 2. Zero results page suggests alternatives, never dead-ends.
 3. Filters reflect actual inventory.
-4. counts shown honestly.
+4. Counts shown honestly.
 5. Relevance tuned with logged queries weekly.
 6. Fast: results under a second, debounced, cached popular queries.
 
 ## Rules
 
 - Log every zero-result query.
-- it is a product roadmap.
+- It is a product roadmap.
 - Paid placement labelled, never disguised as relevance.
 - Teach the reflex: synonyms, zero-result rescue, query logs.
 
@@ -40,7 +40,7 @@ Use search-works when adding product search, site search, filters or fixing zero
 
 **Who:** Anyone doing this work with an AI agent, especially when adding product search, site search, filters or fixing zero-result and irrelevant-result problems, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Index titles, synonyms and common misspellings from real queries. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Index titles, synonyms and common misspellings from real queries. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding product search, site search, filters or fixing zero-result and irrelevant-result problems. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -61,30 +61,30 @@ Read it top to bottom. Each box in search works must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding product search, site search, filters or fixing zero-result and irrelevant-result problems. A careful run:
 
-1. Index titles, synonyms and common misspellings from real queries.
-2. Zero results page suggests alternatives, never dead-ends.
-3. Filters reflect actual inventory.
-4. counts shown honestly.
-5. Relevance tuned with logged queries weekly.
-6. Fast: results under a second, debounced, cached popular queries.
+1. Index titles, synonyms and common misspellings from real queries.. Evidence noted before moving on.
+2. Zero results page suggests alternatives, never dead-ends.. Evidence noted before moving on.
+3. Filters reflect actual inventory.. Evidence noted before moving on.
+4. Counts shown honestly.. Evidence noted before moving on.
+5. Relevance tuned with logged queries weekly.. Evidence noted before moving on.
+6. Fast: results under a second, debounced, cached popular queries.. Evidence noted before moving on.
 
-The output is the search works result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the search-works result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Log every zero-result query.
-- it is a product roadmap.
-- Paid placement labelled, never disguised as relevance.
-- Teach the reflex: synonyms, zero-result rescue, query logs.
+- Ignoring this rule: log every zero-result query.
+- Ignoring this rule: it is a product roadmap.
+- Ignoring this rule: paid placement labelled, never disguised as relevance.
+- Ignoring this rule: teach the reflex: synonyms, zero-result rescue, query logs.
 
 ## Finish checklist
 
 - [ ] Index titles synonyms and common misspelli
 - [ ] Zero results page suggests alternatives ne
 - [ ] Filters reflect actual inventory
-- [ ] counts shown honestly
+- [ ] Counts shown honestly
 - [ ] Relevance tuned with logged queries weekly
 - [ ] Fast
 - [ ] Result verified against the original request, not against effort spent
@@ -95,13 +95,13 @@ The output is the search works result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 533 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 532 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for search works: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -126,9 +126,9 @@ You get at the end: the search works work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Log every zero-result query.
-- it is a product roadmap.
-- Paid placement labelled, never disguised as relevance.
+- Rushing past step 1 (index titles, synonyms and common misspellings from real queries.) because the output already looks finished.
+- Rushing past step 2 (zero results page suggests alternatives, never dead-ends.) because the output already looks finished.
+- Rushing past step 3 (filters reflect actual inventory.) because the output already looks finished.
 
 ## If it goes wrong
 

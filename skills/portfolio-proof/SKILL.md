@@ -39,7 +39,7 @@ Use portfolio-proof when job hunting, freelancing, applying, or when work exists
 
 **Who:** Anyone doing this work with an AI agent, especially when job hunting, freelancing, applying, or when work exists but nobody can see or verify it, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Lead with outcomes and links: live product, repo, numbers with sources. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Lead with outcomes and links: live product, repo, numbers with sources. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in portfolio proof must leave evidence the next 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are job hunting, freelancing, applying, or when work exists but nobody can see or verify it. A careful run:
 
-1. Lead with outcomes and links: live product, repo, numbers with sources.
-2. State your role precisely; team work credited honestly builds trust.
-3. Show process briefly: problem, decisions, trade-offs, result.
-4. Private work described by scope and impact without leaking confidential detail.
-5. Keep it current; stale portfolios argue against you.
-6. Never invent employers, metrics, degrees or testimonials.
+1. Lead with outcomes and links: live product, repo, numbers with sources.. Evidence noted before moving on.
+2. State your role precisely; team work credited honestly builds trust.. Evidence noted before moving on.
+3. Show process briefly: problem, decisions, trade-offs, result.. Evidence noted before moving on.
+4. Private work described by scope and impact without leaking confidential detail.. Evidence noted before moving on.
+5. Keep it current; stale portfolios argue against you.. Evidence noted before moving on.
+6. Never invent employers, metrics, degrees or testimonials.. Evidence noted before moving on.
 
-The output is the portfolio proof result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the portfolio-proof result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A portfolio of tutorials proves you can follow, not build.
-- Verifiable proof beats adjectives every time.
-- Teach the reflex: outcome, role, evidence, current.
+- Ignoring this rule: a portfolio of tutorials proves you can follow, not build.
+- Ignoring this rule: verifiable proof beats adjectives every time.
+- Ignoring this rule: teach the reflex: outcome, role, evidence, current.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the portfolio proof result plus its evidence trail: checked, chang
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 507 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 506 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for portfolio proof: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the portfolio proof work finished, proof it was checked live
 
 ## Common mistakes
 
-- A portfolio of tutorials proves you can follow, not build.
-- Verifiable proof beats adjectives every time.
-- Teach the reflex: outcome, role, evidence, current.
+- Rushing past step 1 (lead with outcomes and links: live product, repo, numbers with sources.) because the output already looks finished.
+- Rushing past step 2 (state your role precisely; team work credited honestly builds trust.) because the output already looks finished.
+- Rushing past step 3 (show process briefly: problem, decisions, trade-offs, result.) because the output already looks finished.
 
 ## If it goes wrong
 

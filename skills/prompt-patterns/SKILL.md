@@ -39,7 +39,7 @@ Use prompt-patterns when proven prompt patterns for reliable AI output. Use when
 
 **Who:** Anyone doing this work with an AI agent, especially when proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Role, task, context, constraints, format, examples: the reliable skeleton. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Role, task, context, constraints, format, examples: the reliable skeleton. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in prompt patterns must leave evidence the next 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. A careful run:
 
-1. Role, task, context, constraints, format, examples: the reliable skeleton.
-2. Few-shot examples beat long explanations of style or format.
-3. Ask for structured output when software consumes it; validate the structure.
-4. Chain big tasks into steps with checks between, not one mega prompt.
-5. Test prompts like code: cases, expected output, regression on change.
-6. Version prompts; silent edits change behaviour invisibly.
+1. Role, task, context, constraints, format, examples: the reliable skeleton.. Evidence noted before moving on.
+2. Few-shot examples beat long explanations of style or format.. Evidence noted before moving on.
+3. Ask for structured output when software consumes it; validate the structure.. Evidence noted before moving on.
+4. Chain big tasks into steps with checks between, not one mega prompt.. Evidence noted before moving on.
+5. Test prompts like code: cases, expected output, regression on change.. Evidence noted before moving on.
+6. Version prompts; silent edits change behaviour invisibly.. Evidence noted before moving on.
 
-The output is the prompt patterns result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the prompt-patterns result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A prompt that worked once in chat is not a production prompt.
-- Examples are the strongest instruction you can give.
-- Teach the reflex: skeleton, examples, structure, tests.
+- Ignoring this rule: a prompt that worked once in chat is not a production prompt.
+- Ignoring this rule: examples are the strongest instruction you can give.
+- Ignoring this rule: teach the reflex: skeleton, examples, structure, tests.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the prompt patterns result plus its evidence trail: checked, chang
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 606 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 605 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for prompt patterns: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the prompt patterns work finished, proof it was checked live
 
 ## Common mistakes
 
-- A prompt that worked once in chat is not a production prompt.
-- Examples are the strongest instruction you can give.
-- Teach the reflex: skeleton, examples, structure, tests.
+- Rushing past step 1 (role, task, context, constraints, format, examples: the reliable skeleton.) because the output already looks finished.
+- Rushing past step 2 (few-shot examples beat long explanations of style or format.) because the output already looks finished.
+- Rushing past step 3 (ask for structured output when software consumes it; validate the structure.) because the output already looks finished.
 
 ## If it goes wrong
 

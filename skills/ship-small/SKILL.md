@@ -39,7 +39,7 @@ Use ship-small when a project, feature or launch keeps growing, deadlines slip, 
 
 **Who:** Anyone doing this work with an AI agent, especially when a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Define the smallest version a real user can use end to end, then cut everything else to a later list. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Define the smallest version a real user can use end to end, then cut everything else to a later list. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in ship small must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. A careful run:
 
-1. Define the smallest version a real user can use end to end, then cut everything else to a later list.
-2. One audience, one core action, one success signal for v1.
-3. Timebox the slice; scope flexes, the date teaches.
-4. Ship behind a flag or to a small group when risk is real.
-5. Polish the core path, rough edges elsewhere are labelled honestly.
-6. Learn from the slice before building the next one; plans change with evidence.
+1. Define the smallest version a real user can use end to end, then cut everything else to a later list.. Evidence noted before moving on.
+2. One audience, one core action, one success signal for v1.. Evidence noted before moving on.
+3. Timebox the slice; scope flexes, the date teaches.. Evidence noted before moving on.
+4. Ship behind a flag or to a small group when risk is real.. Evidence noted before moving on.
+5. Polish the core path, rough edges elsewhere are labelled honestly.. Evidence noted before moving on.
+6. Learn from the slice before building the next one; plans change with evidence.. Evidence noted before moving on.
 
-The output is the ship small result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the ship-small result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Perfect and unshipped loses to good and used, every time.
-- Cutting scope is not cutting quality on what remains.
-- Teach the reflex: smallest end-to-end slice, ship, learn.
+- Ignoring this rule: perfect and unshipped loses to good and used, every time.
+- Ignoring this rule: cutting scope is not cutting quality on what remains.
+- Ignoring this rule: teach the reflex: smallest end-to-end slice, ship, learn.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the ship small result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 610 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 609 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ship small: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the ship small work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- Perfect and unshipped loses to good and used, every time.
-- Cutting scope is not cutting quality on what remains.
-- Teach the reflex: smallest end-to-end slice, ship, learn.
+- Rushing past step 1 (define the smallest version a real user can use end to end, then cut everything else to a later list.) because the output already looks finished.
+- Rushing past step 2 (one audience, one core action, one success signal for v1.) because the output already looks finished.
+- Rushing past step 3 (timebox the slice; scope flexes, the date teaches.) because the output already looks finished.
 
 ## If it goes wrong
 

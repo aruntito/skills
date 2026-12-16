@@ -39,7 +39,7 @@ Use secrets-safe when setting up env vars, CI secrets, API keys, sharing credent
 
 **Who:** Anyone doing this work with an AI agent, especially when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in secrets safe must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. A careful run:
 
-1. Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots.
-2. One secret per environment and purpose; production keys never on laptops.
-3. Least privilege and expiry on every key; unused keys get deleted.
-4. Rotate on people leaving, suspected exposure, or anything pasted somewhere public.
-5. Scan repos and history for committed secrets; rotation first, cleanup second.
-6. Share access, not values: invite to the vault instead of sending the password.
+1. Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots.. Evidence noted before moving on.
+2. One secret per environment and purpose; production keys never on laptops.. Evidence noted before moving on.
+3. Least privilege and expiry on every key; unused keys get deleted.. Evidence noted before moving on.
+4. Rotate on people leaving, suspected exposure, or anything pasted somewhere public.. Evidence noted before moving on.
+5. Scan repos and history for committed secrets; rotation first, cleanup second.. Evidence noted before moving on.
+6. Share access, not values: invite to the vault instead of sending the password.. Evidence noted before moving on.
 
-The output is the secrets safe result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the secrets-safe result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Deleting a leaked key from git history does not unleak it. Rotate.
-- If an AI or tool asks for a raw secret in chat, refuse and use secure entry.
-- Teach the reflex: vault, least privilege, rotate on exposure.
+- Ignoring this rule: deleting a leaked key from git history does not unleak it. Rotate.
+- Ignoring this rule: if an AI or tool asks for a raw secret in chat, refuse and use secure entry.
+- Ignoring this rule: teach the reflex: vault, least privilege, rotate on exposure.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the secrets safe result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 604 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 603 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for secrets safe: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the secrets safe work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Deleting a leaked key from git history does not unleak it. Rotate.
-- If an AI or tool asks for a raw secret in chat, refuse and use secure entry.
-- Teach the reflex: vault, least privilege, rotate on exposure.
+- Rushing past step 1 (secrets live in a vault or secret manager, never in code, chat, tickets or screenshots.) because the output already looks finished.
+- Rushing past step 2 (one secret per environment and purpose; production keys never on laptops.) because the output already looks finished.
+- Rushing past step 3 (least privilege and expiry on every key; unused keys get deleted.) because the output already looks finished.
 
 ## If it goes wrong
 

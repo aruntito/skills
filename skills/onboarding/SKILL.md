@@ -15,17 +15,17 @@ Users do not owe you setup time. Earn it with early value.
 
 1. Time to first value measured and minimised ruthlessly.
 2. Ask only data needed for that value.
-3. defer the rest.
+3. Defer the rest.
 4. Show progress, allow skip, never trap in tours nobody reads.
 5. Empty states teach the next action with sample data where honest.
 6. Measure step-by-step drop-off.
-7. fix the biggest leak first.
+7. Fix the biggest leak first.
 
 ## Rules
 
 - Onboarding is product, not a tutorial bolted on.
 - Every field costs activation.
-- justify each.
+- Justify each.
 - Teach the reflex: first value fast, ask less, measure leaks.
 
 ## When to use this
@@ -41,7 +41,7 @@ Use onboarding when activation is low, signup drop-off is high, or first-run exp
 
 **Who:** Anyone doing this work with an AI agent, especially when activation is low, signup drop-off is high, or first-run experience feels like a form, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Time to first value measured and minimised ruthlessly. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Time to first value measured and minimised ruthlessly. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when activation is low, signup drop-off is high, or first-run experience feels like a form. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -62,34 +62,34 @@ Read it top to bottom. Each box in onboarding must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are activation is low, signup drop-off is high, or first-run experience feels like a form. A careful run:
 
-1. Time to first value measured and minimised ruthlessly.
-2. Ask only data needed for that value.
-3. defer the rest.
-4. Show progress, allow skip, never trap in tours nobody reads.
-5. Empty states teach the next action with sample data where honest.
-6. Measure step-by-step drop-off.
-7. fix the biggest leak first.
+1. Time to first value measured and minimised ruthlessly.. Evidence noted before moving on.
+2. Ask only data needed for that value.. Evidence noted before moving on.
+3. Defer the rest.. Evidence noted before moving on.
+4. Show progress, allow skip, never trap in tours nobody reads.. Evidence noted before moving on.
+5. Empty states teach the next action with sample data where honest.. Evidence noted before moving on.
+6. Measure step-by-step drop-off.. Evidence noted before moving on.
+7. Fix the biggest leak first.. Evidence noted before moving on.
 
 The output is the onboarding result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Onboarding is product, not a tutorial bolted on.
-- Every field costs activation.
-- justify each.
-- Teach the reflex: first value fast, ask less, measure leaks.
+- Ignoring this rule: onboarding is product, not a tutorial bolted on.
+- Ignoring this rule: every field costs activation.
+- Ignoring this rule: justify each.
+- Ignoring this rule: teach the reflex: first value fast, ask less, measure leaks.
 
 ## Finish checklist
 
 - [ ] Time to first value measured and minimised
 - [ ] Ask only data needed for that value
-- [ ] defer the rest
+- [ ] Defer the rest
 - [ ] Show progress allow skip never trap in tou
 - [ ] Empty states teach the next action with sa
 - [ ] Measure stepbystep dropoff
-- [ ] fix the biggest leak first
+- [ ] Fix the biggest leak first
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -98,13 +98,13 @@ The output is the onboarding result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 539 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 538 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for onboarding: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -129,9 +129,9 @@ You get at the end: the onboarding work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- Onboarding is product, not a tutorial bolted on.
-- Every field costs activation.
-- justify each.
+- Rushing past step 1 (time to first value measured and minimised ruthlessly.) because the output already looks finished.
+- Rushing past step 2 (ask only data needed for that value.) because the output already looks finished.
+- Rushing past step 3 (defer the rest.) because the output already looks finished.
 
 ## If it goes wrong
 

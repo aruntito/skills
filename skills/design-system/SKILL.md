@@ -39,7 +39,7 @@ Use design-system when UI looks inconsistent across pages, starting a product UI
 
 **Who:** Anyone doing this work with an AI agent, especially when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Tokens first: colour, type, spacing, radius, motion as named variables. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Tokens first: colour, type, spacing, radius, motion as named variables. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in design system must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. A careful run:
 
-1. Tokens first: colour, type, spacing, radius, motion as named variables.
-2. One shared header, footer, button, card, form set; pages compose, never restyle.
-3. Light and dark from the same tokens; theme state cached and identical everywhere.
-4. Document usage with do and do-not examples beside each component.
-5. Fix at the shared layer; audit every route after a system change.
-6. Version the system; breaking token changes get migration notes.
+1. Tokens first: colour, type, spacing, radius, motion as named variables.. Evidence noted before moving on.
+2. One shared header, footer, button, card, form set; pages compose, never restyle.. Evidence noted before moving on.
+3. Light and dark from the same tokens; theme state cached and identical everywhere.. Evidence noted before moving on.
+4. Document usage with do and do-not examples beside each component.. Evidence noted before moving on.
+5. Fix at the shared layer; audit every route after a system change.. Evidence noted before moving on.
+6. Version the system; breaking token changes get migration notes.. Evidence noted before moving on.
 
-The output is the design system result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the design-system result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Never substitute designed brand assets with generic recreations.
-- Consistency is a feature users feel before they can name it.
-- Teach the reflex: tokens, shared components, fix at the layer.
+- Ignoring this rule: never substitute designed brand assets with generic recreations.
+- Ignoring this rule: consistency is a feature users feel before they can name it.
+- Ignoring this rule: teach the reflex: tokens, shared components, fix at the layer.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the design system result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 548 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 547 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for design system: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the design system work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Never substitute designed brand assets with generic recreations.
-- Consistency is a feature users feel before they can name it.
-- Teach the reflex: tokens, shared components, fix at the layer.
+- Rushing past step 1 (tokens first: colour, type, spacing, radius, motion as named variables.) because the output already looks finished.
+- Rushing past step 2 (one shared header, footer, button, card, form set; pages compose, never restyle.) because the output already looks finished.
+- Rushing past step 3 (light and dark from the same tokens; theme state cached and identical everywhere.) because the output already looks finished.
 
 ## If it goes wrong
 

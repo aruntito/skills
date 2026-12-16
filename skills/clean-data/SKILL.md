@@ -14,10 +14,10 @@ Cleaning data silently is editing history. Every change needs a trail.
 ## The method
 
 1. Keep raw original untouched.
-2. clean in copies with scripts, not manual edits.
+2. Clean in copies with scripts, not manual edits.
 3. Profile first: missing, duplicates, outliers, format variants counted.
 4. Rules written and repeatable.
-5. ambiguous cases flagged, not guessed.
+5. Ambiguous cases flagged, not guessed.
 6. Validate totals and samples before and after.
 7. Document transformations so anyone can reproduce.
 
@@ -40,7 +40,7 @@ Use clean-data when importing spreadsheets, merging datasets, deduplicating or f
 
 **Who:** Anyone doing this work with an AI agent, especially when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Keep raw original untouched. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Keep raw original untouched. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -61,31 +61,31 @@ Read it top to bottom. Each box in clean data must leave evidence the next box c
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. A careful run:
 
-1. Keep raw original untouched.
-2. clean in copies with scripts, not manual edits.
-3. Profile first: missing, duplicates, outliers, format variants counted.
-4. Rules written and repeatable.
-5. ambiguous cases flagged, not guessed.
-6. Validate totals and samples before and after.
-7. Document transformations so anyone can reproduce.
+1. Keep raw original untouched.. Evidence noted before moving on.
+2. Clean in copies with scripts, not manual edits.. Evidence noted before moving on.
+3. Profile first: missing, duplicates, outliers, format variants counted.. Evidence noted before moving on.
+4. Rules written and repeatable.. Evidence noted before moving on.
+5. Ambiguous cases flagged, not guessed.. Evidence noted before moving on.
+6. Validate totals and samples before and after.. Evidence noted before moving on.
+7. Document transformations so anyone can reproduce.. Evidence noted before moving on.
 
-The output is the clean data result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the clean-data result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Deleting duplicates without a rule deletes customers.
-- Manual spreadsheet fixes do not scale or audit.
-- Teach the reflex: raw preserved, rules scripted, validated.
+- Ignoring this rule: deleting duplicates without a rule deletes customers.
+- Ignoring this rule: manual spreadsheet fixes do not scale or audit.
+- Ignoring this rule: teach the reflex: raw preserved, rules scripted, validated.
 
 ## Finish checklist
 
 - [ ] Keep raw original untouched
-- [ ] clean in copies with scripts not manual ed
+- [ ] Clean in copies with scripts not manual ed
 - [ ] Profile first
 - [ ] Rules written and repeatable
-- [ ] ambiguous cases flagged not guessed
+- [ ] Ambiguous cases flagged not guessed
 - [ ] Validate totals and samples before and aft
 - [ ] Document transformations so anyone can rep
 - [ ] Result verified against the original request, not against effort spent
@@ -96,13 +96,13 @@ The output is the clean data result plus its evidence trail: checked, changed, s
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 478 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 477 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for clean data: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -127,9 +127,9 @@ You get at the end: the clean data work finished, proof it was checked live, ope
 
 ## Common mistakes
 
-- Deleting duplicates without a rule deletes customers.
-- Manual spreadsheet fixes do not scale or audit.
-- Teach the reflex: raw preserved, rules scripted, validated.
+- Rushing past step 1 (keep raw original untouched.) because the output already looks finished.
+- Rushing past step 2 (clean in copies with scripts, not manual edits.) because the output already looks finished.
+- Rushing past step 3 (profile first: missing, duplicates, outliers, format variants counted.) because the output already looks finished.
 
 ## If it goes wrong
 

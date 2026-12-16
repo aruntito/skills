@@ -15,7 +15,7 @@ Realtime is distributed systems wearing a friendly UI.
 
 1. Design for disconnects: reconnect, resync, missed-message catch-up.
 2. Server is source of truth.
-3. client optimism reconciles visibly.
+3. Client optimism reconciles visibly.
 4. Presence and typing are best-effort, never block core flows.
 5. Rate limit and authorise every channel subscription.
 6. Load test connection counts before launch day.
@@ -23,7 +23,7 @@ Realtime is distributed systems wearing a friendly UI.
 ## Rules
 
 - Polling is fine until it is not.
-- measure first.
+- Measure first.
 - Ordering and duplicates handled explicitly.
 - Teach the reflex: disconnect designed, server truth, channels authorised.
 
@@ -40,7 +40,7 @@ Use realtime when adding websockets, live feeds, collaboration or notifications.
 
 **Who:** Anyone doing this work with an AI agent, especially when adding websockets, live feeds, collaboration or notifications, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Design for disconnects: reconnect, resync, missed-message catch-up. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Design for disconnects: reconnect, resync, missed-message catch-up. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding websockets, live feeds, collaboration or notifications. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -61,29 +61,29 @@ Read it top to bottom. Each box in realtime must leave evidence the next box can
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding websockets, live feeds, collaboration or notifications. A careful run:
 
-1. Design for disconnects: reconnect, resync, missed-message catch-up.
-2. Server is source of truth.
-3. client optimism reconciles visibly.
-4. Presence and typing are best-effort, never block core flows.
-5. Rate limit and authorise every channel subscription.
-6. Load test connection counts before launch day.
+1. Design for disconnects: reconnect, resync, missed-message catch-up.. Evidence noted before moving on.
+2. Server is source of truth.. Evidence noted before moving on.
+3. Client optimism reconciles visibly.. Evidence noted before moving on.
+4. Presence and typing are best-effort, never block core flows.. Evidence noted before moving on.
+5. Rate limit and authorise every channel subscription.. Evidence noted before moving on.
+6. Load test connection counts before launch day.. Evidence noted before moving on.
 
 The output is the realtime result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Polling is fine until it is not.
-- measure first.
-- Ordering and duplicates handled explicitly.
-- Teach the reflex: disconnect designed, server truth, channels authorised.
+- Ignoring this rule: polling is fine until it is not.
+- Ignoring this rule: measure first.
+- Ignoring this rule: ordering and duplicates handled explicitly.
+- Ignoring this rule: teach the reflex: disconnect designed, server truth, channels authorised.
 
 ## Finish checklist
 
 - [ ] Design for disconnects
 - [ ] Server is source of truth
-- [ ] client optimism reconciles visibly
+- [ ] Client optimism reconciles visibly
 - [ ] Presence and typing are besteffort never b
 - [ ] Rate limit and authorise every channel sub
 - [ ] Load test connection counts before launch
@@ -95,13 +95,13 @@ The output is the realtime result plus its evidence trail: checked, changed, sti
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 510 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 509 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for realtime: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -126,9 +126,9 @@ You get at the end: the realtime work finished, proof it was checked live, open 
 
 ## Common mistakes
 
-- Polling is fine until it is not.
-- measure first.
-- Ordering and duplicates handled explicitly.
+- Rushing past step 1 (design for disconnects: reconnect, resync, missed-message catch-up.) because the output already looks finished.
+- Rushing past step 2 (server is source of truth.) because the output already looks finished.
+- Rushing past step 3 (client optimism reconciles visibly.) because the output already looks finished.
 
 ## If it goes wrong
 

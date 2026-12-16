@@ -39,7 +39,7 @@ Use learn-building when starting a new field, planning study, or stuck in tutori
 
 **Who:** Anyone doing this work with an AI agent, especially when starting a new field, planning study, or stuck in tutorial loops without output, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Pick one small real project that needs the skill; learn only what it demands, in sequence. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Pick one small real project that needs the skill; learn only what it demands, in sequence. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when starting a new field, planning study, or stuck in tutorial loops without output. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in learn building must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are starting a new field, planning study, or stuck in tutorial loops without output. A careful run:
 
-1. Pick one small real project that needs the skill; learn only what it demands, in sequence.
-2. Ship ugly v1 fast; feedback from a working thing beats perfect notes.
-3. Timebox tutorials: build at least as long as you watch.
-4. Keep a mistakes log; each error becomes a checklist item, then a skill.
-5. Teach or publish what you built; explaining exposes the gaps.
-6. Raise difficulty one variable at a time so failures stay diagnosable.
+1. Pick one small real project that needs the skill; learn only what it demands, in sequence.. Evidence noted before moving on.
+2. Ship ugly v1 fast; feedback from a working thing beats perfect notes.. Evidence noted before moving on.
+3. Timebox tutorials: build at least as long as you watch.. Evidence noted before moving on.
+4. Keep a mistakes log; each error becomes a checklist item, then a skill.. Evidence noted before moving on.
+5. Teach or publish what you built; explaining exposes the gaps.. Evidence noted before moving on.
+6. Raise difficulty one variable at a time so failures stay diagnosable.. Evidence noted before moving on.
 
-The output is the learn building result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the learn-building result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Certificates without artefacts convince nobody, including you.
-- The project list is the curriculum.
-- Teach the reflex: build small, ship, log mistakes, repeat harder.
+- Ignoring this rule: certificates without artefacts convince nobody, including you.
+- Ignoring this rule: the project list is the curriculum.
+- Ignoring this rule: teach the reflex: build small, ship, log mistakes, repeat harder.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the learn building result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 485 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 484 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for learn building: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the learn building work finished, proof it was checked live,
 
 ## Common mistakes
 
-- Certificates without artefacts convince nobody, including you.
-- The project list is the curriculum.
-- Teach the reflex: build small, ship, log mistakes, repeat harder.
+- Rushing past step 1 (pick one small real project that needs the skill; learn only what it demands, in sequence.) because the output already looks finished.
+- Rushing past step 2 (ship ugly v1 fast; feedback from a working thing beats perfect notes.) because the output already looks finished.
+- Rushing past step 3 (timebox tutorials: build at least as long as you watch.) because the output already looks finished.
 
 ## If it goes wrong
 

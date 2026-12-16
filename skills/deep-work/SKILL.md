@@ -15,7 +15,7 @@ Hard problems need hours, not minutes between pings.
 
 1. One deep block daily, calendar-protected, phone elsewhere.
 2. Define the session outcome before starting.
-3. park distractions on paper.
+3. Park distractions on paper.
 4. Batch messages and meetings outside the block.
 5. Shutdown ritual: capture open loops, plan tomorrow first task.
 6. Measure finished hard things, not hours seated.
@@ -24,7 +24,7 @@ Hard problems need hours, not minutes between pings.
 
 - Multitasking is switching with a marketing name.
 - Environment beats willpower.
-- design both.
+- Design both.
 - Teach the reflex: block protected, outcome named, loops captured.
 
 ## When to use this
@@ -40,7 +40,7 @@ Use deep-work when focus is fragmented, notifications rule the schedule, or hard
 
 **Who:** Anyone doing this work with an AI agent, especially when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: One deep block daily, calendar-protected, phone elsewhere. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: One deep block daily, calendar-protected, phone elsewhere. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -61,29 +61,29 @@ Read it top to bottom. Each box in deep work must leave evidence the next box ca
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. A careful run:
 
-1. One deep block daily, calendar-protected, phone elsewhere.
-2. Define the session outcome before starting.
-3. park distractions on paper.
-4. Batch messages and meetings outside the block.
-5. Shutdown ritual: capture open loops, plan tomorrow first task.
-6. Measure finished hard things, not hours seated.
+1. One deep block daily, calendar-protected, phone elsewhere.. Evidence noted before moving on.
+2. Define the session outcome before starting.. Evidence noted before moving on.
+3. Park distractions on paper.. Evidence noted before moving on.
+4. Batch messages and meetings outside the block.. Evidence noted before moving on.
+5. Shutdown ritual: capture open loops, plan tomorrow first task.. Evidence noted before moving on.
+6. Measure finished hard things, not hours seated.. Evidence noted before moving on.
 
-The output is the deep work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the deep-work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Multitasking is switching with a marketing name.
-- Environment beats willpower.
-- design both.
-- Teach the reflex: block protected, outcome named, loops captured.
+- Ignoring this rule: multitasking is switching with a marketing name.
+- Ignoring this rule: environment beats willpower.
+- Ignoring this rule: design both.
+- Ignoring this rule: teach the reflex: block protected, outcome named, loops captured.
 
 ## Finish checklist
 
 - [ ] One deep block daily calendarprotected pho
 - [ ] Define the session outcome before starting
-- [ ] park distractions on paper
+- [ ] Park distractions on paper
 - [ ] Batch messages and meetings outside the bl
 - [ ] Shutdown ritual
 - [ ] Measure finished hard things not hours sea
@@ -95,13 +95,13 @@ The output is the deep work result plus its evidence trail: checked, changed, st
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 546 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 545 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for deep work: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -126,9 +126,9 @@ You get at the end: the deep work work finished, proof it was checked live, open
 
 ## Common mistakes
 
-- Multitasking is switching with a marketing name.
-- Environment beats willpower.
-- design both.
+- Rushing past step 1 (one deep block daily, calendar-protected, phone elsewhere.) because the output already looks finished.
+- Rushing past step 2 (define the session outcome before starting.) because the output already looks finished.
+- Rushing past step 3 (park distractions on paper.) because the output already looks finished.
 
 ## If it goes wrong
 

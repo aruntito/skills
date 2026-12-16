@@ -39,7 +39,7 @@ Use auth-basics when adding login, sessions, tokens, roles, permissions or passw
 
 **Who:** Anyone doing this work with an AI agent, especially when adding login, sessions, tokens, roles, permissions or password flows to an app, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Use a proven provider or library. Never roll your own password hashing, token format or session logic. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Use a proven provider or library. Never roll your own password hashing, token format or session logic. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding login, sessions, tokens, roles, permissions or password flows to an app. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in auth basics must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding login, sessions, tokens, roles, permissions or password flows to an app. A careful run:
 
-1. Use a proven provider or library. Never roll your own password hashing, token format or session logic.
-2. Authentication is who you are; authorisation is what you may do. Check both, on the server, every request.
-3. Hash passwords with a modern algorithm, expire sessions, rotate tokens, revoke on logout and password change.
-4. **Least privilege by default:** roles grant the minimum, admin is explicit and audited.
-5. Rate-limit login and reset flows; reset links expire and work once.
-6. Never put secrets, tokens or personal data in URLs, logs or client storage you do not control.
+1. Use a proven provider or library. Never roll your own password hashing, token format or session logic.. Evidence noted before moving on.
+2. Authentication is who you are; authorisation is what you may do. Check both, on the server, every request.. Evidence noted before moving on.
+3. Hash passwords with a modern algorithm, expire sessions, rotate tokens, revoke on logout and password change.. Evidence noted before moving on.
+4. **Least privilege by default:** roles grant the minimum, admin is explicit and audited.. Evidence noted before moving on.
+5. Rate-limit login and reset flows; reset links expire and work once.. Evidence noted before moving on.
+6. Never put secrets, tokens or personal data in URLs, logs or client storage you do not control.. Evidence noted before moving on.
 
-The output is the auth basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the auth-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Hiding a button is not authorisation. The server decides.
-- Test the negative cases: wrong user, expired token, missing role.
-- Teach the reflex: proven library, server checks, least privilege.
+- Ignoring this rule: hiding a button is not authorisation. The server decides.
+- Ignoring this rule: test the negative cases: wrong user, expired token, missing role.
+- Ignoring this rule: teach the reflex: proven library, server checks, least privilege.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the auth basics result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 567 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 566 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for auth basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the auth basics work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Hiding a button is not authorisation. The server decides.
-- Test the negative cases: wrong user, expired token, missing role.
-- Teach the reflex: proven library, server checks, least privilege.
+- Rushing past step 1 (use a proven provider or library. Never roll your own password hashing, token format or session logic.) because the output already looks finished.
+- Rushing past step 2 (authentication is who you are; authorisation is what you may do. Check both, on the server, every request.) because the output already looks finished.
+- Rushing past step 3 (hash passwords with a modern algorithm, expire sessions, rotate tokens, revoke on logout and password change.) because the output already looks finished.
 
 ## If it goes wrong
 

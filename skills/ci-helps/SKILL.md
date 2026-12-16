@@ -14,12 +14,12 @@ CI people ignore is worse than none; it trains merging red.
 ## The method
 
 1. Fast checks first: lint, types, unit tests in minutes.
-2. slow suites parallelised.
+2. Slow suites parallelised.
 3. Flaky tests quarantined and fixed on a clock, never retried into green.
 4. Required checks protect main.
-5. exact head commit verified, not a stale run.
+5. Exact head commit verified, not a stale run.
 6. Cache dependencies.
-7. measure CI time like product latency.
+7. Measure CI time like product latency.
 8. Failure messages say what broke and where, first line.
 
 ## Rules
@@ -41,7 +41,7 @@ Use ci-helps when builds are slow, flaky or ignored, or adding tests, lint and c
 
 **Who:** Anyone doing this work with an AI agent, especially when builds are slow, flaky or ignored, or adding tests, lint and checks to a repo, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 16 method steps below in order, starting with: Fast checks first: lint, types, unit tests in minutes. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Fast checks first: lint, types, unit tests in minutes. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -62,34 +62,33 @@ Read it top to bottom. Each box in ci helps must leave evidence the next box can
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. A careful run:
 
-1. Fast checks first: lint, types, unit tests in minutes.
-2. slow suites parallelised.
-3. Flaky tests quarantined and fixed on a clock, never retried into green.
-4. Required checks protect main.
-5. exact head commit verified, not a stale run.
-6. Cache dependencies.
-7. measure CI time like product latency.
-8. Failure messages say what broke and where, first line.
+1. Fast checks first: lint, types, unit tests in minutes.. Evidence noted before moving on.
+2. Slow suites parallelised.. Evidence noted before moving on.
+3. Flaky tests quarantined and fixed on a clock, never retried into green.. Evidence noted before moving on.
+4. Required checks protect main.. Evidence noted before moving on.
+5. Exact head commit verified, not a stale run.. Evidence noted before moving on.
+6. Cache dependencies.. Evidence noted before moving on.
+7. Measure CI time like product latency.. Evidence noted before moving on.
 
-The output is the ci helps result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the ci-helps result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Never merge on red and hope.
-- CI green is evidence, not proof of live behaviour.
-- Teach the reflex: fast, required, flaky fixed.
+- Ignoring this rule: never merge on red and hope.
+- Ignoring this rule: cI green is evidence, not proof of live behaviour.
+- Ignoring this rule: teach the reflex: fast, required, flaky fixed.
 
 ## Finish checklist
 
 - [ ] Fast checks first
-- [ ] slow suites parallelised
+- [ ] Slow suites parallelised
 - [ ] Flaky tests quarantined and fixed on a clo
 - [ ] Required checks protect main
-- [ ] exact head commit verified not a stale run
+- [ ] Exact head commit verified not a stale run
 - [ ] Cache dependencies
-- [ ] measure CI time like product latency
+- [ ] Measure CI time like product latency
 - [ ] Failure messages say what broke and where
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -99,13 +98,13 @@ The output is the ci helps result plus its evidence trail: checked, changed, sti
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 16. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 19. Description length: 497 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 496 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ci helps: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -130,9 +129,9 @@ You get at the end: the ci helps work finished, proof it was checked live, open 
 
 ## Common mistakes
 
-- Never merge on red and hope.
-- CI green is evidence, not proof of live behaviour.
-- Teach the reflex: fast, required, flaky fixed.
+- Rushing past step 1 (fast checks first: lint, types, unit tests in minutes.) because the output already looks finished.
+- Rushing past step 2 (slow suites parallelised.) because the output already looks finished.
+- Rushing past step 3 (flaky tests quarantined and fixed on a clock, never retried into green.) because the output already looks finished.
 
 ## If it goes wrong
 

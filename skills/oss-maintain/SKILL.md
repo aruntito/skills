@@ -16,7 +16,7 @@ Open source is a promise of maintenance. Releases are where trust is kept or los
 1. README answers what, why, install and example in first screen.
 2. Semantic versioning, changelog, releases for every meaningful change.
 3. Issues triaged on a cadence.
-4. good first issues labelled honestly.
+4. Good first issues labelled honestly.
 5. Contributing guide with setup that actually works on clean machine.
 6. Security policy and response path published.
 
@@ -39,7 +39,7 @@ Use oss-maintain when releasing libraries or skills, handling issues and PRs, ve
 
 **Who:** Anyone doing this work with an AI agent, especially when releasing libraries or skills, handling issues and PRs, versioning or building contributor community, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: README answers what, why, install and example in first screen. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: README answers what, why, install and example in first screen. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,29 +60,29 @@ Read it top to bottom. Each box in oss maintain must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are releasing libraries or skills, handling issues and PRs, versioning or building contributor community. A careful run:
 
-1. README answers what, why, install and example in first screen.
-2. Semantic versioning, changelog, releases for every meaningful change.
-3. Issues triaged on a cadence.
-4. good first issues labelled honestly.
-5. Contributing guide with setup that actually works on clean machine.
-6. Security policy and response path published.
+1. README answers what, why, install and example in first screen.. Evidence noted before moving on.
+2. Semantic versioning, changelog, releases for every meaningful change.. Evidence noted before moving on.
+3. Issues triaged on a cadence.. Evidence noted before moving on.
+4. Good first issues labelled honestly.. Evidence noted before moving on.
+5. Contributing guide with setup that actually works on clean machine.. Evidence noted before moving on.
+6. Security policy and response path published.. Evidence noted before moving on.
 
-The output is the oss maintain result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the oss-maintain result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Stars are not maintenance.
-- Abandoned but popular is a liability for users.
-- Teach the reflex: changelog, cadence, contributors welcomed.
+- Ignoring this rule: stars are not maintenance.
+- Ignoring this rule: abandoned but popular is a liability for users.
+- Ignoring this rule: teach the reflex: changelog, cadence, contributors welcomed.
 
 ## Finish checklist
 
 - [ ] README answers what why install and exampl
 - [ ] Semantic versioning changelog releases for
 - [ ] Issues triaged on a cadence
-- [ ] good first issues labelled honestly
+- [ ] Good first issues labelled honestly
 - [ ] Contributing guide with setup that actuall
 - [ ] Security policy and response path publishe
 - [ ] Result verified against the original request, not against effort spent
@@ -93,13 +93,13 @@ The output is the oss maintain result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 573 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 572 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for oss maintain: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the oss maintain work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Stars are not maintenance.
-- Abandoned but popular is a liability for users.
-- Teach the reflex: changelog, cadence, contributors welcomed.
+- Rushing past step 1 (rEADME answers what, why, install and example in first screen.) because the output already looks finished.
+- Rushing past step 2 (semantic versioning, changelog, releases for every meaningful change.) because the output already looks finished.
+- Rushing past step 3 (issues triaged on a cadence.) because the output already looks finished.
 
 ## If it goes wrong
 

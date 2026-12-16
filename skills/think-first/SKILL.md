@@ -52,7 +52,7 @@ Use think-first when before any message, submission, purchase, deletion or publi
 
 **Who:** Anyone doing this work with an AI agent, especially when before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 10 method steps below in order, starting with: **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 5 method steps below in order, starting with: **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -73,28 +73,23 @@ Read it top to bottom. Each box in think first must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact. A careful run:
 
-1. **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name.
-2. **What** did they last actually say or ask? Read the latest message in full, including attachments. Answer their main point first.
-3. **Where** will this land? Confirm the exact thread, account, environment, branch or destination immediately before acting.
-4. **Which language and tone** did they themselves use? Match that. Never guess a language from a name or location; when unsure, use the plain default and keep it simple.
-5. **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed.
+1. **Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name.. Evidence noted before moving on.
+2. **What** did they last actually say or ask? Read the latest message in full, including attachments. Answer their main point first.. Evidence noted before moving on.
+3. **Where** will this land? Confirm the exact thread, account, environment, branch or destination immediately before acting.. Evidence noted before moving on.
+4. **Which language and tone** did they themselves use? Match that. Never guess a language from a name or location; when unsure, use the plain default and keep it simple.. Evidence noted before moving on.
+5. **Which facts** in this draft or action are already established, and by what evidence? Remove or flag anything that is only assumed.. Evidence noted before moving on.
 
-The output is the think first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the think-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Replying from a headline or memory instead of the person's latest actual message.
-- Sending to a similarly named person, thread, account or file.
-- Guessing someone's language, role or situation from their name or profile.
-- Stating a fact that was never established, because it sounded plausible.
-- Acting on an old state of the world after it has already changed.
-- Re-check immediately before the irreversible moment, not only when drafting. People reply, states change and drafts go stale while they wait for approval.
-- Show the exact draft, destination and timing for approval before anything is sent, published, paid or deleted in the user's name. Approval covers only what was shown.
-- A stop instruction ends that thread immediately. Silence is neither yes nor done.
-- When you catch a stale or wrong-target item, say so plainly and skip or correct it. Catching it is the skill working, not a failure to hide.
-- Teach as you go, in one line: name which check caught the problem, so the user builds the same reflex.
+- Ignoring this rule: re-check immediately before the irreversible moment, not only when drafting. People reply, states change and drafts go stale while they wait for approval.
+- Ignoring this rule: show the exact draft, destination and timing for approval before anything is sent, published, paid or deleted in the user's name. Approval covers only what was shown.
+- Ignoring this rule: a stop instruction ends that thread immediately. Silence is neither yes nor done.
+- Ignoring this rule: when you catch a stale or wrong-target item, say so plainly and skip or correct it. Catching it is the skill working, not a failure to hide.
+- Ignoring this rule: teach as you go, in one line: name which check caught the problem, so the user builds the same reflex.
 
 ## Finish checklist
 
@@ -111,13 +106,13 @@ The output is the think first result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 10. Skipping one is a named decision, not a shortcut.
+- Method steps: 5. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 13. Description length: 756 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 755 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for think first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -142,9 +137,9 @@ You get at the end: the think first work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Replying from a headline or memory instead of the person's latest actual message.
-- Sending to a similarly named person, thread, account or file.
-- Guessing someone's language, role or situation from their name or profile.
+- Rushing past step 1 (**Who** is this for, exactly? Confirm identity from the actual thread, account or record, not a similar name.) because the output already looks finished.
+- Rushing past step 2 (**What** did they last actually say or ask? Read the latest message in full, including attachments. Answer their main point first.) because the output already looks finished.
+- Rushing past step 3 (**Where** will this land? Confirm the exact thread, account, environment, branch or destination immediately before acting.) because the output already looks finished.
 
 ## If it goes wrong
 

@@ -39,7 +39,7 @@ Use eval-ai when adopting a model, skill, prompt or agent, comparing tools, or b
 
 **Who:** Anyone doing this work with an AI agent, especially when adopting a model, skill, prompt or agent, comparing tools, or before trusting AI on important work, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Write cases from real tasks, including the failures you fear most. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Write cases from real tasks, including the failures you fear most. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adopting a model, skill, prompt or agent, comparing tools, or before trusting AI on important work. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in eval ai must leave evidence the next box can 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adopting a model, skill, prompt or agent, comparing tools, or before trusting AI on important work. A careful run:
 
-1. Write cases from real tasks, including the failures you fear most.
-2. Test trigger and behaviour separately: right tool chosen, then right action taken.
-3. Grade against criteria written before seeing output; no self-grading by the same run.
-4. Run the same set on every model, prompt or version change; keep results dated.
-5. Include adversarial cases: stale info, similar names, hidden instructions, missing facts.
-6. Ship thresholds: decide the pass bar before running, not after seeing scores.
+1. Write cases from real tasks, including the failures you fear most.. Evidence noted before moving on.
+2. Test trigger and behaviour separately: right tool chosen, then right action taken.. Evidence noted before moving on.
+3. Grade against criteria written before seeing output; no self-grading by the same run.. Evidence noted before moving on.
+4. Run the same set on every model, prompt or version change; keep results dated.. Evidence noted before moving on.
+5. Include adversarial cases: stale info, similar names, hidden instructions, missing facts.. Evidence noted before moving on.
+6. Ship thresholds: decide the pass bar before running, not after seeing scores.. Evidence noted before moving on.
 
-The output is the eval ai result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the eval-ai result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A demo is a sample of one, chosen by the seller.
-- Record failures as new cases; the suite grows where reality bites.
-- Teach the reflex: real cases, pre-written criteria, dated results.
+- Ignoring this rule: a demo is a sample of one, chosen by the seller.
+- Ignoring this rule: record failures as new cases; the suite grows where reality bites.
+- Ignoring this rule: teach the reflex: real cases, pre-written criteria, dated results.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the eval ai result plus its evidence trail: checked, changed, stil
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 605 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 604 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for eval ai: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the eval ai work finished, proof it was checked live, open r
 
 ## Common mistakes
 
-- A demo is a sample of one, chosen by the seller.
-- Record failures as new cases; the suite grows where reality bites.
-- Teach the reflex: real cases, pre-written criteria, dated results.
+- Rushing past step 1 (write cases from real tasks, including the failures you fear most.) because the output already looks finished.
+- Rushing past step 2 (test trigger and behaviour separately: right tool chosen, then right action taken.) because the output already looks finished.
+- Rushing past step 3 (grade against criteria written before seeing output; no self-grading by the same run.) because the output already looks finished.
 
 ## If it goes wrong
 
