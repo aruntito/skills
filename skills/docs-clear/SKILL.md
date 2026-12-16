@@ -56,7 +56,7 @@ flowchart TD
     S0["First screen answers"] --> S1["Examples before explanations"] --> S2["Headings are questions or tasks not intern"] --> S3["Date or version anything that can go stale"] --> S4["One canonical home per topic linked from e"] --> S5["Test docs by following them literally on a"]
 ```
 
-Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+Read it top to bottom. Each box in docs clear must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
 
 ## Worked example
 
@@ -69,7 +69,7 @@ A realistic run looks like this, in order:
 5. One canonical home per topic, linked from everywhere else.
 6. Test docs by following them literally on a clean setup.
 
-The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+The output is the docs clear result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
@@ -101,7 +101,7 @@ Real numbers for this skill, no invented statistics:
 
 Checklist items to pass: 15. Description length: 511 characters, written to trigger this skill and not its neighbours.
 
-Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
+Plain rule for docs clear: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
 ## Quick start
 
@@ -109,18 +109,18 @@ In one line: Write documentation people actually use.
 
 Start here: **First screen answers:** what is this, who is it for, how do I start in one command.
 
-You need before starting: the real request, the real audience or user, access to the place where the work lives, and permission for any step that sends, publishes, pays or deletes.
+You need before starting: the actual docs clear request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
 
-You get at the end: the finished work, the evidence it was checked, the open risks named, and the next step with an owner.
+You get at the end: the docs clear work finished, proof it was checked live, open risks named in plain words, and one clear next step.
 
 ## Do and do not
 
 | Do | Do not |
 | --- | --- |
-| Follow the steps in order and keep evidence | Skip steps silently and hope |
+| Start with: **First screen answers:** what is this, who is it for, how do I start in one command | Jump straight to the visible output |
 | Name uncertainty plainly | Invent facts, numbers or history |
 | Verify the live result | Trust a success screen or a memory |
-| Stop and ask when permission is missing | Push through irreversible steps |
+| Finish with: Test docs by following them literally on a clean setup | Call it done on a success screen |
 
 ## Common mistakes
 
@@ -130,16 +130,16 @@ You get at the end: the finished work, the evidence it was checked, the open ris
 
 ## If it goes wrong
 
-Stop. Say what happened, what it affected, and what is still true. Fix the smallest cause first, verify again, and write the lesson into the checklist so the same failure cannot repeat quietly. Hiding a mistake costs more than the mistake.
+Stop before the damage spreads. For docs-clear, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (**First screen answers:** what is this, who is it for, how do I start in one command), and verify the live result again before saying it is fixed.
 
 ## Questions people ask
 
-**Is this overkill for small work?** For tiny reversible work, use the short version: first step, last check, done. For anything public, paid, sent in your name or hard to undo, use the full method.
+**Is this overkill for small work?** If the work touches docs clear and anyone else sees the result, no. For a private draft nobody will act on, do step one (**First screen answers:** what is this, who is it for, how do I start in one command) and the final check only.
 
-**What if a step cannot be done?** Name it, say why, and get a decision. A named gap is manageable. A hidden gap is a future incident.
+**What if a step cannot be done?** Say which step, why, and what risk remains. For docs-clear, the risky gap is usually: if setup takes more than five minutes from the README, the README is the bug.
 
-**How do I know it worked?** The finish checklist is complete and the live result matches the original request. Effort is not evidence.
+**How do I know it worked?** The last step is done and evidenced: test docs by following them literally on a clean setup. If you cannot point to that evidence, it is not done yet.
 
 ## Related skills
 
-Start with brief-first when the request is vague, think-first before acting, and verify-first before claiming anything is done. Then use the specialist skill for the task itself.
+Pair docs-clear with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

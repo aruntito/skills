@@ -57,7 +57,7 @@ flowchart TD
     S0["Screenshots show real value in first two f"] --> S1["title and subtitle carry keywords honestly"] --> S2["Privacy labels match actual data collectio"] --> S3["Test account and review notes ready for re"] --> S4["Metadata age rating permissions justified"] --> S5["Plan review time into launch"] --> S6["expedited review is not a strategy"]
 ```
 
-Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+Read it top to bottom. Each box in store ready must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
 
 ## Worked example
 
@@ -71,7 +71,7 @@ A realistic run looks like this, in order:
 6. Plan review time into launch.
 7. expedited review is not a strategy.
 
-The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+The output is the store ready result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
@@ -104,7 +104,7 @@ Real numbers for this skill, no invented statistics:
 
 Checklist items to pass: 17. Description length: 581 characters, written to trigger this skill and not its neighbours.
 
-Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
+Plain rule for store ready: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
 ## Quick start
 
@@ -112,18 +112,18 @@ In one line: Prepare app store listings and submissions that pass review.
 
 Start here: Screenshots show real value in first two frames.
 
-You need before starting: the real request, the real audience or user, access to the place where the work lives, and permission for any step that sends, publishes, pays or deletes.
+You need before starting: the actual store ready request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
 
-You get at the end: the finished work, the evidence it was checked, the open risks named, and the next step with an owner.
+You get at the end: the store ready work finished, proof it was checked live, open risks named in plain words, and one clear next step.
 
 ## Do and do not
 
 | Do | Do not |
 | --- | --- |
-| Follow the steps in order and keep evidence | Skip steps silently and hope |
+| Start with: Screenshots show real value in first two frames | Jump straight to the visible output |
 | Name uncertainty plainly | Invent facts, numbers or history |
 | Verify the live result | Trust a success screen or a memory |
-| Stop and ask when permission is missing | Push through irreversible steps |
+| Finish with: expedited review is not a strategy | Call it done on a success screen |
 
 ## Common mistakes
 
@@ -133,16 +133,16 @@ You get at the end: the finished work, the evidence it was checked, the open ris
 
 ## If it goes wrong
 
-Stop. Say what happened, what it affected, and what is still true. Fix the smallest cause first, verify again, and write the lesson into the checklist so the same failure cannot repeat quietly. Hiding a mistake costs more than the mistake.
+Stop before the damage spreads. For store-ready, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (screenshots show real value in first two frames), and verify the live result again before saying it is fixed.
 
 ## Questions people ask
 
-**Is this overkill for small work?** For tiny reversible work, use the short version: first step, last check, done. For anything public, paid, sent in your name or hard to undo, use the full method.
+**Is this overkill for small work?** If the work touches store ready and anyone else sees the result, no. For a private draft nobody will act on, do step one (screenshots show real value in first two frames) and the final check only.
 
-**What if a step cannot be done?** Name it, say why, and get a decision. A named gap is manageable. A hidden gap is a future incident.
+**What if a step cannot be done?** Say which step, why, and what risk remains. For store-ready, the risky gap is usually: never fake reviews, ratings or screenshots.
 
-**How do I know it worked?** The finish checklist is complete and the live result matches the original request. Effort is not evidence.
+**How do I know it worked?** The last step is done and evidenced: expedited review is not a strategy. If you cannot point to that evidence, it is not done yet.
 
 ## Related skills
 
-Start with brief-first when the request is vague, think-first before acting, and verify-first before claiming anything is done. Then use the specialist skill for the task itself.
+Pair store-ready with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
