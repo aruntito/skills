@@ -56,7 +56,7 @@ flowchart TD
     S0["Break work into pieces you have done befor"] --> S1["Give a range with confidence"] --> S2["Name unknowns explicitly"] --> S3["Use past actuals from similar work over gu"] --> S4["Reestimate at milestones and say what chan"] --> S5["Never let the desired date edit the estima"]
 ```
 
-Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+Read it top to bottom. Each box in honest estimates must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
 
 ## Worked example
 
@@ -69,7 +69,7 @@ A realistic run looks like this, in order:
 5. Re-estimate at milestones and say what changed; early warning is a feature.
 6. Never let the desired date edit the estimate; negotiate scope instead.
 
-The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+The output is the honest estimates result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
@@ -101,7 +101,7 @@ Real numbers for this skill, no invented statistics:
 
 Checklist items to pass: 15. Description length: 573 characters, written to trigger this skill and not its neighbours.
 
-Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
+Plain rule for honest estimates: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
 ## Quick start
 
@@ -109,18 +109,18 @@ In one line: Estimate work with ranges and evidence instead of single fake numbe
 
 Start here: Break work into pieces you have done before; estimate pieces, not the whole.
 
-You need before starting: the real request, the real audience or user, access to the place where the work lives, and permission for any step that sends, publishes, pays or deletes.
+You need before starting: the actual honest estimates request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
 
-You get at the end: the finished work, the evidence it was checked, the open risks named, and the next step with an owner.
+You get at the end: the honest estimates work finished, proof it was checked live, open risks named in plain words, and one clear next step.
 
 ## Do and do not
 
 | Do | Do not |
 | --- | --- |
-| Follow the steps in order and keep evidence | Skip steps silently and hope |
+| Start with: Break work into pieces you have done before; estimate pieces, not the whole | Jump straight to the visible output |
 | Name uncertainty plainly | Invent facts, numbers or history |
 | Verify the live result | Trust a success screen or a memory |
-| Stop and ask when permission is missing | Push through irreversible steps |
+| Finish with: Never let the desired date edit the estimate; negotiate scope instead | Call it done on a success screen |
 
 ## Common mistakes
 
@@ -130,16 +130,16 @@ You get at the end: the finished work, the evidence it was checked, the open ris
 
 ## If it goes wrong
 
-Stop. Say what happened, what it affected, and what is still true. Fix the smallest cause first, verify again, and write the lesson into the checklist so the same failure cannot repeat quietly. Hiding a mistake costs more than the mistake.
+Stop before the damage spreads. For honest-estimates, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (break work into pieces you have done before; estimate pieces, not the whole), and verify the live result again before saying it is fixed.
 
 ## Questions people ask
 
-**Is this overkill for small work?** For tiny reversible work, use the short version: first step, last check, done. For anything public, paid, sent in your name or hard to undo, use the full method.
+**Is this overkill for small work?** If the work touches honest estimates and anyone else sees the result, no. For a private draft nobody will act on, do step one (break work into pieces you have done before; estimate pieces, not the whole) and the final check only.
 
-**What if a step cannot be done?** Name it, say why, and get a decision. A named gap is manageable. A hidden gap is a future incident.
+**What if a step cannot be done?** Say which step, why, and what risk remains. For honest-estimates, the risky gap is usually: precision without evidence is theatre.
 
-**How do I know it worked?** The finish checklist is complete and the live result matches the original request. Effort is not evidence.
+**How do I know it worked?** The last step is done and evidenced: never let the desired date edit the estimate; negotiate scope instead. If you cannot point to that evidence, it is not done yet.
 
 ## Related skills
 
-Start with brief-first when the request is vague, think-first before acting, and verify-first before claiming anything is done. Then use the specialist skill for the task itself.
+Pair honest-estimates with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.

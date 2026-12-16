@@ -58,7 +58,7 @@ flowchart TD
     S0["Async first"] --> S1["Overlap hours protected for live discussio"] --> S2["rest is deep work"] --> S3["Overcommunicate status"] --> S4["silence reads as absence"] --> S5["Tools few and agreed"] --> S6["one place per type of information"] --> S7["Trust measured by output not online presen"]
 ```
 
-Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+Read it top to bottom. Each box in remote work must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
 
 ## Worked example
 
@@ -73,7 +73,7 @@ A realistic run looks like this, in order:
 7. one place per type of information.
 8. Trust measured by output, not online presence.
 
-The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+The output is the remote work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
@@ -107,7 +107,7 @@ Real numbers for this skill, no invented statistics:
 
 Checklist items to pass: 19. Description length: 472 characters, written to trigger this skill and not its neighbours.
 
-Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
+Plain rule for remote work: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
 ## Quick start
 
@@ -115,18 +115,18 @@ In one line: Work remotely with clarity across timezones.
 
 Start here: Async first: decisions, updates and context in writing, searchable.
 
-You need before starting: the real request, the real audience or user, access to the place where the work lives, and permission for any step that sends, publishes, pays or deletes.
+You need before starting: the actual remote work request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
 
-You get at the end: the finished work, the evidence it was checked, the open risks named, and the next step with an owner.
+You get at the end: the remote work work finished, proof it was checked live, open risks named in plain words, and one clear next step.
 
 ## Do and do not
 
 | Do | Do not |
 | --- | --- |
-| Follow the steps in order and keep evidence | Skip steps silently and hope |
+| Start with: Async first: decisions, updates and context in writing, searchable | Jump straight to the visible output |
 | Name uncertainty plainly | Invent facts, numbers or history |
 | Verify the live result | Trust a success screen or a memory |
-| Stop and ask when permission is missing | Push through irreversible steps |
+| Finish with: Trust measured by output, not online presence | Call it done on a success screen |
 
 ## Common mistakes
 
@@ -136,16 +136,16 @@ You get at the end: the finished work, the evidence it was checked, the open ris
 
 ## If it goes wrong
 
-Stop. Say what happened, what it affected, and what is still true. Fix the smallest cause first, verify again, and write the lesson into the checklist so the same failure cannot repeat quietly. Hiding a mistake costs more than the mistake.
+Stop before the damage spreads. For remote-work, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (async first: decisions, updates and context in writing, searchable), and verify the live result again before saying it is fixed.
 
 ## Questions people ask
 
-**Is this overkill for small work?** For tiny reversible work, use the short version: first step, last check, done. For anything public, paid, sent in your name or hard to undo, use the full method.
+**Is this overkill for small work?** If the work touches remote work and anyone else sees the result, no. For a private draft nobody will act on, do step one (async first: decisions, updates and context in writing, searchable) and the final check only.
 
-**What if a step cannot be done?** Name it, say why, and get a decision. A named gap is manageable. A hidden gap is a future incident.
+**What if a step cannot be done?** Say which step, why, and what risk remains. For remote-work, the risky gap is usually: meetings replace missing documentation.
 
-**How do I know it worked?** The finish checklist is complete and the live result matches the original request. Effort is not evidence.
+**How do I know it worked?** The last step is done and evidenced: trust measured by output, not online presence. If you cannot point to that evidence, it is not done yet.
 
 ## Related skills
 
-Start with brief-first when the request is vague, think-first before acting, and verify-first before claiming anything is done. Then use the specialist skill for the task itself.
+Pair remote-work with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
