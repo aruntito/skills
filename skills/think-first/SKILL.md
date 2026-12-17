@@ -107,9 +107,9 @@ The output is the think-first result plus its evidence trail: checked, changed, 
 Real numbers for this skill, no invented statistics:
 
 - Method steps: 5. Skipping one is a named decision, not a shortcut.
-- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
-- Cost of doing it: minutes of structure before the work starts.
-- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Foundation 2 of 5: verify who, what, where and language before drafting or doing. Kit size: 99 skills, locked, each with its own repo and evals.
+- Cost of doing it: one pause to re-read the actual thread and check the facts already established.
+- Cost of skipping it: the right message sent to the wrong person, in the wrong language, from a stale draft.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
 Checklist items to pass: 8. Description length: 620 characters, written to trigger this skill and not its neighbours.

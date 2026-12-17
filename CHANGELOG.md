@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Pre-launch consistency fix: marketplace manifests corrected from 8 to 99 skills, manifest versions aligned to v1.2.0, manifest homepages point to canonical aruntito.com/skills.
+- README gains CI, license and kit-size badges, the recorded-eval line with its Muse-only scope stated plainly, and a star ask.
+- Foundation five skills carry skill-specific cost lines instead of shared boilerplate. Four stale old-name eval files removed (contracts-plain, meetings-that-end, rate-limit-abuse, roadmap-honest); every current skill keeps its eval.
+
 ## v1.2.0 - 2026-12-16
 
 - Every skill upgraded inside the locked 99: trigger phrases, output format, before and after.

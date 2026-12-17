@@ -93,9 +93,9 @@ The output is the stay-safe result plus its evidence trail: checked, changed, st
 Real numbers for this skill, no invented statistics:
 
 - Method steps: 0. Skipping one is a named decision, not a shortcut.
-- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
-- Cost of doing it: minutes of structure before the work starts.
-- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Foundation 5 of 5: protect secrets, money and identity before any irreversible step. Kit size: 99 skills, locked, each with its own repo and evals.
+- Cost of doing it: pausing at the secret, payment or form step and using the safe route.
+- Cost of skipping it: a leaked key, a fake paid order, or a false claim submitted in your name.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
 Checklist items to pass: 3. Description length: 489 characters, written to trigger this skill and not its neighbours.
