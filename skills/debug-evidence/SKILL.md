@@ -4,7 +4,7 @@ description: "Debug software and systems with reproduction and evidence instead 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Debug With Evidence
@@ -30,6 +30,10 @@ Changing three things at once, declaring it fixed because the error disappeared 
 - Never claim fixed from absence of the error alone; absence after one try is not proof.
 - Keep the broken state reproducible until the cause is known. Destroying evidence to feel productive is the expensive path.
 - Teach the reflex in one line: reproduce, hypothesise, change one thing, prove it.
+
+## Operator reflex
+
+Reproduce first, read logs and actual state, change one variable at a time, and prove the fix on the failing case before claiming resolved.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Protect data before any destructive or irreversible operation. Use
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Backup Before You Delete
@@ -29,6 +29,10 @@ Deleting the wrong folder, migrating production without a restore point, force-p
 - No backup, no delete. No exceptions for "it is probably fine".
 - A success message is not proof the right thing was deleted. Verify what remains and what is gone.
 - Teach the reflex in one line: scope it, back it up, prove restore, then delete.
+
+## Operator reflex
+
+Before destructive or production work, make a fresh backup, prove restore path, keep rollback ready, and verify backup contents, not just creation.
 
 ## When to use this
 
