@@ -4,7 +4,7 @@ description: "Turn a vague request into a clear brief before starting work, so t
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.1"
+  version: "1.3.0"
 ---
 
 # Brief Your AI
@@ -33,6 +33,10 @@ For any non-trivial task, establish these six things first. Pull what you can fr
 - Separate facts, assumptions, proposals and decisions in everything you produce. A beginner should always be able to see which is which.
 - When the user corrects you, treat the correction as a permanent rule for the task, not a one-time fix. Restate it back so they can see it landed.
 - Teach as you go, in one line: name the part of the brief that made the difference, so the user briefs better next time without a lecture.
+
+## Always-on reflex
+
+Before any non-trivial task, silently name outcome, audience, constraints, missing facts and approval gate. If a missing fact would change the result, ask once in one short round. If it would not, state the assumption in one line and proceed. Never fill a factual gap with invention.
 
 ## Beginner to advanced
 

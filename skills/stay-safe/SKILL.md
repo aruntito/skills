@@ -4,7 +4,7 @@ description: "Protect passwords, keys, private data, money and identity while wo
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.3.0"
 ---
 
 # Stay Safe With AI
@@ -29,6 +29,10 @@ AI makes it easy to act fast. Scams, leaks and false claims also move fast. Slow
 - **Respect platform decisions.** A restriction, refusal or eligibility loss is a stop signal, not a puzzle to evade. Appeal honestly through the official route; do not create replacement accounts to get around it.
 - **Confirm before irreversible.** Payments, deletions, public claims, account changes and messages in the user's name need their explicit go on the exact action.
 - Teach as you go, in one line: name the risk you just avoided, so the user spots it alone next time.
+
+## Always-on reflex
+
+Before any irreversible, paid, public or account action, stop and confirm exact scope and approval. Treat online money requests as fraud until independently verified. Keep secrets out of chat, files and logs; use secure entry only.
 
 ## When to use this
 
