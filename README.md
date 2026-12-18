@@ -1,5 +1,9 @@
 # skills
 
+[![Validate skills](https://github.com/aruntito/skills/actions/workflows/validate.yml/badge.svg)](https://github.com/aruntito/skills/actions/workflows/validate.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![99 skills, locked](https://img.shields.io/badge/skills-99%20locked-black.svg)](https://aruntito.com/skills/)
+
 99 Agent Skills. Locked. One stop, so you need no other skills.
 
 Install all 99:
@@ -9,6 +13,10 @@ npx skills add aruntito/skills --all
 ```
 
 Or pick a category at [aruntito.com/skills](https://aruntito.com/skills/#install). Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
+
+Recorded evals: trigger routing and behaviour scenarios for every skill, run in fresh Muse agents and graded against pass criteria in [evals/RESULTS-2026-12-16.md](evals/RESULTS-2026-12-16.md). Other agents still need their own install and run; behaviour varies by model.
+
+If this kit saves you one wrong-thread send or one fake "done", star the repo so other beginners find it.
 
 Every skill explains itself fully: what, why, who, how, when, where, why yes, why not, a diagram, a worked example, anti-patterns, a finish checklist, real numbers, quick start, do and do not, common mistakes, recovery and FAQ. Plain English. No invented statistics.
 
@@ -174,7 +182,7 @@ The skill content is the same everywhere. Installation is not: each AI has its o
 - Only specification frontmatter fields, no vendor-only fields, hooks or required scripts, so the same folder installs through each agent's own route.
 - Instructions an agent can act on, with scope, anti-triggers and stop conditions for irreversible steps.
 - A report format that separates verified evidence from agent-reported claims.
-- Trigger and behaviour evals under `evals/` for every skill.
+- Trigger and behaviour evals under `evals/` for every skill. Recorded runs so far are Muse agents only; other agents are unproven until they run the same matrix through their own install route.
 - Dedicated repos are mirrors, never edited independently. Edit here, run the sync check, then publish both.
 
 ## FAQ
