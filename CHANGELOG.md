@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.6.0 - 2026-12-18
+
+- Business/data/AI 10 upgraded with business reflexes. Count locked at 99.
+
 ## v1.5.0 - 2026-12-18
 
 - Craft 12 upgraded with craft reflexes: ui-states, api-contracts, auth-basics, readable-code, edit-hard, publish-check, test-matters, fast-default, a11y-default, ship-small, clean-commits, docs-clear. Count locked at 99.

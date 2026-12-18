@@ -4,7 +4,7 @@ description: "Choose and protect one priority when everything feels urgent. Use 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Focus One Thing
@@ -25,6 +25,10 @@ Ten priorities is zero priorities with better branding.
 - Busy is not progress; shipped is progress.
 - If everything is urgent, the ranking is missing, not the effort.
 - Teach the reflex: rank by consequence, protect one block.
+
+## Business reflex
+
+One priority at a time until shipped or deliberately parked. Parallel half-work is how nothing launches.
 
 ## When to use this
 
