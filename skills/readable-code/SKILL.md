@@ -4,7 +4,7 @@ description: "Write code the next person can change safely. Use when writing or 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Readable Code
@@ -25,6 +25,10 @@ Code is read far more than it is written. Clever is a cost, clear is a feature.
 - Working code nobody dares to touch is technical debt with interest.
 - Review for readability with the same seriousness as correctness.
 - Teach the reflex: names carry meaning, functions stay small.
+
+## Craft reflex
+
+Names say intent, functions do one thing, no clever shortcuts. Code is read far more than written, optimise for the next reader.
 
 ## When to use this
 

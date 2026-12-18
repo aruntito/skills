@@ -4,7 +4,7 @@ description: "Write documentation people actually use. Use for READMEs, guides, 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Docs People Read
@@ -25,6 +25,10 @@ Unread docs and missing docs cost the same. Structure is what makes people stay.
 - If setup takes more than five minutes from the README, the README is the bug.
 - Write for the reader's next action, not your architecture.
 - Teach the reflex: start fast, examples first, tested literally.
+
+## Craft reflex
+
+Docs answer what, why, how, example and failure case. If a beginner cannot follow it cold, the doc is not finished.
 
 ## When to use this
 

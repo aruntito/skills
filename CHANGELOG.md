@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5.0 - 2026-12-18
+
+- Craft 12 upgraded with craft reflexes: ui-states, api-contracts, auth-basics, readable-code, edit-hard, publish-check, test-matters, fast-default, a11y-default, ship-small, clean-commits, docs-clear. Count locked at 99.
+
 ## v1.4.0 - 2026-12-18
 
 - Operator 9 upgraded with operator reflexes: ship-verified, account-truth, reply-batch, handover-clean, debug-evidence, fix-system, distribute-first, content-fresh, backup-first. Count stays locked at 99.

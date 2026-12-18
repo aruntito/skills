@@ -4,7 +4,7 @@ description: "Get authentication and authorisation right without inventing your 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Auth Basics
@@ -25,6 +25,10 @@ Auth bugs do not look like bugs. They look like someone else's account.
 - Hiding a button is not authorisation. The server decides.
 - Test the negative cases: wrong user, expired token, missing role.
 - Teach the reflex: proven library, server checks, least privilege.
+
+## Craft reflex
+
+Hash passwords properly, short sessions, secure cookies, rate limit login, verify email, and never trust client-side identity claims.
 
 ## When to use this
 

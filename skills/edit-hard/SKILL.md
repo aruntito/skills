@@ -4,7 +4,7 @@ description: "Edit writing down to what earns its place. Use when a draft is lon
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Edit Hard
@@ -25,6 +25,10 @@ Most first drafts are two drafts wearing one coat. Editing is removing the extra
 - Shorter is not the goal; nothing removable left is the goal.
 - Never edit out the facts to save space; edit out the wrapping.
 - Teach the reflex: cut until removal hurts.
+
+## Craft reflex
+
+Cut filler, keep meaning. Every sentence earns its place, specific beats generic, and the reader's next action stays obvious.
 
 ## When to use this
 

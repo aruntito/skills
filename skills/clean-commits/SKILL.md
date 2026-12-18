@@ -4,7 +4,7 @@ description: "Make git history readable and safe to review. Use when committing,
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Clean Commits
@@ -25,6 +25,10 @@ History is documentation that cannot drift from the code. Messy history is a tax
 - If a commit message needs 'and', it is probably two commits.
 - Small diffs get real reviews; giant diffs get rubber stamps.
 - Teach the reflex: one change, clear why, self-reviewed diff.
+
+## Craft reflex
+
+One logical change per commit, message says why, diff reviewed before push, no secrets, no unrelated files riding along.
 
 ## When to use this
 

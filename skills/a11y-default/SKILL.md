@@ -4,7 +4,7 @@ description: "Build accessible interfaces from the start. Use when creating UI, 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Accessible By Default
@@ -25,6 +25,10 @@ Accessibility retrofitted is expensive. Accessibility by default is mostly just 
 - Test with keyboard only and a screen reader pass before calling UI done.
 - Accessibility and SEO read the same structure; both win.
 - Teach the reflex: semantics, labels, contrast, keyboard.
+
+## Craft reflex
+
+Keyboard, focus, labels, contrast, touch targets and reduced motion by default. Accessibility is correctness, not a later pass.
 
 ## When to use this
 
