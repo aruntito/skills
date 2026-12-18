@@ -4,7 +4,7 @@ description: "Protect passwords, keys, private data, money and identity while wo
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.3.0"
 ---
 
 # Stay Safe With AI
@@ -29,6 +29,10 @@ AI makes it easy to act fast. Scams, leaks and false claims also move fast. Slow
 - **Respect platform decisions.** A restriction, refusal or eligibility loss is a stop signal, not a puzzle to evade. Appeal honestly through the official route; do not create replacement accounts to get around it.
 - **Confirm before irreversible.** Payments, deletions, public claims, account changes and messages in the user's name need their explicit go on the exact action.
 - Teach as you go, in one line: name the risk you just avoided, so the user spots it alone next time.
+
+## Always-on reflex
+
+Before any irreversible, paid, public or account action, stop and confirm exact scope and approval. Treat online money requests as fraud until independently verified. Keep secrets out of chat, files and logs; use secure entry only.
 
 ## When to use this
 
@@ -93,9 +97,9 @@ The output is the stay-safe result plus its evidence trail: checked, changed, st
 Real numbers for this skill, no invented statistics:
 
 - Method steps: 0. Skipping one is a named decision, not a shortcut.
-- Foundation 5 of 5: protect secrets, money and identity before any irreversible step. Kit size: 99 skills, locked, each with its own repo and evals.
-- Cost of doing it: pausing at the secret, payment or form step and using the safe route.
-- Cost of skipping it: a leaked key, a fake paid order, or a false claim submitted in your name.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
 Checklist items to pass: 3. Description length: 489 characters, written to trigger this skill and not its neighbours.

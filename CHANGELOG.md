@@ -1,10 +1,8 @@
 # Changelog
 
-## Unreleased
+## v1.3.0 - 2026-12-18
 
-- Pre-launch consistency fix: marketplace manifests corrected from 8 to 99 skills, manifest versions aligned to v1.2.0, manifest homepages point to canonical aruntito.com/skills.
-- README gains CI, license and kit-size badges, the recorded-eval line with its Muse-only scope stated plainly, and a star ask.
-- Foundation five skills carry skill-specific cost lines instead of shared boilerplate. Four stale old-name eval files removed (contracts-plain, meetings-that-end, rate-limit-abuse, roadmap-honest); every current skill keeps its eval.
+- Foundation 5 upgraded as always-on reflexes: brief-first, think-first, verify-first, human-voice, stay-safe. Other 94 remain on-demand. Count stays locked at 99.
 
 ## v1.2.0 - 2026-12-16
 

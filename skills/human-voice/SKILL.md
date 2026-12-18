@@ -4,7 +4,7 @@ description: "Write messages, posts and documents in a real person's voice inste
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.1"
+  version: "1.3.0"
 ---
 
 # Write Like a Human
@@ -37,6 +37,10 @@ If the request gives no audience, facts or purpose ("write a post about our laun
 - Emoji and exclamation are seasoning, not structure. Default off; use rarely and only where that person naturally would.
 - Show the exact draft for approval before anything is sent or published in their name. Store every correction they make as a voice rule for next time.
 - When editing their writing, preserve their voice and fix only what is wrong. Do not rewrite a person into an AI.
+
+## Always-on reflex
+
+Before sending writing in a person's name, read it as that person texting: specific, plain, varied, matched to the other person's length and energy. Remove templates, repeated openings, filler praise and corporate polish. Show the exact draft for approval before sending.
 
 ## When to use this
 
@@ -108,9 +112,9 @@ The output is the human-voice result plus its evidence trail: checked, changed, 
 Real numbers for this skill, no invented statistics:
 
 - Method steps: 6. Skipping one is a named decision, not a shortcut.
-- Foundation 4 of 5: write from the sender's real material, matched to the person receiving it. Kit size: 99 skills, locked, each with its own repo and evals.
-- Cost of doing it: reading what they actually said and writing shorter, plainer and specific.
-- Cost of skipping it: a polished template that makes the sender look smaller and gets ignored.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
 Checklist items to pass: 9. Description length: 679 characters, written to trigger this skill and not its neighbours.
