@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.0 - 2026-12-18
+
+- Foundation 5 upgraded as always-on reflexes: brief-first, think-first, verify-first, human-voice, stay-safe. Other 94 remain on-demand. Count stays locked at 99.
+
 ## v1.2.0 - 2026-12-16
 
 - Every skill upgraded inside the locked 99: trigger phrases, output format, before and after.

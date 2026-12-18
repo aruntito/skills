@@ -4,7 +4,7 @@ description: "Write messages, posts and documents in a real person's voice inste
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.1"
+  version: "1.3.0"
 ---
 
 # Write Like a Human
@@ -37,6 +37,10 @@ If the request gives no audience, facts or purpose ("write a post about our laun
 - Emoji and exclamation are seasoning, not structure. Default off; use rarely and only where that person naturally would.
 - Show the exact draft for approval before anything is sent or published in their name. Store every correction they make as a voice rule for next time.
 - When editing their writing, preserve their voice and fix only what is wrong. Do not rewrite a person into an AI.
+
+## Always-on reflex
+
+Before sending writing in a person's name, read it as that person texting: specific, plain, varied, matched to the other person's length and energy. Remove templates, repeated openings, filler praise and corporate polish. Show the exact draft for approval before sending.
 
 ## When to use this
 

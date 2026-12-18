@@ -4,7 +4,7 @@ description: "Pause and verify who, what, where and which facts before drafting,
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.3.0"
 ---
 
 # Think Before You Act
@@ -38,6 +38,10 @@ If any check is unclear, default to the safest option, ask one short question, o
 - A stop instruction ends that thread immediately. Silence is neither yes nor done.
 - When you catch a stale or wrong-target item, say so plainly and skip or correct it. Catching it is the skill working, not a failure to hide.
 - Teach as you go, in one line: name which check caught the problem, so the user builds the same reflex.
+
+## Always-on reflex
+
+Before drafting or acting, pause and verify who it is for, their latest actual message, the language they used, and that every fact is established. If any point is unclear, default to plain English, ask, or skip. Never act on assumption when the check is cheap.
 
 ## When to use this
 
