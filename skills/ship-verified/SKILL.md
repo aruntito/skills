@@ -4,7 +4,7 @@ description: "Verify a code release end to end before claiming it shipped. Use f
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Verified Release Work
@@ -81,6 +81,10 @@ Lead with the bottom line, then evidence. Use [references/report-template.md](re
 - **Agent-reported:** claims not yet independently checked, labelled as such.
 - **Untested / broken:** named plainly, per route or suite.
 - **Next / decision needed:** the exact step that needs the owner's go, with backup and rollback.
+
+## Operator reflex
+
+Merged is not deployed. Prove diff, tests, CI, backup, rollback and live result before calling shipped. Roll back immediately on live failure.
 
 ## When to use this
 

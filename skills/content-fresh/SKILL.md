@@ -4,7 +4,7 @@ description: "Create content across platforms without repeating the same angle, 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Content Without Repeating
@@ -29,6 +29,10 @@ Every post saying "I am building" with a different noun, the same theme cluster 
 - Check the queue, not your memory of the queue. Repetition hides in scheduled posts.
 - A theme may return after real distance and with a new fact. Same theme, same fact, new wording is still a repeat.
 - Teach the reflex in one line: audit, rotate field and format, one new angle each.
+
+## Operator reflex
+
+Rotate fields and formats, never repeat the same building claim. One specific observation, example or lesson per post, matched to audience pain.
 
 ## When to use this
 

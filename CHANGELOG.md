@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4.0 - 2026-12-18
+
+- Operator 9 upgraded with operator reflexes: ship-verified, account-truth, reply-batch, handover-clean, debug-evidence, fix-system, distribute-first, content-fresh, backup-first. Count stays locked at 99.
+
 ## v1.3.0 - 2026-12-18
 
 - Foundation 5 upgraded as always-on reflexes: brief-first, think-first, verify-first, human-voice, stay-safe. Other 94 remain on-demand. Count stays locked at 99.

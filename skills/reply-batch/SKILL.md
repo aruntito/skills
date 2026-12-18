@@ -4,7 +4,7 @@ description: "Draft and send batches of inbox replies in the owner's own voice, 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Batch Message Replies
@@ -47,6 +47,10 @@ A batch is many individual conversations, not one message sent many times. Every
 - Report sent, skipped, held for review and failed as separate counts, with the next thread or person named so the next batch resumes without repeats.
 - Keep a per-thread record of what was sent and which once-only points were already made. The next batch starts from that record, not from a fresh read of headlines.
 - Split a large batch by thread state, such as new replies, first messages and stale threads, so approval and send counts stay clean for each kind.
+
+## Operator reflex
+
+Read each thread fully, draft in the person's voice with varied wording, show exact drafts for approval, verify thread heading before every send, hold new arrivals.
 
 ## When to use this
 

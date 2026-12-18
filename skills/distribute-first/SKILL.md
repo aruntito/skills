@@ -4,7 +4,7 @@ description: "Plan distribution, SEO, AEO and GEO before launching a product, sk
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Distribute Before You Launch
@@ -30,6 +30,10 @@ Launching to silence: no indexable page, no metadata, no directory or registry p
 - Submitted is not listed, listed is not indexed, indexed is not ranking. Verify each state separately.
 - Never buy fake installs, stars, upvotes or reviews. Manufactured signals destroy the trust distribution is meant to build.
 - Teach the reflex in one line: canonical home, answer surface, registries, then launch.
+
+## Operator reflex
+
+Ship where people already look: search, directories, marketplaces and communities, with honest claims, working install path and verified listing state.
 
 ## When to use this
 

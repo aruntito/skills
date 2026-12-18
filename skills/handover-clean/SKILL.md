@@ -4,7 +4,7 @@ description: "Hand work to another AI, agent or person without losing decisions,
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Handover Without Loss
@@ -31,6 +31,10 @@ A summary that says what was discussed but not what was decided, what is blocked
 - Date every state claim. Stale state presented as current is how work gets duplicated.
 - If something is unknown, write unknown. A named gap is useful; a guessed fill is damage.
 - Teach the reflex in one line: decisions first, evidence attached, gaps named.
+
+## Operator reflex
+
+Hand over complete, inspectable state: what is done, pending, blocked, exact files, commands, decisions and gaps named, secrets excluded.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Fix UI, design and branding at the shared system layer instead of 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Fix The System, Not The Page
@@ -29,6 +29,10 @@ A wordmark that changes size per page, a theme that flips between screens, butto
 - Consistency is proven by the full route list, not by the pages you happened to open.
 - If two pages disagree, the shared layer is wrong until proven otherwise.
 - Teach the reflex in one line: one system, every surface, verified rendered.
+
+## Operator reflex
+
+Fix at the shared layer, not page by page. One source of truth for theme, tokens, layout and behaviour, then verify every surface inherits it.
 
 ## When to use this
 

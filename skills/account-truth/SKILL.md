@@ -4,7 +4,7 @@ description: "Align profiles and track publishing or submission state across web
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.4.0"
 ---
 
 # Verified Web Account Work
@@ -45,6 +45,10 @@ Account created is not submitted. Submitted is not published. A success screen i
 - Record the evidence for each claimed state beside the item: public URL, reference number or confirmation time. Drop any claim that has no such evidence.
 - Lead with the bottom line and the next owned action. Keep interim updates out of a run the owner asked to execute quietly, while still stopping for approval, a blocker or a stop instruction.
 - Split a large queue by state rather than by platform when recovering from failures. Clear unconfirmed items before starting new submissions.
+
+## Operator reflex
+
+Keep created, submitted, published and verified as separate states with URL or confirmation proof for each. Never upgrade a state on a success screen alone.
 
 ## When to use this
 
