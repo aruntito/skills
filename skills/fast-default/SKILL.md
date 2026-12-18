@@ -4,7 +4,7 @@ description: "Make websites and apps fast by default instead of optimising later
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Fast By Default
@@ -25,6 +25,10 @@ Speed is a feature users feel before they see anything else.
 - A fast page on fibre can be unusable on the connection your users have.
 - Third-party scripts are other people's performance decisions in your page.
 - Teach the reflex: less shipped, measured on real devices.
+
+## Craft reflex
+
+Measure first, fix the biggest bottleneck, cache with invalidation plan, and verify speed on real device and network, not localhost.
 
 ## When to use this
 

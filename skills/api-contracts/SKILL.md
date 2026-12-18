@@ -4,7 +4,7 @@ description: "Design and change APIs without breaking consumers. Use when creati
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Api Contracts
@@ -25,6 +25,10 @@ An API is a promise. Breaking it silently breaks every consumer at once.
 - Never change a shipped field's meaning to fix a bug; add the new field.
 - If consumers exist, the changelog entry is part of the change.
 - Teach the reflex: contract first, code second, breaking changes versioned.
+
+## Craft reflex
+
+Contract first: request, response, errors, auth, pagination and versioning written before code. Breaking changes get a new version, never silent drift.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Scope work into the smallest shippable slice that proves value. Us
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Ship Small
@@ -25,6 +25,10 @@ Big launches hide big mistakes. Small ships teach fast and break small.
 - Perfect and unshipped loses to good and used, every time.
 - Cutting scope is not cutting quality on what remains.
 - Teach the reflex: smallest end-to-end slice, ship, learn.
+
+## Craft reflex
+
+Smallest useful slice, shipped and verified, beats a large unshipped plan. Cut scope, never quality or honesty.
 
 ## When to use this
 

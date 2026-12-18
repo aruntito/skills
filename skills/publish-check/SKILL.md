@@ -4,7 +4,7 @@ description: "Publish posts, articles, videos and pages without the usual misses
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Publish Checklist
@@ -25,6 +25,10 @@ Publishing errors are public and permanent. A checklist is cheaper than a correc
 - Read the final version in the platform preview, not your draft tool.
 - One last check for private details that should never have been public.
 - Teach the reflex: preview, verify live, keep the URL.
+
+## Craft reflex
+
+Before publish: facts verified, links live, title and preview correct, exact draft approved, and state named published only after public URL checks.
 
 ## When to use this
 
