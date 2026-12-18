@@ -4,7 +4,7 @@ description: "Handle customer support that calms people and fixes root causes. U
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Support That Calms
@@ -25,6 +25,10 @@ Support is where trust is repaired or finished. Speed and honesty beat scripts.
 - A calm, specific reply beats a fast template every time.
 - Support tickets are product research people paid to give you.
 - Teach the reflex: problem first, remedy fast, root cause logged.
+
+## Business reflex
+
+Answer the actual problem first, calm and specific, with next step and timeline. Never blame the customer, never copy-paste cold scripts.
 
 ## When to use this
 

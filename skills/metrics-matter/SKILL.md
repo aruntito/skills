@@ -4,7 +4,7 @@ description: "Choose and read business and product metrics without vanity number
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Numbers That Matter
@@ -25,6 +25,10 @@ Vanity metrics feel like progress. Decision metrics change what you do Monday.
 - If a metric cannot embarrass you, it is decoration.
 - Never invent or round-trip numbers you cannot source.
 - Teach the reflex: decision first, metric second.
+
+## Business reflex
+
+Track few metrics that change decisions: activation, retention, revenue, churn cause. Vanity numbers get labelled vanity.
 
 ## When to use this
 

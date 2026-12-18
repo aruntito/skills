@@ -4,7 +4,7 @@ description: "Make charts and dashboards that tell the truth clearly. Use when v
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Charts That Dont Lie
@@ -25,6 +25,10 @@ A chart is an argument. Honest axes and labels are the difference between eviden
 - If removing the chart loses nothing, the table was better.
 - Cherry-picked ranges are lying with true numbers.
 - Teach the reflex: honest scale, labelled source, one message.
+
+## Business reflex
+
+Charts show full axis, real data, source and date. No truncated bars, cherry-picked ranges or invented statistics.
 
 ## When to use this
 

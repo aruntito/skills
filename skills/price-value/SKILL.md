@@ -4,7 +4,7 @@ description: "Price products and services on value and costs, not fear. Use when
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Price On Value
@@ -25,6 +25,10 @@ Underpricing feels safe and quietly kills the business. Price is a product decis
 - Copying a competitor's price copies their costs and strategy too.
 - Cheap attracts the most expensive customers.
 - Teach the reflex: floor from costs, ceiling from value.
+
+## Business reflex
+
+Price on value and outcome, not cost-plus fear. Affordable entry, clear tiers, no fake discounts, raise after delivered proof.
 
 ## When to use this
 

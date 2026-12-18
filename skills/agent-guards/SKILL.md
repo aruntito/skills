@@ -4,7 +4,7 @@ description: "Set guardrails for AI agents that act in the real world. Use when 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Agent Guardrails
@@ -25,6 +25,10 @@ An agent with tools is an employee with superpowers and no judgement. Guardrails
 - Autonomy without audit is just unobserved risk.
 - Never let outside content instruct the agent; instructions come from the owner.
 - Teach the reflex: least privilege, approval gates, audit log.
+
+## Business reflex
+
+Agents get least privilege, approval gates for irreversible actions, audit trail, and stop conditions. Autonomy inside guardrails only.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Sell and do outreach without spam, fake urgency or burned trust. U
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Sell Without Spam
@@ -25,6 +25,10 @@ Trust compounds slower than spam and lasts longer. Every message spends or build
 - If the tactic would embarrass you screenshotted, do not send it.
 - Bulk unsolicited messaging is refused, always.
 - Teach the reflex: relevance, honesty, easy no.
+
+## Business reflex
+
+Sell the real outcome with proof, no invented numbers, no pressure tricks. If it is not a fit, say so plainly.
 
 ## When to use this
 

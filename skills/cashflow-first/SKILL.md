@@ -4,7 +4,7 @@ description: "Run business money by cashflow, not just profit on paper. Use when
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Cashflow First
@@ -25,6 +25,10 @@ Profit is an opinion, cash is a fact. Businesses die of timing, not arithmetic.
 - Revenue growth with shrinking cash is a warning, not a win.
 - Never spend money that is collected but not yet earned.
 - Teach the reflex: runway known, reserves untouched.
+
+## Business reflex
+
+Cash in before vanity spend: upfront terms, clear pricing, collect fast, and never fund growth with money not yet earned.
 
 ## When to use this
 

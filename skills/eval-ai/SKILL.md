@@ -4,7 +4,7 @@ description: "Evaluate AI output and agents with tests instead of vibes. Use whe
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Eval Your Ai
@@ -25,6 +25,10 @@ It felt smart in the demo is not evidence. Evals turn impressions into numbers.
 - A demo is a sample of one, chosen by the seller.
 - Record failures as new cases; the suite grows where reality bites.
 - Teach the reflex: real cases, pre-written criteria, dated results.
+
+## Business reflex
+
+Eval before trust: routing, behaviour, edge and failure cases on fresh agents, graded against criteria, results recorded honestly.
 
 ## When to use this
 

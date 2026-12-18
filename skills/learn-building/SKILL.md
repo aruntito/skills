@@ -4,7 +4,7 @@ description: "Learn skills by building real things instead of consuming courses.
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.6.0"
 ---
 
 # Learn By Building
@@ -25,6 +25,10 @@ Watching is not learning. Building exposes exactly what you do not know, in orde
 - Certificates without artefacts convince nobody, including you.
 - The project list is the curriculum.
 - Teach the reflex: build small, ship, log mistakes, repeat harder.
+
+## Business reflex
+
+Learn by shipping small real things, then deepen theory where the build exposed gaps. Portfolio proof beats certificate collecting.
 
 ## When to use this
 
