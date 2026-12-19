@@ -4,7 +4,7 @@ description: "Handle passwords, keys and tokens without leaking them. Use when s
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.7.0"
 ---
 
 # Secrets Hygiene
@@ -25,6 +25,10 @@ A leaked secret does not expire on its own. It works until someone rotates it, a
 - Deleting a leaked key from git history does not unleak it. Rotate.
 - If an AI or tool asks for a raw secret in chat, refuse and use secure entry.
 - Teach the reflex: vault, least privilege, rotate on exposure.
+
+## Security reflex
+
+Secrets live in a vault, never in code, chat or screenshots. One secret per environment, least privilege, expiry set, rotate on any exposure.
 
 ## When to use this
 

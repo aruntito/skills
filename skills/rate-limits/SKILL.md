@@ -4,7 +4,7 @@ description: "Stop abuse, spam and brute force with rate limits and friction. Us
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.7.0"
 ---
 
 # Rate Limit Abuse
@@ -25,6 +25,10 @@ Unlimited is an invitation. Every public action needs a budget.
 - Rate limits protect money and reputation, not just servers.
 - Never let retry logic amplify an attack into a self-DoS.
 - Teach the reflex: budget every public action, alert on hits.
+
+## Security reflex
+
+Budget every public action by account, IP and action. Slow down before blocking, add friction only where abuse is proven, alert on hits.
 
 ## When to use this
 

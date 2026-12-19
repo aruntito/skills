@@ -4,7 +4,7 @@ description: "Build privacy into products instead of bolting on a policy. Use wh
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.7.0"
 ---
 
 # Privacy By Design
@@ -25,6 +25,10 @@ The safest data is the data you never collected. Every field is liability with a
 - If you cannot explain why you collect it, stop collecting it.
 - Privacy promises must match the database, not the marketing page.
 - Teach the reflex: minimum data, named purpose, delete by default.
+
+## Security reflex
+
+Collect the minimum for a named purpose. Consent specific and revocable, every vendor known, export and delete without begging support.
 
 ## When to use this
 

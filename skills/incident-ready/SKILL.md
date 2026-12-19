@@ -4,7 +4,7 @@ description: "Respond to security incidents and outages calmly and in order. Use
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.7.0"
 ---
 
 # Incident Response
@@ -25,6 +25,10 @@ Incidents punish improvisation. The order is contain, understand, fix, tell, lea
 - Speed of honesty beats perfection of statement.
 - Never quietly fix a breach that affected users' data.
 - Teach the reflex: contain, preserve, scope, fix, tell, learn.
+
+## Security reflex
+
+Contain first, preserve evidence, scope honestly. Fix the root cause, rotate everything adjacent, verify the hole is closed, then tell and learn.
 
 ## When to use this
 
