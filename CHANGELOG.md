@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7.0 - 2026-12-20
+
+- Security 8 upgraded with security reflexes. Count locked at 99.
+
 ## v1.6.0 - 2026-12-18
 
 - Business/data/AI 10 upgraded with business reflexes. Count locked at 99.

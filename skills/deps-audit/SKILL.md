@@ -4,7 +4,7 @@ description: "Audit dependencies and supply chain risk before they audit you. Us
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.7.0"
 ---
 
 # Dependency Audit
@@ -25,6 +25,10 @@ Your code is a fraction of what you ship. The rest is other people's code, updat
 - A package with install scripts runs code on your machine by design. Read before trusting.
 - Updating everything blindly and never updating are both failures.
 - Teach the reflex: fewer deps, pinned, scanned, reviewed.
+
+## Security reflex
+
+Fewer dependencies, each one maintained and reviewed. Pin with a lockfile, scan in CI, treat a new package as new attack surface.
 
 ## When to use this
 

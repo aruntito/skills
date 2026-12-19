@@ -4,7 +4,7 @@ description: "Review code for security flaws, not just correctness. Use when rev
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.7.0"
 ---
 
 # Secure Code Review
@@ -25,6 +25,10 @@ AI writes confident code with confident holes. Review is where they get caught.
 - Approving code you did not read is signing a blank cheque.
 - The most dangerous line is the one that looks routine.
 - Teach the reflex: trace data, check access, test negatives.
+
+## Security reflex
+
+Trace the data flow and check access control on every endpoint, including boring reads. Hunt secrets, debug paths and disabled checks, test the negatives.
 
 ## When to use this
 
