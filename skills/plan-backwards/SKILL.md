@@ -4,7 +4,7 @@ description: "Plan backwards from the outcome and deadline. Use when starting pr
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.8.0"
 ---
 
 # Plan Backwards
@@ -25,6 +25,10 @@ Forward plans list activities. Backward plans expose dependencies while there is
 - A plan without dependencies is a wish list with dates.
 - If the backward chain does not fit, cut scope early, not quality late.
 - Teach the reflex: outcome first, steps backwards, critical path protected.
+
+## Planning reflex
+
+Write the finished state in one sentence, with date and evidence. Work back step by step to today, mark dependencies, owners and waiting time, find the critical path.
 
 ## When to use this
 

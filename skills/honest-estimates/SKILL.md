@@ -4,7 +4,7 @@ description: "Estimate work with ranges and evidence instead of single fake numb
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.8.0"
 ---
 
 # Estimate Honestly
@@ -25,6 +25,10 @@ Single-number estimates are lies with decimals. Ranges with reasons let people p
 - Precision without evidence is theatre.
 - The estimate includes testing, review, deploy and fixes, or it is half an estimate.
 - Teach the reflex: ranges, drivers named, unknowns timeboxed.
+
+## Planning reflex
+
+Ranges with confidence, never one fake-precise number. Break work into pieces done before, name unknowns, use past actuals over gut feel, include review time.
 
 ## When to use this
 

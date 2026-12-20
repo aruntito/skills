@@ -4,7 +4,7 @@ description: "Guard scope against silent growth that kills deadlines. Use when r
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.8.0"
 ---
 
 # Scope Creep Guard
@@ -25,6 +25,10 @@ Scope creep never announces itself. It arrives as small favours until the deadli
 - Just one small thing, repeated, is how projects double.
 - Protecting scope protects the relationship, not just the date.
 - Teach the reflex: in/out written, additions trade, later list visible.
+
+## Planning reflex
+
+Write scope in and out before work starts. Every addition trades against something, good ideas park visibly for later, and watch AI expansion too.
 
 ## When to use this
 

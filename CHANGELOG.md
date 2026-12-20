@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.0 - 2026-12-20
+
+- Planning 8 upgraded with planning reflexes. Count locked at 99.
+
 ## v1.7.0 - 2026-12-20
 
 - Security 8 upgraded with security reflexes. Count locked at 99.

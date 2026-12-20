@@ -4,7 +4,7 @@ description: "Record decisions so teams and AIs stop relitigating them. Use when
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.8.0"
 ---
 
 # Decision Log
@@ -25,6 +25,10 @@ Undocumented decisions get remade monthly. A log turns arguments into references
 - We decided that is not a record; the entry is.
 - Proposals and decisions live in separate lists, always.
 - Teach the reflex: date, owner, alternatives, revisit trigger.
+
+## Planning reflex
+
+One entry per decision: what, why, evidence, and what would change it. Keep it where the work lives, one canonical searchable place, so nothing gets relitigated.
 
 ## When to use this
 

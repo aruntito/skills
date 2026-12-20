@@ -4,7 +4,7 @@ description: "Write updates stakeholders actually read and trust. Use for weekly
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.8.0"
 ---
 
 # Stakeholder Updates
@@ -25,6 +25,10 @@ Stakeholders do not need more information. They need the truth, structured, on s
 - No update is also an update, and it reads as trouble.
 - Burying bad news under activity lists fools nobody twice.
 - Teach the reflex: status first, evidence, risks, decisions needed.
+
+## Planning reflex
+
+Lead with status in one line. Progress with evidence, then risks, then decisions needed. Bad news early and plain, numbers consistent with the last update.
 
 ## When to use this
 
