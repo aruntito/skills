@@ -4,7 +4,7 @@ description: "Add logging, metrics and alerts so production tells you the truth.
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Observability Basics
@@ -25,6 +25,10 @@ You cannot fix what you cannot see. Production without observability is guessing
 - An alert without a runbook is just anxiety delivered faster.
 - Logs you never read are storage bills, not observability.
 - Teach the reflex: golden signals, impact alerts, runbooks.
+
+## Growth reflex
+
+Logs, metrics and traces that answer what broke, for whom, since when. Alert on user impact, not noise, dashboards people actually open.
 
 ## When to use this
 

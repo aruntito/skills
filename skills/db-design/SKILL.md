@@ -4,7 +4,7 @@ description: "Design database schemas that stay correct as data grows. Use when 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Database Design
@@ -25,6 +25,10 @@ Schemas are promises. Every shortcut becomes a migration someone fears.
 - JSON blobs for everything is schema design postponed with interest.
 - The database is the last line of correctness; let it enforce.
 - Teach the reflex: model questions, constrain, index measured.
+
+## Growth reflex
+
+Model real entities and constraints first. Normalise until it hurts, index for real queries, migrations reversible and tested.
 
 ## When to use this
 

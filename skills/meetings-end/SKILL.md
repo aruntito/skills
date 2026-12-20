@@ -4,7 +4,7 @@ description: "Run meetings that end with decisions and owners. Use when meetings
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Meetings That End
@@ -25,6 +25,10 @@ A meeting without a decision is a group chat with calendar invites.
 - Status updates belong in writing; meetings are for unblocking.
 - If the decision maker is absent, reschedule, do not simulate.
 - Teach the reflex: decision named, owners dated, notes same day.
+
+## Growth reflex
+
+Agenda before, decision and owners after. End early when done, cancel meetings with no decision, async first for updates.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Do email marketing people open without spam tactics. Use when buil
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Email Marketing Honest
@@ -25,6 +25,10 @@ Email is rented attention in someone's private inbox. Earn every send.
 - Clickbait subjects train people to ignore or report you.
 - Deliverability is reputation accumulated per send.
 - Teach the reflex: permission, relevance, honest subject.
+
+## Growth reflex
+
+Send only with consent, clear sender and unsubscribe, value in every mail. No bought lists, no deceptive subject lines, measure replies not vanity opens.
 
 ## When to use this
 

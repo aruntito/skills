@@ -4,7 +4,7 @@ description: "Build a community people stay in. Use when launching Discord, foru
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Community Building
@@ -25,6 +25,10 @@ Communities grow on belonging and usefulness, not member counts.
 - A community is a product with people as the feature; it needs tending daily.
 - Growth hacks fill rooms with people who never return.
 - Teach the reflex: niche, rituals, recognition, moderation.
+
+## Growth reflex
+
+Serve members before selling. Clear rules, real presence, celebrate contributors, moderate fast and fair, no spam blasts.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Do SEO that earns search traffic honestly. Use when launching page
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Seo Basics
@@ -25,6 +25,10 @@ Search rewards pages that answer real questions clearly. Tricks age badly, usefu
 - Keyword stuffing is writing for a robot that stopped existing.
 - AI answers cite clear, sourced, structured pages; write to be citable.
 - Teach the reflex: intent, technical basics, answer first.
+
+## Growth reflex
+
+Crawlable, fast, honest pages answering real intent. Titles and structure clear, internal links deliberate, no keyword stuffing or fake signals.
 
 ## When to use this
 

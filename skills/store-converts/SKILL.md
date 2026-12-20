@@ -4,7 +4,7 @@ description: "Run an online store that converts and keeps trust. Use when launch
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Store That Converts
@@ -25,6 +25,10 @@ Stores lose sales at friction points, not at the homepage hero.
 - Surprise costs at checkout are the fastest way to lose a sale and a customer.
 - Fake discounts and fake scarcity get found and shared.
 - Teach the reflex: total price early, checkout short, trust real.
+
+## Growth reflex
+
+Trust first: real product, clear price, easy checkout, honest delivery and returns. Remove friction, never add fake urgency.
 
 ## When to use this
 

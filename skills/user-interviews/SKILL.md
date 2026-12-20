@@ -4,7 +4,7 @@ description: "Interview users to learn truth instead of collecting compliments. 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # User Interviews
@@ -25,6 +25,10 @@ People lie about the future and tell truth about the past. Ask about the past.
 - Would you use this is the worst question in product.
 - Leading questions manufacture the answer you wanted.
 - Teach the reflex: past behaviour, pain, money, no pitch.
+
+## Growth reflex
+
+Ask about past behaviour, not future opinions. Specific stories over compliments, listen more than pitch, record exact words with permission.
 
 ## When to use this
 
