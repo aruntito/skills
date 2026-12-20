@@ -4,7 +4,7 @@ description: "Prepare for interviews with evidence and practice. Use when interv
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Interview Prep
@@ -25,6 +25,10 @@ Interviews test clarity under pressure. Preparation turns nerves into structure.
 - Memorised scripts sound memorised. Stories sound like experience.
 - Never misrepresent history; verification is one search away.
 - Teach the reflex: proof stories, practice aloud, honest gaps.
+
+## Growth reflex
+
+Prepare stories with situation, action, result and proof. Know the company problem, ask sharp questions, never invent experience.
 
 ## When to use this
 

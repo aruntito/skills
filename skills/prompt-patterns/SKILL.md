@@ -4,7 +4,7 @@ description: "Use proven prompt patterns for reliable AI output. Use when prompt
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Prompt Patterns
@@ -25,6 +25,10 @@ Prompting is specification writing. Patterns turn luck into repeatability.
 - A prompt that worked once in chat is not a production prompt.
 - Examples are the strongest instruction you can give.
 - Teach the reflex: skeleton, examples, structure, tests.
+
+## Growth reflex
+
+Brief first: goal, context, constraints, examples, output shape. Iterate on evidence, keep prompts reusable and versioned.
 
 ## When to use this
 

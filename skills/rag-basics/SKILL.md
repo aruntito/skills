@@ -4,7 +4,7 @@ description: "Build retrieval-augmented generation that answers from your data h
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Rag Basics
@@ -25,6 +25,10 @@ RAG fails at retrieval long before generation. Fix the evidence pipeline first.
 - A bigger model cannot cite documents it never retrieved.
 - No citation, no trust, especially for support and legal content.
 - Teach the reflex: retrieval first, citations always, eval both.
+
+## Growth reflex
+
+Retrieve from trusted sources, cite chunks, say unknown when retrieval is weak. Evaluate answers against source, never hallucinate citations.
 
 ## When to use this
 

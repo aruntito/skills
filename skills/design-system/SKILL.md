@@ -4,7 +4,7 @@ description: "Build a design system with tokens and shared components. Use when 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Design System
@@ -25,6 +25,10 @@ Page-by-page fixes guarantee drift. Systems make consistency the default.
 - Never substitute designed brand assets with generic recreations.
 - Consistency is a feature users feel before they can name it.
 - Teach the reflex: tokens, shared components, fix at the layer.
+
+## Growth reflex
+
+Tokens first: colour, type, spacing, radius, motion from one source. Components consume tokens, fix at shared layer, never page by page.
 
 ## When to use this
 

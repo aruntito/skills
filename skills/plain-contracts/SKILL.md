@@ -4,7 +4,7 @@ description: "Understand and write plain-language agreements. Use when signing c
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Contracts Plain
@@ -25,6 +25,10 @@ A contract you cannot understand is a risk you cannot price. Plain words protect
 - Verbal agreements are worth the memory of the angrier party.
 - If a clause would embarrass them read aloud, negotiate it.
 - Teach the reflex: five terms clear, exit read, copies kept.
+
+## Growth reflex
+
+Plain words, clear scope, price, timeline, ownership and exit. If a clause needs a lawyer to understand, rewrite it.
 
 ## When to use this
 

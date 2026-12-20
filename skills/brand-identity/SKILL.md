@@ -4,7 +4,7 @@ description: "Build a brand identity people recognise and trust. Use when naming
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Brand Identity
@@ -25,6 +25,10 @@ A brand is what people remember when you are not in the room. Generic is invisib
 - Copying a famous brand's look borrows their trust and your legal risk.
 - Recognition compounds; redesigns reset it. Change rarely, deliberately.
 - Teach the reflex: position, name, thesis, consistency.
+
+## Growth reflex
+
+One clear promise, consistent name, voice and visuals everywhere. Never substitute designed brand assets or invent proof to look bigger.
 
 ## When to use this
 

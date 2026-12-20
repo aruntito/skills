@@ -4,7 +4,7 @@ description: "Build landing pages that convert without lying. Use when launching
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Landing Pages
@@ -25,6 +25,10 @@ A landing page has one job. Everything else is decoration competing with it.
 - Fake urgency and fake proof convert once and poison the brand.
 - If visitors cannot say what it is in five seconds, rewrite the headline.
 - Teach the reflex: outcome headline, one action, honest proof.
+
+## Growth reflex
+
+One promise, one proof, one action above the fold. Specific headline, honest pricing, fast load, mobile first, test one change at a time.
 
 ## When to use this
 

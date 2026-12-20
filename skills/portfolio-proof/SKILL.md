@@ -4,7 +4,7 @@ description: "Build a portfolio that proves skill with evidence. Use when job hu
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Portfolio Proof
@@ -25,6 +25,10 @@ Claims are cheap; proof is rare. Show the work, the result and your exact role.
 - A portfolio of tutorials proves you can follow, not build.
 - Verifiable proof beats adjectives every time.
 - Teach the reflex: outcome, role, evidence, current.
+
+## Growth reflex
+
+Show shipped work with role, problem, result and evidence links. Private work described honestly, never inflated, numbers only when verified.
 
 ## When to use this
 

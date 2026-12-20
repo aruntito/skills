@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9.0 - 2026-12-20
+
+- Design/marketing/career/commerce/AI 18 upgraded with growth reflexes. Count locked at 99.
+
 ## v1.8.0 - 2026-12-20
 
 - Planning 8 upgraded with planning reflexes. Count locked at 99.

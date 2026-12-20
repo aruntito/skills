@@ -4,7 +4,7 @@ description: "Negotiate deals, salary and contracts fairly and firmly. Use when 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Negotiate Fair
@@ -25,6 +25,10 @@ Negotiation is problem solving with different information. Fair and firm beats c
 - A deal that humiliates one side gets renegotiated by behaviour.
 - Get it in writing while goodwill is warm.
 - Teach the reflex: alternative known, trade value, write it down.
+
+## Growth reflex
+
+Know your walk-away, trade never just concede, put terms in writing. Fair deals repeat, extracted deals churn.
 
 ## When to use this
 

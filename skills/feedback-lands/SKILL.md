@@ -4,7 +4,7 @@ description: "Give and receive feedback that improves work without damaging peop
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.9.0"
 ---
 
 # Feedback That Lands
@@ -25,6 +25,10 @@ Feedback about the work, with evidence and a next step, lands. Feedback about th
 - Vague praise and vague criticism teach nothing.
 - Never deliver feedback angry; schedule it calm.
 - Teach the reflex: observation, impact, request, follow up.
+
+## Growth reflex
+
+Specific, kind, actionable: observation, impact, suggestion. Feedback on work, never person, close the loop after change.
 
 ## When to use this
 
