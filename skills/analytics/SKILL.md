@@ -4,7 +4,7 @@ description: "Set up product analytics that answer questions. Use when instrumen
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Analytics Setup
@@ -26,6 +26,10 @@ Events without a question are noise with storage costs.
 - Track fewer, better events.
 - If nobody acts on a metric, stop collecting it.
 - Teach the reflex: decision-first events, verified, private.
+
+## Ops reflex
+
+Track events that answer decisions, consent respected, definitions documented. Dashboards checked against raw data, vanity labelled.
 
 ## When to use this
 

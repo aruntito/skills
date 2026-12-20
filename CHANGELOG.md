@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.0.0 - 2026-12-21
+
+- Ops 15 upgraded with ops reflexes. Count locked at 99.
+
 ## v1.9.0 - 2026-12-20
 
 - Design/marketing/career/commerce/AI 18 upgraded with growth reflexes. Count locked at 99.

@@ -4,7 +4,7 @@ description: "Set up CI that catches real problems fast. Use when builds are slo
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Ci That Helps
@@ -27,6 +27,10 @@ CI people ignore is worse than none; it trains merging red.
 - Never merge on red and hope.
 - CI green is evidence, not proof of live behaviour.
 - Teach the reflex: fast, required, flaky fixed.
+
+## Ops reflex
+
+CI catches breakage before merge: build, tests, lint, security scan. Fast feedback, flaky tests fixed not ignored, green means mergeable.
 
 ## When to use this
 

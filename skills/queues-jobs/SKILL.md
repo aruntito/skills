@@ -4,7 +4,7 @@ description: "Design background jobs and queues that do not lose work. Use when 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Queues And Jobs
@@ -24,6 +24,10 @@ Async work fails silently unless you design for visibility.
 - Fire-and-forget is lose-and-apologise.
 - Every job needs an owner and a failure path.
 - Teach the reflex: idempotent, retry bounded, dead-letter watched.
+
+## Ops reflex
+
+Background jobs idempotent, retry with backoff, dead letter visible. Queue depth alerted, poison jobs isolated, never silent loss.
 
 ## When to use this
 

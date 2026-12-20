@@ -4,7 +4,7 @@ description: "Work remotely with clarity across timezones. Use when running dist
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Remote Work
@@ -27,6 +27,10 @@ Remote fails on ambiguity, not distance. Write it down.
 - Meetings replace missing documentation.
 - Timezone respect is a retention feature.
 - Teach the reflex: async written, overlap protected, output trusted.
+
+## Ops reflex
+
+Async first, written decisions, overlapping hours for live work. Trust by output, meetings rare and purposeful, timezones respected.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Run database and data migrations without downtime or loss. Use whe
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Migrations Safe
@@ -25,6 +25,10 @@ Migrations touch the one thing you cannot recreate: user data.
 - Never migrate and deploy breaking code in one step.
 - Friday night is not migration time.
 - Teach the reflex: backup, expand-contract, verify counts.
+
+## Ops reflex
+
+Backup first, migration reversible, tested on copy, expand then contract. Never destructive change without verified restore path.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Integrate payments safely and reconcile them. Use when adding chec
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Payments Integrate
@@ -26,6 +26,10 @@ Payments fail in more ways than success. Design every failure path first.
 - A success redirect is not proof of payment.
 - Reconciliation catches what dashboards hide.
 - Teach the reflex: webhook truth, idempotent, reconciled.
+
+## Ops reflex
+
+Checkout clear total before pay, webhooks verified and idempotent, refunds and failures handled, never store card data yourself.
 
 ## When to use this
 

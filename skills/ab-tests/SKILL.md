@@ -4,7 +4,7 @@ description: "Run A/B tests that produce decisions, not noise. Use when testing 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Ab Testing
@@ -27,6 +27,10 @@ Most A/B tests are underpowered stories. Design for a decision before starting.
 - Statistical significance is not business significance.
 - Testing tiny traffic produces confident nonsense.
 - Teach the reflex: hypothesis first, powered, decided.
+
+## Ops reflex
+
+One hypothesis, enough sample, pre-set metric and duration. No peeking to significance, ship winner, record loser learnings.
 
 ## When to use this
 
