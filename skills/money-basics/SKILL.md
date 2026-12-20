@@ -4,7 +4,7 @@ description: "Manage personal money with simple systems. Use when budgeting, sav
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Personal Finance
@@ -27,6 +27,10 @@ Personal finance is behaviour with arithmetic attached. Systems beat motivation.
 - This is education, not financial advice.
 - Big decisions get a professional.
 - Teach the reflex: burn known, buffer first, automate.
+
+## Life reflex
+
+Spend less than earn, emergency buffer first, high interest debt priority, invest simple and long term. Track weekly, no tips chasing.
 
 ## When to use this
 

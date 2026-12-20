@@ -4,7 +4,7 @@ description: "Refactor code without breaking behaviour. Use when cleaning legacy
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Refactoring Safe
@@ -27,6 +27,10 @@ Refactoring changes structure, not behaviour. Prove behaviour stayed.
 - Big-bang rewrites fail quietly for months.
 - No tests means refactor is gambling.
 - Teach the reflex: tests first, small steps, behaviour proven.
+
+## Life reflex
+
+Tests first, small steps, behaviour unchanged, diff reviewed. Refactor when change is coming, never big bang rewrite without proof.
 
 ## When to use this
 

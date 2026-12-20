@@ -4,7 +4,7 @@ description: "Run sales calls that diagnose before pitching. Use when selling se
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Sales Calls
@@ -25,6 +25,10 @@ People buy understood problems, not feature tours.
 - Talking most of the call means losing it.
 - Never invent customers, results or deadlines.
 - Teach the reflex: diagnose, map proof, next step dated.
+
+## Life reflex
+
+Listen to problem first, qualify honestly, next step clear. No pressure, no invented proof, follow up once with value.
 
 ## When to use this
 

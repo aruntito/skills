@@ -4,7 +4,7 @@ description: "Work safely in legacy codebases. Use when inheriting old systems, 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Legacy Code
@@ -24,6 +24,10 @@ Legacy code is code that makes money and lacks tests. Respect both facts.
 - Rewrites underestimate hidden behaviour every time.
 - The original authors had constraints you cannot see.
 - Teach the reflex: map, characterise, strangle gradually.
+
+## Life reflex
+
+Understand before touching, characterisation tests, strangler pattern. Respect why it exists, improve seam by seam, document traps.
 
 ## When to use this
 

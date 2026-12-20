@@ -4,7 +4,7 @@ description: "Maintain open-source projects people trust. Use when releasing lib
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Open Source Maintain
@@ -25,6 +25,10 @@ Open source is a promise of maintenance. Releases are where trust is kept or los
 - Stars are not maintenance.
 - Abandoned but popular is a liability for users.
 - Teach the reflex: changelog, cadence, contributors welcomed.
+
+## Life reflex
+
+Issues triaged, PRs reviewed kindly and firmly, releases regular, changelog honest. Maintainer time protected, contributors credited.
 
 ## When to use this
 

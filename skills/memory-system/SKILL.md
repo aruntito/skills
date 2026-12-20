@@ -4,7 +4,7 @@ description: "Build a personal or team memory system that resurfaces what matter
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Memory System
@@ -27,6 +27,10 @@ Memory is not storage. It is retrieval at the moment of need.
 - A second brain you never open is a first landfill.
 - Write for the future reader who forgot everything.
 - Teach the reflex: capture, process, resurface.
+
+## Life reflex
+
+Write decisions and context where future you will find them. One canonical place, searchable, updated when facts change, private stays private.
 
 ## When to use this
 

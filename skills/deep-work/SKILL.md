@@ -4,7 +4,7 @@ description: "Protect deep work in a distracted day. Use when focus is fragmente
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Deep Work
@@ -26,6 +26,10 @@ Hard problems need hours, not minutes between pings.
 - Environment beats willpower.
 - Design both.
 - Teach the reflex: block protected, outcome named, loops captured.
+
+## Life reflex
+
+Protect long focus blocks, one hard thing at a time, notifications off. Shallow work batched, energy matched to task difficulty.
 
 ## When to use this
 
