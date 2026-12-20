@@ -4,7 +4,7 @@ description: "Design software architecture that stays changeable. Use when start
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Code Architecture
@@ -27,6 +27,10 @@ Architecture is decisions that are expensive to reverse. Spend thought there, sp
 - Microservices for a team of one is distributed self-harm.
 - Patterns serve problems, not resumes.
 - Teach the reflex: boundaries, one-way deps, decisions recorded.
+
+## Life reflex
+
+Boundaries clear, dependencies one way, shared layer fixes. Simple until scale proves need, decisions recorded with trade-offs.
 
 ## When to use this
 

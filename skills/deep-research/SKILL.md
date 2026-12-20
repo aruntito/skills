@@ -4,7 +4,7 @@ description: "Research topics deeply with sources you can defend. Use when inves
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Research Deep
@@ -24,6 +24,10 @@ Search results are starting points, not evidence. Depth is following sources to 
 - AI summaries of summaries drift from truth.
 - A confident claim without a source is a hypothesis.
 - Teach the reflex: primary sources, triangulate, unknowns named.
+
+## Life reflex
+
+Question first, sources primary where possible, claims cited, contradictions named. Separate fact, inference and opinion, stop when decision is clear.
 
 ## When to use this
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.1.0 - 2026-12-21
+
+- Final 14 upgraded with life reflexes. All 99 now upgraded. Count locked at 99.
+
 ## v2.0.0 - 2026-12-21
 
 - Ops 15 upgraded with ops reflexes. Count locked at 99.

@@ -4,7 +4,7 @@ description: "Set team rituals that create alignment without meeting overload. U
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Team Rituals
@@ -25,6 +25,10 @@ Rituals are operating system for teams. Few, purposeful, kept.
 - Rituals without outputs become theatre.
 - Consistency beats intensity.
 - Teach the reflex: few rituals, outputs named, dead ones killed.
+
+## Life reflex
+
+Few rituals, each with purpose: planning, review, retro. Written updates, decisions logged, cancel ritual that stops helping.
 
 ## When to use this
 

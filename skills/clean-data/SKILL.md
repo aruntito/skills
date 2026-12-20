@@ -4,7 +4,7 @@ description: "Clean messy data without corrupting it. Use when importing spreads
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Data Cleaning
@@ -26,6 +26,10 @@ Cleaning data silently is editing history. Every change needs a trail.
 - Deleting duplicates without a rule deletes customers.
 - Manual spreadsheet fixes do not scale or audit.
 - Teach the reflex: raw preserved, rules scripted, validated.
+
+## Life reflex
+
+Profile before cleaning, keep raw untouched, document every transformation. Duplicates, nulls and outliers handled explicitly, reproducible pipeline.
 
 ## When to use this
 

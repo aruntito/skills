@@ -4,7 +4,7 @@ description: "Name products, features, variables and files clearly. Use when nam
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Naming Things
@@ -26,6 +26,10 @@ Names are user interface. Confusing names tax every future conversation.
 - Clever names that need explaining are not clever.
 - Searchability is part of naming.
 - Teach the reflex: outcome names, consistent, conflict-checked.
+
+## Life reflex
+
+Short, direct, memorable, searchable. Name says what it does, check collisions and meanings, rename early before it spreads.
 
 ## When to use this
 

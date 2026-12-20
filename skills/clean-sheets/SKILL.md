@@ -4,7 +4,7 @@ description: "Build spreadsheets others can trust and maintain. Use when modelli
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Spreadsheet Clean
@@ -26,6 +26,10 @@ A spreadsheet is software with worse tooling. Treat it that way.
 - Colour is not documentation.
 - If only you understand it, it is a liability.
 - Teach the reflex: separated, consistent, checked.
+
+## Life reflex
+
+One table, clear headers, no merged cells, formulas consistent, totals checked. Source and date on sheet, inputs separated from calculations.
 
 ## When to use this
 

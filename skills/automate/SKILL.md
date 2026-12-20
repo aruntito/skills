@@ -4,7 +4,7 @@ description: "Automate repetitive work safely. Use when tasks repeat weekly, man
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.1.0"
 ---
 
 # Automation First
@@ -28,6 +28,10 @@ Automate the boring, keep humans on judgement. In that order.
 - If it runs once, do it manually well.
 - Automation without monitoring is delegation without supervision.
 - Teach the reflex: repeat cost ranked, gates kept, failures loud.
+
+## Life reflex
+
+Automate repeated, stable, measurable work. Manual first to learn, then automate with logs, alerts and manual override.
 
 ## When to use this
 
