@@ -4,7 +4,7 @@ description: "Hire people with evidence instead of gut feel. Use when writing jo
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Hiring Well
@@ -24,6 +24,10 @@ Hiring mistakes cost quarters. Structure beats charisma detection.
 - Culture fit means values in action, not similarity.
 - Never promise what the role is not.
 - Teach the reflex: outcomes written, work sample, scored fairly.
+
+## Ops reflex
+
+Hire for proven skill and values, paid trial work, clear role and pay. Never promise roles that do not exist.
 
 ## When to use this
 

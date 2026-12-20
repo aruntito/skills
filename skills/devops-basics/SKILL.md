@@ -4,7 +4,7 @@ description: "Run infrastructure simply and reliably. Use when setting up server
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Devops Basics
@@ -26,6 +26,10 @@ Boring infrastructure is a compliment. Automate the repeatable, document the res
 - Manual production edits are incidents waiting for a witness.
 - If only one person can deploy, that is the risk.
 - Teach the reflex: automated deploy, tested restore, logged changes.
+
+## Ops reflex
+
+Automate build, test, deploy and rollback. Infrastructure as code, environments separate, secrets in vault, deploys boring and reversible.
 
 ## When to use this
 

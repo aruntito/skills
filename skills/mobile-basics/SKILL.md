@@ -4,7 +4,7 @@ description: "Build mobile apps that feel native and survive real devices. Use w
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Mobile App Basics
@@ -26,6 +26,10 @@ Phones are slow, networks lie, screens vary. Design for the worst device your us
 - App size and startup time are features.
 - Review guidelines read before building, not before submitting.
 - Teach the reflex: worst device, offline core, staged rollout.
+
+## Ops reflex
+
+Design for small screens, touch, offline and battery. Large targets, fast startup, graceful poor network, test on real devices.
 
 ## When to use this
 

@@ -4,7 +4,7 @@ description: "Design onboarding that gets users to first value fast. Use when ac
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Onboarding Flow
@@ -27,6 +27,10 @@ Users do not owe you setup time. Earn it with early value.
 - Every field costs activation.
 - Justify each.
 - Teach the reflex: first value fast, ask less, measure leaks.
+
+## Ops reflex
+
+First value in minutes, few steps, progress visible, skip allowed. Teach by doing, measure drop-off step by step.
 
 ## When to use this
 

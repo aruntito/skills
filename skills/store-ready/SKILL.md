@@ -4,7 +4,7 @@ description: "Prepare app store listings and submissions that pass review. Use w
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # App Store Ready
@@ -26,6 +26,10 @@ Review rejection is a schedule risk you can mostly prevent.
 - Never fake reviews, ratings or screenshots.
 - Rejection reply: fix, explain change, resubmit calmly.
 - Teach the reflex: honest metadata, privacy exact, review time planned.
+
+## Ops reflex
+
+Store listing honest: real screenshots, clear privacy, working support link, policy compliant. Rejection reasons fixed, never argued around.
 
 ## When to use this
 

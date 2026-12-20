@@ -4,7 +4,7 @@ description: "Build retention through habit and value, not dark patterns. Use wh
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Retention Loops
@@ -27,6 +27,10 @@ Retention is product-market fit measured over time. Tricks borrow from trust.
 - Dark patterns retain accounts and lose people.
 - If value is weekly, do not force daily habits.
 - Teach the reflex: cohorts first, value loop, honest notifications.
+
+## Ops reflex
+
+Retention from real value loops, not dark patterns. Cohort honestly, fix churn cause, win back with respect.
 
 ## When to use this
 

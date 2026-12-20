@@ -4,7 +4,7 @@ description: "Build search users trust. Use when adding product search, site sea
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Search That Works
@@ -26,6 +26,10 @@ Search is a promise: type what you want, get it. Broken search reads as broken p
 - It is a product roadmap.
 - Paid placement labelled, never disguised as relevance.
 - Teach the reflex: synonyms, zero-result rescue, query logs.
+
+## Ops reflex
+
+Search returns relevant results fast with empty state help. Index freshness visible, typos tolerated, filters honest, measure zero-result queries.
 
 ## When to use this
 

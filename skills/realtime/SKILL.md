@@ -4,7 +4,7 @@ description: "Build realtime features like chat, presence and live updates relia
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "2.0.0"
 ---
 
 # Realtime Features
@@ -26,6 +26,10 @@ Realtime is distributed systems wearing a friendly UI.
 - Measure first.
 - Ordering and duplicates handled explicitly.
 - Teach the reflex: disconnect designed, server truth, channels authorised.
+
+## Ops reflex
+
+Realtime only where it earns complexity. Reconnect, ordering and presence handled, fallback to polling, load tested before launch.
 
 ## When to use this
 
