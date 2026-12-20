@@ -4,7 +4,7 @@ description: "Track project risks before they become incidents. Use when plannin
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.8.0"
 ---
 
 # Risk Register
@@ -25,6 +25,10 @@ Risks written down get managed. Risks in heads get discovered at the worst momen
 - A risk with no owner and no signal is a surprise scheduled.
 - Mitigation cheaper than the incident is the whole point.
 - Teach the reflex: named, scored, owned, signalled.
+
+## Planning reflex
+
+Write each risk as cause, event, impact. Score likelihood and impact, give every top risk an owner and a trigger, review weekly before it becomes an incident.
 
 ## When to use this
 

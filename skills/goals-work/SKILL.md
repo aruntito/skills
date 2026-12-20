@@ -4,7 +4,7 @@ description: "Set goals and OKRs that change behaviour instead of decorating sli
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.8.0"
 ---
 
 # Goals That Work
@@ -25,6 +25,10 @@ A goal nobody checks is a poster. Few, measurable, reviewed goals move work.
 - If hitting the goal would not change anything, it is the wrong goal.
 - Too many goals is focus-one failing at team scale.
 - Teach the reflex: few outcomes, baseline, weekly review.
+
+## Planning reflex
+
+One objective, few key results, each measurable from a named source. Key results are outcomes, not activities. Baseline first, review weekly in fifteen minutes.
 
 ## When to use this
 

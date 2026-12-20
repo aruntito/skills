@@ -4,7 +4,7 @@ description: "Build roadmaps that survive contact with reality. Use when plannin
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.8.0"
 ---
 
 # Roadmap Honest
@@ -25,6 +25,10 @@ A roadmap is a communication tool, not a promise carved in stone. Honest horizon
 - Roadmap dates without capacity math are marketing, not planning.
 - Saying later honestly beats saying soon repeatedly.
 - Teach the reflex: horizons, outcomes, confidence shown.
+
+## Planning reflex
+
+Now, next, later, not fake dates. Every item names the problem and outcome, shows dependencies and capacity, and marks confidence plus what would change it.
 
 ## When to use this
 
