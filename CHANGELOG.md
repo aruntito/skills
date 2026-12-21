@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.1.1 - 2026-12-21
+
+- Plugin manifests aligned to 2.1.0. Count locked at 99.
+
 ## v2.1.0 - 2026-12-21
 
 - Final 14 upgraded with life reflexes. All 99 now upgraded. Count locked at 99.
