@@ -11,6 +11,13 @@ metadata:
 
 Account created is not submitted. Submitted is not published. A success screen is not proof.
 
+## The method
+
+1. Confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission.
+2. Preflight each platform: canonical source sheet, existing account, sign-in method, correct session and field limits.
+3. Work one verified state at a time, keeping created, submitted, pending, scheduled, published and verified separate with evidence.
+4. Report the full inventory by state, with public URL, reference number or confirmation time for every claim.
+
 ## Scope and authority
 
 - Work only on accounts the owner controls or is authorised to manage. Never impersonate another person or organisation, create fake accounts, or misrepresent identity, history or eligibility on a form. If the only available options are false, stop and report that.
@@ -63,7 +70,7 @@ Use account-truth when for multi-platform profile updates, directory and editori
 
 **Who:** Anyone doing this work with an AI agent, especially when for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 0 method steps below in order, starting with: . Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 4 method steps above in order, starting with: confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -77,7 +84,7 @@ Use account-truth when for multi-platform profile updates, directory and editori
 
 ```mermaid
 flowchart TD
-    
+    S0["Confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission"] --> S1["Preflight each platform: canonical source sheet, existing account, sign-in method, correct session and field limits"] --> S2["Work one verified state at a time, keeping created, submitted, pending, scheduled, published and verified separate with evidence"] --> S3["Report the full inventory by state, with public URL, reference number or confirmation time for every claim"]
 ```
 
 Read it top to bottom. Each box in account truth must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
@@ -86,7 +93,10 @@ Read it top to bottom. Each box in account truth must leave evidence the next bo
 
 Scenario: you are for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. A careful run:
 
-
+1. Confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission..
+2. Preflight each platform: canonical source sheet, existing account, sign-in method, correct session and field limits..
+3. Work one verified state at a time, keeping created, submitted, pending, scheduled, published and verified separate with evidence..
+4. Report the full inventory by state, with public URL, reference number or confirmation time for every claim..
 
 The output is the account-truth result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -118,7 +128,10 @@ The output is the account-truth result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-
+- [ ] Confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission
+- [ ] Preflight each platform: canonical source sheet, existing account, sign-in method, correct session and field limits
+- [ ] Work one verified state at a time, keeping created, submitted, pending, scheduled, published and verified separate with evidence
+- [ ] Report the full inventory by state, with public URL, reference number or confirmation time for every claim
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -127,13 +140,13 @@ The output is the account-truth result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 0. Skipping one is a named decision, not a shortcut.
+- Method steps: 4. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 487 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 7. Description length: 487 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for account truth: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -141,7 +154,7 @@ Plain rule for account truth: pay the small cost early and in the open. Late fix
 
 In one line: Align profiles and track publishing or submission state across web platforms without overstating progress.
 
-Start here: 
+Start here: Confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission.
 
 You need before starting: the actual account truth request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
 
@@ -151,41 +164,41 @@ You get at the end: the account truth work finished, proof it was checked live, 
 
 | Do | Do not |
 | --- | --- |
-| Start with:  | Jump straight to the visible output |
+| Start with: Confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission | Jump straight to the visible output |
 | Name uncertainty plainly | Invent facts, numbers or history |
 | Verify the live result | Trust a success screen or a memory |
-| Finish with:  | Call it done on a success screen |
+| Finish with: Report the full inventory by state, with public URL, reference number or confirmation time for every claim | Call it done on a success screen |
 
 ## Common mistakes
 
-- Work only on accounts the owner controls or is authorised to manage. Never impersonate another person or organisation, create fake accounts, or misrepresent identity, history or eligibility on a form. If the only available options are false, stop and report that.
-- Never ask the owner for an existing username or password. Use the platform's approved sign-in route. When account creation is authorised and registration is mandatory, use a unique generated password for that site through an approved secure route.
-- Never bypass a human check, verification step or platform restriction, and never retry a step a platform has refused in order to get around the refusal. Name the blocker and the one action only the owner can take.
+- Rushing past step 1 (confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission.) because the output already looks finished.
+- Rushing past step 2 (preflight each platform: canonical source sheet, existing account, sign-in method, correct session and field limits.) because the output already looks finished.
+- Rushing past step 3 (work one verified state at a time, keeping created, submitted, pending, scheduled, published and verified separate with evidence.) because the output already looks finished.
 
 ## If it goes wrong
 
-Stop before the damage spreads. For account-truth, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (the first step), and verify the live result again before saying it is fixed.
+Stop before the damage spreads. For account-truth, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission), and verify the live result again before saying it is fixed.
 
 ## Questions people ask
 
-**Is this overkill for small work?** If the work touches account truth and anyone else sees the result, no. For a private draft nobody will act on, do step one () and the final check only.
+**Is this overkill for small work?** If the work touches account truth and anyone else sees the result, no. For a private draft nobody will act on, do step one (confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission) and the final check only.
 
 **What if a step cannot be done?** Say which step, why, and what risk remains. For account-truth, the risky gap is usually: work only on accounts the owner controls or is authorised to manage. Never impersonate another person or organisation, create fake accounts, or misrepresent identity, history or eligibility on a form. If the only available options are false, stop and report that.
 
-**How do I know it worked?** The last step is done and evidenced: the result is verified. If you cannot point to that evidence, it is not done yet.
+**How do I know it worked?** The last step is done and evidenced: report the full inventory by state, with public URL, reference number or confirmation time for every claim. If you cannot point to that evidence, it is not done yet.
 
 ## Trigger phrases
 
-Use account-truth when the request sounds like: "created, submitted, pending, scheduled, published and verified must stay separate", "help me with account truth", or any task where skipping the first step would cause rework. If none of those match, another skill probably owns it.
+Use account-truth when the request sounds like: "created, submitted, pending, scheduled, published and verified must stay separate", "help me with account truth", or any task where skipping confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission would cause rework. If none of those match, another skill probably owns it.
 
 ## Output format
 
-Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For account-truth, the evidence must cover the final step: the verified result.
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For account-truth, the evidence must cover the final step: report the full inventory by state, with public URL, reference number or confirmation time for every claim.
 
 ## Before and after
 
-Before: the first step skipped, output looks finished, mistakes surface late.
-After account-truth: the result is evidenced, uncertainty named early, anyone can check it in minutes.
+Before: confirm scope and authority: owner-controlled accounts only, exact copy approved before public or sensitive submission skipped, output looks finished, mistakes surface late.
+After account-truth: report the full inventory by state, with public URL, reference number or confirmation time for every claim is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

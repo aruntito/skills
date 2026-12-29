@@ -13,6 +13,15 @@ Merged is not deployed. A success screen is not proof. An agent report is a clai
 
 Work gate by gate. A gate passes only on evidence you checked yourself, for the exact commit, environment and moment in question. Evidence expires when the head commit, config or environment changes after you checked it.
 
+## The method
+
+1. Gate 0: state scope, repository, environment and authority for each exact step.
+2. Gate 1: prove the source of truth from the remote branch, head commit and open pull requests.
+3. Gate 2: fix consistency at the shared layer and audit every route.
+4. Gate 3: prove CI ran and passed on the exact head commit.
+5. Gate 4: deploy only through the proven route, with backup and rollback shown first.
+6. Gate 5: verify the rendered live result and the deployed version.
+
 ## Gate 0: Scope and authority
 
 - State what is being verified, in which repository and environment, and what "done" would have to mean.
@@ -99,7 +108,7 @@ Use ship-verified when for pull request review or merge, branch consolidation, d
 
 **Who:** Anyone doing this work with an AI agent, especially when for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's "done" report against source, CI and the live system, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 0 method steps below in order, starting with: . Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps above in order, starting with: gate 0: state scope, repository, environment and authority for each exact step. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's "done" report against source, CI and the live system. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -113,7 +122,7 @@ Use ship-verified when for pull request review or merge, branch consolidation, d
 
 ```mermaid
 flowchart TD
-    
+    S0["Gate 0: state scope, repository, environment and authority for each exact step"] --> S1["Gate 1: prove the source of truth from the remote branch, head commit and open pull requests"] --> S2["Gate 2: fix consistency at the shared layer and audit every route"] --> S3["Gate 3: prove CI ran and passed on the exact head commit"] --> S4["Gate 4: deploy only through the proven route, with backup and rollback shown first"] --> S5["Gate 5: verify the rendered live result and the deployed version"]
 ```
 
 Read it top to bottom. Each box in ship verified must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
@@ -122,7 +131,12 @@ Read it top to bottom. Each box in ship verified must leave evidence the next bo
 
 Scenario: you are for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's "done" report against source, CI and the live system. A careful run:
 
-
+1. Gate 0: state scope, repository, environment and authority for each exact step..
+2. Gate 1: prove the source of truth from the remote branch, head commit and open pull requests..
+3. Gate 2: fix consistency at the shared layer and audit every route..
+4. Gate 3: prove CI ran and passed on the exact head commit..
+5. Gate 4: deploy only through the proven route, with backup and rollback shown first..
+6. Gate 5: verify the rendered live result and the deployed version..
 
 The output is the ship-verified result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -172,7 +186,12 @@ The output is the ship-verified result plus its evidence trail: checked, changed
 
 ## Finish checklist
 
-
+- [ ] Gate 0: state scope, repository, environment and authority for each exact step
+- [ ] Gate 1: prove the source of truth from the remote branch, head commit and open pull requests
+- [ ] Gate 2: fix consistency at the shared layer and audit every route
+- [ ] Gate 3: prove CI ran and passed on the exact head commit
+- [ ] Gate 4: deploy only through the proven route, with backup and rollback shown first
+- [ ] Gate 5: verify the rendered live result and the deployed version
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -181,13 +200,13 @@ The output is the ship-verified result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 0. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 441 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 441 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ship verified: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -195,7 +214,7 @@ Plain rule for ship verified: pay the small cost early and in the open. Late fix
 
 In one line: Verify a code release end to end before claiming it shipped.
 
-Start here: 
+Start here: Gate 0: state scope, repository, environment and authority for each exact step.
 
 You need before starting: the actual ship verified request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
 
@@ -205,41 +224,41 @@ You get at the end: the ship verified work finished, proof it was checked live, 
 
 | Do | Do not |
 | --- | --- |
-| Start with:  | Jump straight to the visible output |
+| Start with: Gate 0: state scope, repository, environment and authority for each exact step | Jump straight to the visible output |
 | Name uncertainty plainly | Invent facts, numbers or history |
 | Verify the live result | Trust a success screen or a memory |
-| Finish with:  | Call it done on a success screen |
+| Finish with: Gate 5: verify the rendered live result and the deployed version | Call it done on a success screen |
 
 ## Common mistakes
 
-- State what is being verified, in which repository and environment, and what "done" would have to mean.
-- Default to read-only. Merges, deploys, production migrations, rollbacks, branch deletion, force-pushes, secret rotation and production data changes each need the owner's explicit go for that exact step, unless it was already given.
-- Do not use this skill for routine local edits, formatting, or writing release notes. It is for the path from claimed-done to proven-live.
+- Rushing past step 1 (gate 0: state scope, repository, environment and authority for each exact step.) because the output already looks finished.
+- Rushing past step 2 (gate 1: prove the source of truth from the remote branch, head commit and open pull requests.) because the output already looks finished.
+- Rushing past step 3 (gate 2: fix consistency at the shared layer and audit every route.) because the output already looks finished.
 
 ## If it goes wrong
 
-Stop before the damage spreads. For ship-verified, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (the first step), and verify the live result again before saying it is fixed.
+Stop before the damage spreads. For ship-verified, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (gate 0: state scope, repository, environment and authority for each exact step), and verify the live result again before saying it is fixed.
 
 ## Questions people ask
 
-**Is this overkill for small work?** If the work touches ship verified and anyone else sees the result, no. For a private draft nobody will act on, do step one () and the final check only.
+**Is this overkill for small work?** If the work touches ship verified and anyone else sees the result, no. For a private draft nobody will act on, do step one (gate 0: state scope, repository, environment and authority for each exact step) and the final check only.
 
 **What if a step cannot be done?** Say which step, why, and what risk remains. For ship-verified, the risky gap is usually: state what is being verified, in which repository and environment, and what "done" would have to mean.
 
-**How do I know it worked?** The last step is done and evidenced: the result is verified. If you cannot point to that evidence, it is not done yet.
+**How do I know it worked?** The last step is done and evidenced: gate 5: verify the rendered live result and the deployed version. If you cannot point to that evidence, it is not done yet.
 
 ## Trigger phrases
 
-Use ship-verified when the request sounds like: "this work comes up", "help me with ship verified", or any task where skipping the first step would cause rework. If none of those match, another skill probably owns it.
+Use ship-verified when the request sounds like: "this work comes up", "help me with ship verified", or any task where skipping gate 0: state scope, repository, environment and authority for each exact step would cause rework. If none of those match, another skill probably owns it.
 
 ## Output format
 
-Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For ship-verified, the evidence must cover the final step: the verified result.
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For ship-verified, the evidence must cover the final step: gate 5: verify the rendered live result and the deployed version.
 
 ## Before and after
 
-Before: the first step skipped, output looks finished, mistakes surface late.
-After ship-verified: the result is evidenced, uncertainty named early, anyone can check it in minutes.
+Before: gate 0: state scope, repository, environment and authority for each exact step skipped, output looks finished, mistakes surface late.
+After ship-verified: gate 5: verify the rendered live result and the deployed version is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

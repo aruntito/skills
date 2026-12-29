@@ -46,7 +46,7 @@ Use automate when tasks repeat weekly, manual copying between tools, or deciding
 
 **Who:** Anyone doing this work with an AI agent, especially when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 7 method steps below in order, starting with: List recurring tasks with time cost. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 9 method steps below in order, starting with: List recurring tasks with time cost. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -76,6 +76,8 @@ Scenario: you are tasks repeat weekly, manual copying between tools, or deciding
 5. Human approval gates on money, messages and irreversible steps..
 6. Logs and failure alerts..
 7. Silent automation fails silently..
+8. Review automations quarterly..
+9. Delete obsolete ones..
 
 The output is the automate result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -104,7 +106,7 @@ The output is the automate result plus its evidence trail: checked, changed, sti
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 7. Skipping one is a named decision, not a shortcut.
+- Method steps: 9. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.

@@ -45,7 +45,7 @@ Use remote-work when running distributed teams, async communication, or when rem
 
 **Who:** Anyone doing this work with an AI agent, especially when running distributed teams, async communication, or when remote work feels like endless meetings, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 7 method steps below in order, starting with: Async first: decisions, updates and context in writing, searchable. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 8 method steps below in order, starting with: Async first: decisions, updates and context in writing, searchable. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when running distributed teams, async communication, or when remote work feels like endless meetings. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -75,6 +75,7 @@ Scenario: you are running distributed teams, async communication, or when remote
 5. Silence reads as absence..
 6. Tools few and agreed..
 7. One place per type of information..
+8. Trust measured by output, not online presence..
 
 The output is the remote-work result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -102,7 +103,7 @@ The output is the remote-work result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 7. Skipping one is a named decision, not a shortcut.
+- Method steps: 8. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
