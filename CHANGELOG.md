@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.2.0 - 2026-12-29
+
+- Fixed method step counts and empty slots in stay-safe, ship-verified, account-truth, reply-batch, ab-tests, architecture, automate, ci-helps, memory-system, refactor-safe, remote-work and retention. All 99 checked.
+- Validator hardened: step claims, empty slots, reflex sections, manifest version against changelog, 99 named in README, landing and llms files, broken relative links, and an eval file per skill.
+- CI actions synced to checkout v7 and setup-python v7. Plugin manifests bumped to 2.2.0. Count locked at 99.
+
 ## v2.1.1 - 2026-12-21
 
 - Plugin manifests aligned to 2.1.0. Count locked at 99.

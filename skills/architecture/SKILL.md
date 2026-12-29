@@ -45,7 +45,7 @@ Use architecture when starting systems, splitting services, choosing patterns or
 
 **Who:** Anyone doing this work with an AI agent, especially when starting systems, splitting services, choosing patterns or untangling coupled code, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 7 method steps below in order, starting with: Boundaries around business capabilities, not technical layers alone. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 8 method steps below in order, starting with: Boundaries around business capabilities, not technical layers alone. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when starting systems, splitting services, choosing patterns or untangling coupled code. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -75,6 +75,7 @@ Scenario: you are starting systems, splitting services, choosing patterns or unt
 5. Split services when scale or teams force it..
 6. Interfaces small and explicit..
 7. Data ownership per module..
+8. Record architecture decisions with alternatives and revisit triggers..
 
 The output is the architecture result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -102,7 +103,7 @@ The output is the architecture result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 7. Skipping one is a named decision, not a shortcut.
+- Method steps: 8. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
