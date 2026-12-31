@@ -48,11 +48,11 @@ Use search-works when adding product search, site search, filters or fixing zero
 
 **When:** Use it when adding product search, site search, filters or fixing zero-result and irrelevant-result problems. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the search box itself, on the zero-results page, in filter counts checked against real inventory, and in logged queries reviewed for relevance and speed. Customers judge it by whether typing what they want returns it.
 
 **Why yes:** Because log every zero-result query, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A tiny catalogue that fits on one browsable page may not need tuned search at all. With a large inventory, skipping synonyms, common misspellings, and query logs leaves buyers at dead ends that read as a broken product.
 
 ## Diagram
 

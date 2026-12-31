@@ -46,11 +46,11 @@ Use queues-jobs when adding async processing, emails, webhooks, retries or sched
 
 **When:** Use it when adding async processing, emails, webhooks, retries or scheduled tasks. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the queue dashboard showing depth, failures, and oldest job age, in the dead-letter queue someone actually opens, and in customer inboxes that must never receive the same email twice. Retry logs with backoff are where silent loss becomes visible.
 
 **Why yes:** Because fire-and-forget is lose-and-apologise, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A one-off script you watch run to completion can skip idempotency keys and dead-letter handling. Background work that charges cards, sends mail, or processes webhooks without those guards will eventually duplicate or drop something, usually during a deploy or an outage.
 
 ## Diagram
 

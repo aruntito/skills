@@ -47,11 +47,11 @@ Use incident-ready when something is breached, down, leaking or behaving like an
 
 **When:** Use it when something is breached, down, leaking or behaving like an attack, or preparing a runbook before it happens. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** The record is the incident log with timestamps, preserved logs and affected records, the containment actions such as revoked keys or a feature taken offline, the notice sent to affected users, and the blameless postmortem whose lessons became tests or checklist items. Status pages and support replies are judged against that record.
 
 **Why yes:** Because speed of honesty beats perfection of statement, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A minor internal glitch with no data exposure can be fixed and noted briefly without a full postmortem. Skipping containment, evidence preservation or honest scoping during a breach or outage is dangerous, because diagnosis before containment spreads harm, wiped logs make scope unknowable, and a quiet fix leaves users unprotected.
 
 ## Diagram
 

@@ -47,11 +47,11 @@ Use honest-estimates when quoting timelines, budgets or effort, planning sprints
 
 **When:** Use it when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Wherever a quote, sprint plan or proposal puts the range next to its drivers, named unknowns, past actuals and the discovery timebox, and again at each milestone re-estimate that says what changed. Proof is the gap between the likely case and the actual time, including review and waiting.
 
 **Why yes:** Because precision without evidence is theatre, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A ballpark for a familiar, low stakes task you own end to end does not need best, likely and worst cases. Giving a single precise number for unknown, client facing or date committed work is dangerous, because the desired date quietly edits the estimate and the overrun arrives as a surprise instead of an early warning.
 
 ## Diagram
 

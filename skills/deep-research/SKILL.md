@@ -46,11 +46,11 @@ Use deep-research when investigating markets, technology, competitors or claims 
 
 **When:** Use it when investigating markets, technology, competitors or claims before deciding or publishing. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Evidence lives in the research notes or decision brief, with each important claim tied to a primary source such as official docs, original data, filings or the original study. Dates, incentives, triangulation across independent sources and explicit unknowns sit beside the claim, so a reader can check the ground under any published conclusion.
 
 **Why yes:** Because aI summaries of summaries drift from truth, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Quick orientation on a low stakes topic can rest on a few search results, as long as nothing is decided or published from it. Shortening the method before spending money, making a public claim or judging a competitor is dangerous, because summaries of summaries drift from truth while sounding confident.
 
 ## Diagram
 

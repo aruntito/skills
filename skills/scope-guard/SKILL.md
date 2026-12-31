@@ -47,11 +47,11 @@ Use scope-guard when requests keep arriving mid-project, clients add just-one-mo
 
 **When:** Use it when requests keep arriving mid-project, clients add just-one-more, or AI keeps expanding the task. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the written in-and-out list, the change log where every addition trades against date or budget, and the parked later list that keeps good ideas visible. Milestone reconfirmations with the owner show whether the boundary held.
 
 **Why yes:** Because just one small thing, repeated, is how projects double, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A solo afternoon experiment can follow curiosity wherever it leads. On a client project, or with an AI agent expanding the task on its own, each untraded just-one-more quietly makes the deadline and the price fiction.
 
 ## Diagram
 

@@ -47,11 +47,11 @@ Use secrets-safe when setting up env vars, CI secrets, API keys, sharing credent
 
 **When:** Use it when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the vault or secret manager, CI secret settings, repo history scans, and a key inventory showing owner, environment, privilege, and expiry for each credential. Screenshots, chat, and tickets are exactly where proof of handling should never appear.
 
 **Why yes:** Because deleting a leaked key from git history does not unleak it. Rotate, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A publishable browser key designed to be public needs scoping rather than vault ritual. For production keys, sharing the value instead of vault access, or delaying rotation after exposure, leaves a working credential in places you no longer control.
 
 ## Diagram
 

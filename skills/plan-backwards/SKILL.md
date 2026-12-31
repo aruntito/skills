@@ -47,11 +47,11 @@ Use plan-backwards when starting projects, launches, events or goals where the p
 
 **When:** Use it when starting projects, launches, events or goals where the path is unclear and forward planning keeps drifting. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On a calendar worked back from the launch or event date, with owners and waiting time marked between steps. Weekly checks against that chain, not a list of busy activities, show whether the critical path is still real.
 
 **Why yes:** Because a plan without dependencies is a wish list with dates, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A task you can finish this afternoon in one sitting does not need a backward chain and buffers. For launches with approvals, vendors, or dependencies outside your control, forward planning hides the queue that will quietly eat the deadline.
 
 ## Diagram
 

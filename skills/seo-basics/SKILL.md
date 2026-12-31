@@ -47,11 +47,11 @@ Use seo-basics when launching pages, fixing indexing, writing for search, or whe
 
 **When:** Use it when launching pages, fixing indexing, writing for search, or when traffic depends on Google and AI answers. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Judge it on the live page and in Search Console, not in the draft: the title and first screen against the query people type, crawl and canonical status, sitemap coverage, internal links pointing in, and impressions, clicks and conversions over time. AI answer citations are a second surface where clear, sourced structure either shows up or does not.
 
 **Why yes:** Because keyword stuffing is writing for a robot that stopped existing, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A noindexed internal page or a quick copy fix on an already indexed URL can skip most of this. Skipping intent, canonical or crawl checks on a launch is false economy, because the page can sit invisible for weeks while everyone assumes the content failed.
 
 ## Diagram
 

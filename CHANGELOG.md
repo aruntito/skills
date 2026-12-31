@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.3.0 - 2026-12-31
+
+- De-templated the universal Where and Why not paragraphs in all 99 skills: each now names its own surfaces, proof and skip risks, derived from that skill's domain and method.
+- Validator now fails when any prose paragraph is identical across more than 10 skills, with an allowlist only for license, related-skills routing and the Numbers intro line.
+- Plugin manifests, README, landing and CITATION bumped to 2.3.0. Count locked at 99.
+
 ## v2.2.0 - 2026-12-29
 
 - Fixed method step counts and empty slots in stay-safe, ship-verified, account-truth, reply-batch, ab-tests, architecture, automate, ci-helps, memory-system, refactor-safe, remote-work and retention. All 99 checked.

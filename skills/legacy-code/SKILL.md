@@ -46,11 +46,11 @@ Use legacy-code when inheriting old systems, fixing bugs in feared code, or plan
 
 **When:** Use it when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the map of entry points and data flows, the characterisation tests around the seam being touched, the strangler route where new capability runs beside old, and the notes documenting surprises for the next person. Production behaviour, not the elegance of the new code, is where safety is judged.
 
 **Why yes:** Because rewrites underestimate hidden behaviour every time, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Dead code with no users, no data and no dependents can simply be deleted without ceremony. Skipping mapping and characterisation tests in feared, revenue carrying code to save days is dangerous, because hidden behaviour and unseen constraints surface as outages, and a rewrite fantasy usually underestimates both.
 
 ## Diagram
 

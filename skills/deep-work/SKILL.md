@@ -48,11 +48,11 @@ Use deep-work when focus is fragmented, notifications rule the schedule, or hard
 
 **When:** Use it when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Look at the calendar block, the phone parked elsewhere, and the shutdown note that captures open loops and names tomorrow's first task. The real proof is the finished hard thing that came out of the block, a draft, design or piece of code, not hours seated or messages answered between pings.
 
 **Why yes:** Because multitasking is switching with a marketing name, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A day of admin, support or waiting on other people is better batched than forced into a protected block. Skipping deep blocks when a hard problem keeps getting squeezed between notifications is false economy, since fragmented minutes rarely produce the finished work the problem actually needs.
 
 ## Diagram
 

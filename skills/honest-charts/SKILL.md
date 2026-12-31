@@ -47,11 +47,11 @@ Use honest-charts when visualising data, building reports, or when a chart looks
 
 **When:** Use it when visualising data, building reports, or when a chart looks impressive but misleads. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the chart itself, in its title, axis labels, units, source and date range, and in the report, dashboard or slide where a reader will act on it without seeing the raw table. If the scale, sample size or truncation is not visible there, the honesty is not visible either.
 
 **Why yes:** Because if removing the chart loses nothing, the table was better, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** While exploring your own data, a rough sketch can skip polish until the shape is clear. Publishing a truncated bar, cherry-picked range or unlabelled axis to persuade others is not a shortcut, it is misleading with true numbers and it destroys trust when someone checks.
 
 ## Diagram
 

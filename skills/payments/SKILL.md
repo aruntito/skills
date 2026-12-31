@@ -48,11 +48,11 @@ Use payments when adding checkout, subscriptions, refunds, webhooks or choosing 
 
 **When:** Use it when adding checkout, subscriptions, refunds, webhooks or choosing a payment gateway. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the gateway dashboard reconciled against your own orders, in webhook logs for declines and duplicates, and on the refund and dispute screens customers actually see. A successful test payment proves almost nothing; the failure paths are the surface that matters.
 
 **Why yes:** Because a success redirect is not proof of payment, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A manual invoice for one trusted client can skip building checkout states and reconciliation jobs. The moment subscriptions, refunds, or self-serve checkout go live, guessing payment status from a redirect risks shipping unpaid orders or charging people twice.
 
 ## Diagram
 

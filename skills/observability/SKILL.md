@@ -47,11 +47,11 @@ Use observability when launching, debugging blind, setting alerts, or after an i
 
 **When:** Use it when launching, debugging blind, setting alerts, or after an incident nobody saw coming. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In production logs tied to a request ID, on dashboards for latency and errors per key flow, and in the alert that wakes someone at 3 a.m. If those surfaces cannot say who is affected and what changed, the system is not observable yet.
 
 **Why yes:** Because an alert without a runbook is just anxiety delivered faster, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A local script or a short-lived internal tool can live on print statements and manual checks. Launching a user-facing service without golden signals and owned alerts is false economy, because the first incident will be debugged by guessing while users report it for you.
 
 ## Diagram
 

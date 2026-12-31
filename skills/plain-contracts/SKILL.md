@@ -47,11 +47,11 @@ Use plain-contracts when signing client, vendor, partnership or employment terms
 
 **When:** Use it when signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the signed copy you can still find a year later, in the clause that survives termination, and in the awkward conversation when scope or payment is disputed. If both sides cannot point to the same plain sentence, the contract is not doing its job.
 
 **Why yes:** Because verbal agreements are worth the memory of the angrier party, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A small, short, easily undone favour between people who trust each other may need only a clear email. Skipping the read on liability, IP transfer, or unlimited revisions in client and partnership terms is dangerous precisely because those clauses bite after the relationship ends.
 
 ## Diagram
 

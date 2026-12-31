@@ -47,11 +47,11 @@ Use agent-guards when giving an agent tools, accounts, money, messaging or produ
 
 **When:** Use it when giving an agent tools, accounts, money, messaging or production access, or designing approval flows. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the agent configuration and the surfaces the owner can inspect: which tools, accounts and data are in scope, the approval prompt showing the exact draft before anything is sent or spent, the budget and rate limits, and the audit log of what was done where. If the owner cannot open that log and reconstruct a run, the guardrails are decoration.
 
 **Why yes:** Because autonomy without audit is just unobserved risk, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A read-only agent summarising public text, with no tools and nothing to send, needs only light limits. The moment it can message people, spend money, publish or delete, trimming least privilege, approval gates or logging is not a shortcut, it is unobserved risk with your name on the output.
 
 ## Diagram
 

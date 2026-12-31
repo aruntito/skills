@@ -47,11 +47,11 @@ Use ship-small when a project, feature or launch keeps growing, deadlines slip, 
 
 **When:** Use it when a project, feature or launch keeps growing, deadlines slip, or everything must be perfect before anyone sees it. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Proof lives with real users on the core path: the flagged or small-group release, the one success signal chosen for v1, and the later list where cut scope is parked honestly. If nobody outside the team can complete the core action end to end, the slice was not shippable, however finished it looks.
 
 **Why yes:** Because perfect and unshipped loses to good and used, every time, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A throwaway prototype built only to answer a question can be rougher and faster than this method. Cutting auth, payment safety or honesty about rough edges to hit the date is not shipping small, it is shipping the risk.
 
 ## Diagram
 

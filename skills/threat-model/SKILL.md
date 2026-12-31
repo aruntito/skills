@@ -47,11 +47,11 @@ Use threat-model when designing anything with users, money, data or public expos
 
 **When:** Use it when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Write it where the design is decided: the asset list, the actors, and every entry point such as auth, forms, uploads, APIs, webhooks, admin and third parties. Accepted risks belong in that same document, in writing, next to the ranked fixes.
 
 **Why yes:** Because you cannot protect what you have not listed, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A static page with no accounts, data or public input needs only a light pass. Skipping this before building anything with users, money or uploads is false economy, because broken access control and leaked secrets are far cheaper to close on paper than after launch.
 
 ## Diagram
 

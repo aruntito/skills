@@ -98,6 +98,42 @@ for d in skills:
     if not (root / 'evals' / f'{d.name}.md').exists():
         errors.append(f'{d.name}: missing evals/{d.name}.md')
 
+# No prose paragraph may be identical across more than 10 skills: templated
+# filler (the old universal Where / Why not lines) must stay bespoke per skill.
+# A paragraph is a blank-line-separated block, excluding frontmatter, code
+# fences, headings, list blocks and table blocks. Only license lines,
+# related-skills routing lines and the Numbers intro are allowlisted.
+ALLOWED_DUPLICATES = {
+    'Real numbers for this skill, no invented statistics:',
+    'license: MIT',
+}
+ALLOWED_DUPLICATE_PATTERNS = [
+    r'^Pair \S+ with brief-first when the request is vague, think-first '
+    r'before you act, and verify-first before you claim it is done\.$',
+    r'^license: .+$',
+]
+paragraph_skills = {}
+for d in skills:
+    p = d / 'SKILL.md'
+    if not p.exists():
+        continue
+    body = re.sub(r'^---\n.*?\n---\n', '', p.read_text(), flags=re.S)
+    body = re.sub(r'```.*?```', '', body, flags=re.S)
+    for block in re.split(r'\n\s*\n', body):
+        para = ' '.join(block.split())
+        if not para or para.startswith(('#', '- ', '|')) or re.match(r'\d+\. ', para):
+            continue
+        if para in ALLOWED_DUPLICATES:
+            continue
+        if any(re.match(pat, para) for pat in ALLOWED_DUPLICATE_PATTERNS):
+            continue
+        paragraph_skills.setdefault(para, set()).add(d.name)
+for para, owners in sorted(paragraph_skills.items(), key=lambda kv: -len(kv[1])):
+    if len(owners) > 10:
+        sample = ', '.join(sorted(owners)[:5])
+        errors.append(
+            f'duplicate paragraph in {len(owners)} skills ({sample}, ...): {para[:100]}')
+
 changelog = (root / 'CHANGELOG.md').read_text()
 top = re.search(r'^## v(\d+\.\d+\.\d+)', changelog, re.M)
 if not top:

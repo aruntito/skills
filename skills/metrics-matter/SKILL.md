@@ -47,11 +47,11 @@ Use metrics-matter when building dashboards, reporting growth, setting goals or 
 
 **When:** Use it when building dashboards, reporting growth, setting goals or deciding from data. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the dashboard and in the weekly report where each metric sits with its written definition, formula, segment and paired quality number, such as signups beside activation or revenue beside refunds. The proof is a decision that changed because the number moved, including when the bad number was reported at full size.
 
 **Why yes:** Because if a metric cannot embarrass you, it is decoration, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Counting once to answer a simple factual question needs no cohort or pairing analysis. Reporting raw totals, averages and vanity growth to guide spending or product choices is dangerous, because averages hide the failing segment, undefined metrics drift between teams, and decoration gets mistaken for progress.
 
 ## Diagram
 

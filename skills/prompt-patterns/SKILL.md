@@ -47,11 +47,11 @@ Use prompt-patterns when proven prompt patterns for reliable AI output. Use when
 
 **When:** Use it when proven prompt patterns for reliable AI output. Use when prompts give inconsistent results, building AI features, or teaching a team to prompt well. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In a test set of cases with expected output, in the structured response your software parses, and in the version history when a prompt edit changes behaviour. One good-looking answer in a chat window is not proof the pattern holds.
 
 **Why yes:** Because a prompt that worked once in chat is not a production prompt, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A one-off brainstorm or a casual rewrite can be a loose prompt and a quick human edit. When prompts run inside a product, feed other software, or get reused by a team, skipping examples, constraints, and regression cases turns luck into silent breakage.
 
 ## Diagram
 

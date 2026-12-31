@@ -48,11 +48,11 @@ Use clean-data when importing spreadsheets, merging datasets, deduplicating or f
 
 **When:** Use it when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Beside the untouched raw original, in the scripted rules that produced the cleaned copy, and in the profile counts for missing values, duplicates, outliers and format variants. Validation totals before and after, plus the flagged ambiguous rows nobody guessed at, are what let another person reproduce the result and trust it.
 
 **Why yes:** Because deleting duplicates without a rule deletes customers, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Tidying a short personal list by eye, where no decision rides on it, does not need a full pipeline. Merging customer, financial or operational records with silent manual edits is editing history: deleting duplicates without a rule deletes customers, and nobody can audit or repeat what you did.
 
 ## Diagram
 

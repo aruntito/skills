@@ -48,11 +48,11 @@ Use store-ready when submitting to App Store or Play Store, fixing rejections, o
 
 **When:** Use it when submitting to App Store or Play Store, fixing rejections, or writing store pages that convert. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Proof is in App Store Connect or Play Console: the listing screenshots and subtitle, privacy labels against actual data collection, age rating and permissions, support link, and the test account and review notes the reviewer will use. The rejection thread, if one comes, is where fixes are judged.
 
 **Why yes:** Because never fake reviews, ratings or screenshots, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** An internal TestFlight or closed-track build can skip store-page polish. Guessing privacy labels, permissions or reviewer access on a public submission risks a rejection that delays launch far longer than the check would have taken.
 
 ## Diagram
 

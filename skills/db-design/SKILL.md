@@ -47,11 +47,11 @@ Use db-design when modelling tables, relations, indexes, migrations or fixing sl
 
 **When:** Use it when modelling tables, relations, indexes, migrations or fixing slow and inconsistent data. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** The schema, constraints, indexes and migration files are the surface, tested against the real questions the app must answer in production data. Proof lives in query plans measured before and after, reversible migrations with batched backfills, and money and time stored in exact types with timezones in UTC.
 
 **Why yes:** Because jSON blobs for everything is schema design postponed with interest, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A throwaway prototype or local script with disposable data can use a loose table or a JSON blob and move on. Once real users, money or history depend on the data, skipping constraints and measured indexes is dangerous, because every shortcut returns later as a migration someone fears and data nobody can trust.
 
 ## Diagram
 

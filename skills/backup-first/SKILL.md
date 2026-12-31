@@ -51,11 +51,11 @@ Use backup-first when before deleting files, dropping tables, migrating producti
 
 **When:** Use it when before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** At the backup location itself, with its size, date and a sample restore or checksum proving it opens, plus the trash, archive or snapshot you can still roll back to. The deletion record listing exact paths, tables, branches and counts, with the reason and backup location, is what future you will search for first.
 
 **Why yes:** Because no backup, no delete. No exceptions for "it is probably fine", and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Regenerable build output or cache, where the source is safe and recreating it is trivial, does not need the full ceremony. For production data, the only copy of a file, or a shared branch, skipping the restore proof because it is probably fine is how a fast cleanup becomes permanent loss.
 
 ## Diagram
 

@@ -47,11 +47,11 @@ Use landing-pages when launching a product, campaign page, waitlist or pricing p
 
 **When:** Use it when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Above the fold on a real phone, where a visitor should grasp the outcome, audience and one primary action in five seconds, then down the page where proof sits next to each claim and objections on price, effort and risk are answered. Conversion data from one change at a time is the final judge.
 
 **Why yes:** Because fake urgency and fake proof convert once and poison the brand, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Launch lean if the audience is warm, already trusts you, and the page is only collecting a waitlist. Skipping honest proof, objection handling or mobile checks on paid traffic is false economy, because every vague headline and leaked click burns ad spend, and fake urgency may convert once while poisoning the brand.
 
 ## Diagram
 

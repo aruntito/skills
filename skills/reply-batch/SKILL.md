@@ -76,11 +76,11 @@ Use reply-batch when many message threads need replies or first messages at once
 
 **When:** Use it when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Inside each recipient's own thread, under the correct name, with the approval ledger beside it showing sent, skipped, and held counts. A message visible in the right conversation is the proof, not a send button having been pressed.
 
 **Why yes:** Because work only in the owner's own accounts and inbox. Never impersonate another person, and never message people who have asked not to be contacted, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** One familiar message needs no batch process at all. Across many threads, shortening the full read or the exact-draft approval risks the wrong person, a repeated once-only point, or an unapproved promise, and none of those can be unsent.
 
 ## Diagram
 

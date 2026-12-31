@@ -49,11 +49,11 @@ Use onboarding when activation is low, signup drop-off is high, or first-run exp
 
 **When:** Use it when activation is low, signup drop-off is high, or first-run experience feels like a form. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the first session funnel, step by step, from signup to the first useful result on a real account with no sample data cheating. Drop-off by step, time to first value, and support questions from new users are the verdict.
 
 **Why yes:** Because onboarding is product, not a tutorial bolted on, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** An internal tool for five trained teammates can start with a plain form and a walkthrough call. For public signup, trimming measurement or trapping people in a tour to save design time just moves the cost into churn you cannot explain.
 
 ## Diagram
 

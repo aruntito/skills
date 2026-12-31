@@ -47,11 +47,11 @@ Use status-updates when for weekly reports, investor updates, client status, lau
 
 **When:** Use it when for weekly reports, investor updates, client status, launch comms or bad-news delivery. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** These land in the weekly report, investor or client thread, and launch comms where readers compare this update with the last one. Keep the numbers, definitions and decision deadlines in that same thread or document so changes stay visible instead of being quietly redefined.
 
 **Why yes:** Because no update is also an update, and it reads as trouble, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A same-day internal ping to people already in the work can be a few lines. Burying bad news, dropping risks or changing a number without explanation in a stakeholder update saves minutes and costs the trust the next update depends on.
 
 ## Diagram
 

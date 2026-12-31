@@ -47,11 +47,11 @@ Use email-honest when building lists, newsletters, launch emails, sequences or f
 
 **When:** Use it when building lists, newsletters, launch emails, sequences or fixing deliverability and unsubscribes. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Check the opt in form, the subject line and preview in a real inbox, the rendering on mobile, in dark mode and with images off, and the unsubscribe flow a reader can actually complete. The honest numbers are bounces, complaints and unsubscribes per send, plus the domain reputation those sends build or burn.
 
 **Why yes:** Because clickbait subjects train people to ignore or report you, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** One personal reply to someone expecting it needs no list, segmentation or sequence machinery. Shortening permission, relevance or subject honesty on a newsletter or launch send is dangerous, and a bought list or clickbait subject can burn deliverability permanently for one campaign's opens.
 
 ## Diagram
 

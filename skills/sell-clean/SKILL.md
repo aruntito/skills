@@ -47,11 +47,11 @@ Use sell-clean when writing outreach, follow-ups, launch posts or sales pages, o
 
 **When:** Use it when writing outreach, follow-ups, launch posts or sales pages, or when growth tactics feel dirty. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the recipient's inbox and follow-up thread, in how opt-outs are honoured, and in reply quality and complaint rates rather than send volume. Each message either spends trust or builds it in that specific conversation.
 
 **Why yes:** Because if the tactic would embarrass you screenshotted, do not send it, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A brief note to an existing customer about something they asked for can go out plainly. In cold outreach or a launch, skipping relevance, honest proof, and an easy no burns sender reputation and turns volume into spam with metrics.
 
 ## Diagram
 

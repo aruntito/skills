@@ -49,11 +49,11 @@ Use architecture when starting systems, splitting services, choosing patterns or
 
 **When:** Use it when starting systems, splitting services, choosing patterns or untangling coupled code. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the module boundaries visible in the repo, the direction dependencies actually point, who owns which data, and the decision records that name the alternatives and the trigger for revisiting them. Months later, when a change touches five places or an incident crosses services, that is where the architecture gets judged for real.
 
 **Why yes:** Because microservices for a team of one is distributed self-harm, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A small script or a prototype you expect to throw away does not need formal boundaries or decision records. Skipping the thinking when splitting services, sharing data between modules or adding a second team is different: those choices are expensive to reverse, and coupling you accept casually becomes the incident you debug later.
 
 ## Diagram
 

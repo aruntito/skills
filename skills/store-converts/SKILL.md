@@ -47,11 +47,11 @@ Use store-converts when launching e-commerce, fixing checkout drop-off, product 
 
 **When:** Use it when launching e-commerce, fixing checkout drop-off, product pages, shipping or returns. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Watch the product page, the mobile checkout and each funnel step between them, plus the shipping and returns pages a buyer reads before paying. Funnel analytics, abandonment points, reviews with names and a reachable contact address show whether trust is real or decorative.
 
 **Why yes:** Because surprise costs at checkout are the fastest way to lose a sale and a customer, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A private test store with no real orders can defer polish and measurement. Hiding total price, delivery time or returns until checkout on a live store is false economy, since surprise costs lose both the sale and the customer.
 
 ## Diagram
 

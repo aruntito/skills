@@ -47,11 +47,11 @@ Use negotiate-fair when pricing work, offers, partnerships, refunds or any agree
 
 **When:** Use it when pricing work, offers, partnerships, refunds or any agreement where both sides must live with the result. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** At the table where salary, scope, or payment terms are set, and again in the written summary sent the same day. The real test is whether both sides still honour the deal months later without resentment or quiet renegotiation.
 
 **Why yes:** Because a deal that humiliates one side gets renegotiated by behaviour, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Haggling over a trivial, one-off purchase does not need a walk-away plan and a trade ledger. For pay, partnerships, or refunds that set a precedent, winging it usually means conceding free and discovering your alternative was weaker than you assumed.
 
 ## Diagram
 

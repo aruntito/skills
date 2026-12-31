@@ -53,11 +53,11 @@ Use handover-clean when switching tools or models, delegating to a coding agent,
 
 **When:** Use it when switching tools or models, delegating to a coding agent, writing a handover or briefing document, or when a new session keeps re-asking settled questions. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the handover packet the next person or agent opens cold, with dated decisions, state split into verified and unverified, links to commits, screenshots and source files, failed attempts, guardrails and the single next action with its owner. Its test is whether that reader can act without re-asking settled questions.
 
 **Why yes:** Because write for a reader with zero context and no memory of this conversation, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A two line note is enough when the same person resumes the same small task tomorrow with full context intact. Compressing a tool switch, delegation or blocked project into a chat summary is dangerous, because proposals get upgraded to decisions, verified and guessed state blur, and failed attempts get retried blindly.
 
 ## Diagram
 

@@ -59,11 +59,11 @@ Use human-voice when for writing in the user's name once the brief, audience and
 
 **When:** Use it when for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Read it in the actual thread, post or email under the person's name, beside their earlier writing and beside drafts sent to other people, where repeated openings and corporate filler are obvious. The exact draft shown for approval before sending is the last place to catch invented facts or a wrong tone.
 
 **Why yes:** Because corporate filler, generic praise and motivational endings, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Confirming a time or sending a link needs little voice work. Shortening the method on personal outreach, apologies or public posts is false economy, because templated warmth reads as mass outreach, makes the sender look smaller, and one invented detail can damage credibility.
 
 ## Diagram
 

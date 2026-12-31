@@ -47,11 +47,11 @@ Use api-contracts when creating endpoints, changing request or response shapes, 
 
 **When:** Use it when creating endpoints, changing request or response shapes, versioning, or integrating a third-party API. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the contract itself, whether that is an OpenAPI spec or a written schema with examples, in the contract tests running in CI, and in the changelog consumers read before they upgrade. Real error responses from the live endpoint are part of the evidence too, since stable codes and plain messages are what client code actually depends on.
 
 **Why yes:** Because never change a shipped field's meaning to fix a bug; add the new field, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A private endpoint inside a throwaway script, with no other consumers, can be shaped as you go. Once another team, app or customer builds on it, skipping versioning or silently renaming a field breaks every consumer at once, and the fix costs far more than writing the contract first would have.
 
 ## Diagram
 

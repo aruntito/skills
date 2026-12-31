@@ -47,11 +47,11 @@ Use safe-migrations when changing schemas, moving data, backfilling or migrating
 
 **When:** Use it when changing schemas, moving data, backfilling or migrating platforms. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the staging restore test, the production migration window, row counts and checksums after the backfill, and the error monitor running through it. The schema diff and a rehearsed rollback complete the evidence.
 
 **Why yes:** Because never migrate and deploy breaking code in one step, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Adding a nullable column to a tiny development database needs little ceremony. On production data, skipping a proven restore or the expand-then-contract sequence risks locking tables, corrupting records, and having no way back.
 
 ## Diagram
 

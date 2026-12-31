@@ -60,11 +60,11 @@ Use think-first when before any message, submission, purchase, deletion or publi
 
 **When:** Use it when before any message, submission, purchase, deletion or public action, and whenever acting on an assumption could reach the wrong person, use the wrong language or state an unproven fact. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Check the exact thread heading, account, branch or destination, the person's latest message including attachments, and the exact draft shown for approval before anything leaves the chat. Re-check at the sending moment, because replies arrive and drafts go stale while they wait.
 
 **Why yes:** Because replying from a headline or memory instead of the person's latest actual message, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Private notes and brainstorming that reach nobody can move fast. Shortening the pause before a message, submission, purchase or deletion is how the right words land with the wrong person, in the wrong language, stating a fact nobody established.
 
 ## Diagram
 

@@ -49,11 +49,11 @@ Use ci-helps when builds are slow, flaky or ignored, or adding tests, lint and c
 
 **When:** Use it when builds are slow, flaky or ignored, or adding tests, lint and checks to a repo. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the pull request, in the required checks running against the exact head commit, with failure messages whose first line says what broke and where. Branch protection settings, the flaky test quarantine list and the CI duration trend are the rest of the proof, because a green tick on a stale run proves nothing.
 
 **Why yes:** Because never merge on red and hope, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A solo throwaway repo with no merge gate can run a minimal check or none. On shared main or anything that releases to users, retrying flaky tests into green or merging on red to save minutes trains everyone to ignore CI, and then it is worse than having none at all.
 
 ## Diagram
 

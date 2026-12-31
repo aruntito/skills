@@ -46,11 +46,11 @@ Use hiring when writing job posts, screening, interviewing candidates or buildin
 
 **When:** Use it when writing job posts, screening, interviewing candidates or building a small team. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Across the job post with role outcomes and must-haves written before applications open, the scored work sample or paid trial, the independent interview notes taken before discussion, and the reference check record. Later proof shows up in the new hire's first quarter against those same outcomes.
 
 **Why yes:** Because culture fit means values in action, not similarity, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** For a tiny, reversible freelance task, a short trial can replace a full interview loop. Skipping structure for a permanent or hard to reverse hire to save a week is false economy, since charisma in conversation predicts little and a wrong hire costs quarters, team trust and a painful exit.
 
 ## Diagram
 

@@ -58,11 +58,11 @@ Use verify-first when after any AI-generated answer, code, research or completed
 
 **When:** Use it when after any AI-generated answer, code, research or completed task, when facts, numbers, sources or status will be relied on, and whenever a success message is being treated as proof. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Go to the primary evidence: the live page, the actual record, the run output, the confirmation with its reference number, or the source document with its author and date. Label what remains verified, reported, assumed or untested right where the claim is made.
 
 **Why yes:** Because repeating an AI's invented fact, citation, number or history as if it were real, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Casual brainstorming clearly labelled as unverified can stay light. Skipping the check before publishing, merging, paying or repeating a number as fact is how invented citations and merged-is-not-deployed claims get passed on with confidence they never earned.
 
 ## Diagram
 

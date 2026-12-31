@@ -48,11 +48,11 @@ Use analytics when instrumenting events, funnels, retention or choosing analytic
 
 **When:** Use it when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the event taxonomy document, the debug view where events are verified before shipping, and the dashboards someone actually reviews each week. Consent settings and the property list matter just as much, because that is where sensitive data either stays out or quietly leaks into storage.
 
 **Why yes:** Because track fewer, better events, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Pulling a one-off count from tracking that already exists and is trusted needs no new instrumentation plan. Adding funnel, retention or revenue events without defining them from a decision, verifying them, or checking privacy is how teams end up storing noise, breaking trust, and arguing over numbers that were never measuring the same thing.
 
 ## Diagram
 

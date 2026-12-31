@@ -47,11 +47,11 @@ Use oss-maintain when releasing libraries or skills, handling issues and PRs, ve
 
 **When:** Use it when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the README first screen, in the changelog beside each release tag, and in the issue queue where strangers decide whether the project is alive. A clean-machine install following your own contributing guide is proof; a green badge alone is not.
 
 **Why yes:** Because stars are not maintenance, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A personal repo nobody depends on can skip semver discipline and triage cadence. Once others pin your library in production, silent breaking changes or an unanswered security report spend trust that took releases to earn.
 
 ## Diagram
 

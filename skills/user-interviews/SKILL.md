@@ -47,11 +47,11 @@ Use user-interviews when validating ideas, researching problems, or when feedbac
 
 **When:** Use it when validating ideas, researching problems, or when feedback is polite and useless. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Evidence lives in permitted recordings and notes, exact quotes kept separate from interpretation, and the specific recent stories people told about what happened and what it cost. The referral list at the end, who else suffers this, is where the next honest interviews come from.
 
 **Why yes:** Because would you use this is the worst question in product, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A quick usability check on a known task does not need the full research method. Pitching or asking would-you-use-this while validating an idea manufactures compliments, and building on those is the expensive way to learn nobody had the problem.
 
 ## Diagram
 

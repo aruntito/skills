@@ -49,11 +49,11 @@ Use ab-tests when testing pricing, pages, onboarding or features, or when result
 
 **When:** Use it when testing pricing, pages, onboarding or features, or when results look too good. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** The experiment record is where this is judged: the written hypothesis, primary metric and minimum effect, the sample size calculation, and the ship, iterate or kill decision logged next to the dashboard. Guardrail numbers for refunds, complaints and performance belong in that same record, not in a separate chat thread nobody can find later.
 
 **Why yes:** Because statistical significance is not business significance, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A tiny reversible copy tweak on low traffic is better judged qualitatively than with a formal powered test that will never reach significance. But on pricing, onboarding or a feature rollout, skipping the sample calculation or peeking and stopping early turns noise into a revenue decision, which is exactly the confident nonsense this method prevents.
 
 ## Diagram
 

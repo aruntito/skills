@@ -47,11 +47,11 @@ Use support-calm when replying to angry customers, refunds, outages, complaints 
 
 **When:** Use it when replying to angry customers, refunds, outages, complaints or repeated tickets. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** It is judged in the ticket, email or chat thread itself, in whether the remedy arrived in the first reply, and later in the root-cause tags fed to product each week. The closing check that the fix worked for that customer is part of the record, not an optional courtesy.
 
 **Why yes:** Because a calm, specific reply beats a fast template every time, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A simple how-to question with a known answer can be short and direct. Sending a cold template to an angry customer, a refund request or an outage, or promising a fix time you do not control, turns a repairable problem into a public complaint.
 
 ## Diagram
 

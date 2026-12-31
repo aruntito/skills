@@ -47,11 +47,11 @@ Use readable-code when writing or reviewing code, naming things, structuring fun
 
 **When:** Use it when writing or reviewing code, naming things, structuring functions, or when AI-generated code works but nobody can maintain it. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the pull request diff, the next bug fix, and a new teammate's first week, where domain names, small functions, and deleted dead code either explain themselves or do not. Comments should be judged there too, on whether they record why a choice was made.
 
 **Why yes:** Because working code nobody dares to touch is technical debt with interest, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A one-off script that will be deleted tomorrow can stay rough. In shared product code, clever shorthand taxes every later reader and every AI edit, so the minutes saved writing it are repaid with interest during maintenance.
 
 ## Diagram
 

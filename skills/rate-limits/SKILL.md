@@ -47,11 +47,11 @@ Use rate-limits when endpoints, forms, login, OTP or APIs are being hammered, sc
 
 **When:** Use it when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** At login, OTP, password reset, public forms, and the API gateway, where delays, blocks, and limit hits are logged and alerted on. The proof lives in abuse dashboards and in limit settings that can be tightened without a deploy.
 
 **Why yes:** Because rate limits protect money and reputation, not just servers, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** An internal tool behind single sign-on with a few known users may need only a coarse cap. On public auth or messaging endpoints, shortening the work invites credential stuffing, SMS bill abuse, and spam that a per-IP rule alone will not stop.
 
 ## Diagram
 

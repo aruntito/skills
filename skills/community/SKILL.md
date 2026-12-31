@@ -47,11 +47,11 @@ Use community when launching Discord, forum, group or audience community, or whe
 
 **When:** Use it when launching Discord, forum, group or audience community, or when members join and never speak. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Judge it inside the Discord channels, forum threads and weekly ritual posts themselves, where a newcomer either gets a first reply or talks to an empty room. The proof is the moderation log, the public recognition of contributors, and a count of active contributors returning week after week, not the total member number on the invite page.
 
 **Why yes:** Because a community is a product with people as the feature; it needs tending daily, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A tiny private group of people who already know each other can skip formal rituals and written rules. Launching a public community without seeding conversations or enforcing a few clear rules is false economy, because spam and silence set the tone early and are far harder to reverse once members have learned not to speak.
 
 ## Diagram
 

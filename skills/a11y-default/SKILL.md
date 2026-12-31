@@ -47,11 +47,11 @@ Use a11y-default when creating UI, forms, content or documents, checking contras
 
 **When:** Use it when creating UI, forms, content or documents, checking contrast, keyboard use, labels and screen-reader behaviour. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the rendered page or document itself, judged by tabbing through it with no mouse, listening to the screen reader order, and checking labels, focus rings and contrast where a user actually meets them. Keep the proof beside the work: semantic markup in the component, alt text decisions in the content, and keyboard or zoom checks noted on the pull request or handover.
 
 **Why yes:** Because test with keyboard only and a screen reader pass before calling UI done, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A throwaway internal mockup that will never ship can skip the full screen reader pass. Shortening it on a signup form, checkout, public document or anything people must use to get work done is false economy, because the retrofit costs more and the people locked out rarely complain, they just leave.
 
 ## Diagram
 

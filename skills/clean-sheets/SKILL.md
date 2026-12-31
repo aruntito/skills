@@ -48,11 +48,11 @@ Use clean-sheets when modelling finances, trackers, reports or inheriting a work
 
 **When:** Use it when modelling finances, trackers, reports or inheriting a workbook nobody understands. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Inside the workbook itself, where inputs, calculations and outputs sit in labelled areas, one formula pattern runs down each column, key assumptions live in named ranges, and the checks row shows totals reconciling or errors flagged in the open. For a shared model, sources, dates and the version and change log belong in that same file.
 
 **Why yes:** Because colour is not documentation, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A one-off personal calculation nobody will reopen can be as scruffy as you like. A shared finance model, tracker or report built on hidden hardcodes, inconsistent formulas and colour as documentation becomes a liability the moment someone else inherits it, because only you understanding it is the risk.
 
 ## Diagram
 

@@ -52,11 +52,11 @@ Use distribute-first when launching anything public, when good work gets no disc
 
 **When:** Use it when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Start with the canonical public page carrying a clear title, meta description, canonical URL and structured data, then check the search index, answer surfaces, registries, directories and launch channels one by one. Proof means verifying each state separately, since submitted is not listed, listed is not indexed, and indexed is not ranking.
 
 **Why yes:** Because submitted is not listed, listed is not indexed, indexed is not ranking. Verify each state separately, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A private internal tool or an invited beta that does not want discovery can skip registries and launch channels entirely. Building a public product first and hoping people find it is false economy, because undiscovered quality and nonexistent quality look identical from outside.
 
 ## Diagram
 

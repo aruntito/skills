@@ -47,11 +47,11 @@ Use brand-identity when naming, logo direction, voice, visual identity, or when 
 
 **When:** Use it when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Across every public surface side by side: the name and its trademark and domain checks, the logo and visual system, the voice examples, and then the website, app, social profiles and packaging where consistency either holds or falls apart. Half-branded surfaces are judged in public, next to competitors, not in the brand document.
 
 **Why yes:** Because copying a famous brand's look borrows their trust and your legal risk, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** An internal codename or a temporary test page can stay plain without harm. Shortening position, name checks or voice work before a public launch, paid printing or a push for recognition is false economy, because a generic or copied look is forgettable at best and a legal risk at worst, and redesigns reset whatever recognition you had built.
 
 ## Diagram
 

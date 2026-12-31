@@ -47,11 +47,11 @@ Use risk-list when planning launches, migrations, partnerships or anything where
 
 **When:** Use it when planning launches, migrations, partnerships or anything where one failure can sink the outcome. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the launch plan, migration runbook, or partnership document, where the top five risks each carry a named owner, a detection signal, a response, and a review date. Accepted risks belong there in writing too, not in someone's head.
 
 **Why yes:** Because a risk with no owner and no signal is a surprise scheduled, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A small reversible experiment can carry its risk in a one-line note. When one vendor, person, payment, or data failure can sink the outcome, leaving risks unwritten means discovering them at the moment they are most expensive.
 
 ## Diagram
 

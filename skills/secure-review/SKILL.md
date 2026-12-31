@@ -47,11 +47,11 @@ Use secure-review when reviewing pull requests, AI-generated code, auth or payme
 
 **When:** Use it when reviewing pull requests, AI-generated code, auth or payment changes, or before release. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the pull request diff traced from input entry to where data lands, in access checks on every endpoint including plain reads, and in negative tests using the wrong user, a tampered ID, and a replayed request. Risky patterns outside the diff get flagged there too.
 
 **Why yes:** Because approving code you did not read is signing a blank cheque, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A documentation typo or isolated styling change needs no deep security pass. For auth, payments, or AI-generated endpoints, skimming the happy path is how confident code ships with confident holes.
 
 ## Diagram
 

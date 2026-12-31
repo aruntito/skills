@@ -112,11 +112,11 @@ Use ship-verified when for pull request review or merge, branch consolidation, d
 
 **When:** Use it when for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's "done" report against source, CI and the live system. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Evidence sits in the remote branch and head commit, the pull request diff, the CI run tied to that exact head, the deploy log from the proven route, and the rendered live site showing the deployed version. A local checkout, a success screen or another agent's report is a claim, not a location of proof.
 
 **Why yes:** Because state what is being verified, in which repository and environment, and what "done" would have to mean, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Routine local edits, formatting and release notes do not need the full gates. Shortening them for a merge, migration or production deploy is dangerous, because merged is not deployed and a stale green check says nothing about the commit actually going live.
 
 ## Diagram
 

@@ -47,11 +47,11 @@ Use honest-roadmap when planning product quarters, sharing roadmaps publicly, or
 
 **When:** Use it when planning product quarters, sharing roadmaps publicly, or when dates keep slipping and trust is dropping. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the internal roadmap with now, next and later horizons, dependencies, capacity and a confidence mark per item, and on the simpler public version customers read. Trust is judged at each update, where what moved, what slipped and why is stated rather than silently edited.
 
 **Why yes:** Because roadmap dates without capacity math are marketing, not planning, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A private brainstorm list can hold undated ideas without confidence labels. Putting firm dates on unstaffed or dependent work to look decisive is false economy, because sales and users plan around those dates and every silent slip spends trust that a plain later would have kept.
 
 ## Diagram
 
