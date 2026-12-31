@@ -47,11 +47,11 @@ Use decision-log when choices keep reopening, handovers lose context, or archite
 
 **When:** Use it when choices keep reopening, handovers lose context, or architecture and product calls need a trail. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Keep entries in one canonical, searchable log beside the repo or product docs, linked from the architecture notes and pull requests they affect. It is judged months later during a handover or a reopened argument, when a dated entry with owner, alternatives, evidence and revisit trigger settles the question, and superseded entries remain visible rather than deleted.
 
 **Why yes:** Because we decided that is not a record; the entry is, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A reversible personal choice that nobody else will revisit does not need a formal entry. Skipping the log for architecture, pricing or vendor calls is false economy, because undocumented decisions get remade monthly and new opinions reopen what only new evidence should reopen.
 
 ## Diagram
 

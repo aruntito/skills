@@ -49,11 +49,11 @@ Use retention when churn is high, engagement fades after signup, or designing no
 
 **When:** Use it when churn is high, engagement fades after signup, or designing notifications and streaks. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In cohort curves by signup week, notification opt-out rates, recorded churn reasons, and win-back replies. That is where a trigger and reward loop proves it serves a real user benefit rather than borrowing attention.
 
 **Why yes:** Because dark patterns retain accounts and lose people, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Before launch, with a handful of users, talking to people directly beats building loop machinery. Once streaks and notifications drive return visits, skipping cohort and churn evidence lets guilt-based tactics mask a product people no longer value.
 
 ## Diagram
 

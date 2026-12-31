@@ -47,11 +47,11 @@ Use interview-prep when interviewing for jobs, freelancing calls, podcasts or an
 
 **When:** Use it when interviewing for jobs, freelancing calls, podcasts or any high-stakes conversation about your work. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Proof shows in the spoken answers themselves, built from five stories with problem, action, result and lesson, in the questions asked about the company's real challenges, and in the brief follow-up that references the actual conversation. Notes help, but proof only exists when the story survives being said aloud under pressure.
 
 **Why yes:** Because memorised scripts sound memorised. Stories sound like experience, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** For a low stakes chat with a known contact, light research and a few talking points are enough. Winging a high stakes job, client or podcast interview is false economy, because unpractised answers collapse when spoken, gaps sound like bluffing, and any invented history is one search or round two question away from exposure.
 
 ## Diagram
 

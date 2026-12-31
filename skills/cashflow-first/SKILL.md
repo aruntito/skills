@@ -47,11 +47,11 @@ Use cashflow-first when planning spending, hiring, inventory, ads, or when reven
 
 **When:** Use it when planning spending, hiring, inventory, ads, or when revenue grows but the bank balance does not. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the bank balance and the runway figure in weeks, the dates money is actually due in and out, the separate tax and emergency reserve, and the spend log where each cost names its expected return and review date. Profit on a report is not the surface that decides whether payroll clears.
 
 **Why yes:** Because revenue growth with shrinking cash is a warning, not a win, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A small spend from healthy reserves does not need a full forecast before you act. Hiring, inventory, ads or any new fixed cost decided on revenue growth alone, while cash shrinks, is the dangerous version: businesses die of timing, and money collected but not yet earned is not yours to spend.
 
 ## Diagram
 

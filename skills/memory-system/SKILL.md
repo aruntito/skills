@@ -49,11 +49,11 @@ Use memory-system when notes pile up unused, context is lost between tools or AI
 
 **When:** Use it when notes pile up unused, context is lost between tools or AI sessions, or decisions get forgotten. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Retrieval is tested in the single capture inbox, the weekly processing into projects and references, notes titled by the words a future search will use, and the separate store for decisions, preferences and corrections that an AI session can be given deliberately. Finding it at the moment of need, not volume stored, is the test.
 
 **Why yes:** Because a second brain you never open is a first landfill, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A handful of short lived notes for one project does not need a full processing cadence or archive rules. Letting decisions, corrections and context pile up unprocessed across tools is false economy, because the system becomes a landfill you never open, context is lost between sessions, and secrets risk ending up in plain notes.
 
 ## Diagram
 

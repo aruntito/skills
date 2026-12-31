@@ -48,11 +48,11 @@ Use naming when naming anything users or teammates must understand, remember or 
 
 **When:** Use it when naming anything users or teammates must understand, remember or search for. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In support tickets where users describe a feature by the wrong word, in search boxes that return nothing, and in code reviews where a variable needs a comment to explain itself. The name has to survive being spoken on a call, typed from memory, and read six months later.
 
 **Why yes:** Because clever names that need explaining are not clever, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A private script or a one-week experiment can carry a rough working name. Skipping conflict checks and vocabulary alignment for a product, API, or public feature is how you buy a rename later, when docs, URLs, and customer habits all resist.
 
 ## Diagram
 

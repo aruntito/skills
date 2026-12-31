@@ -47,11 +47,11 @@ Use goals-work when setting quarterly goals, personal targets, or when goals are
 
 **When:** Use it when setting quarterly goals, personal targets, or when goals are hit on paper and nothing improves. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Beside each key result in the goal document, with its baseline, named data source and current number, and in the fifteen minute weekly review where progress, blockers and the next action are written down. A goal that only lives on a quarterly slide has nowhere to be checked.
 
 **Why yes:** Because if hitting the goal would not change anything, it is the wrong goal, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Loose wording is fine for a personal stretch aim with no team depending on it. Shortening the method for committed team goals, by skipping baselines or grading activity as outcomes, is false economy because the target gets hit on paper while nothing that matters improves.
 
 ## Diagram
 

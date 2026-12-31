@@ -47,11 +47,11 @@ Use price-value when setting or raising prices, packaging plans, discounting, or
 
 **When:** Use it when setting or raising prices, packaging plans, discounting, or copying competitor pricing without knowing your numbers. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the pricing page where tiers sit side by side, in the margin left after support, fees, and your time, and in churn after a rise for new customers. Whether buyers choose the middle tier without a discount call is the market answering.
 
 **Why yes:** Because copying a competitor's price copies their costs and strategy too, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Pricing a one-off favour or a test offer to a single friendly buyer can be a round number and a handshake. Copying a competitor or discounting free for a real product, without knowing your floor, locks in customers who cost more than they pay.
 
 ## Diagram
 

@@ -49,11 +49,11 @@ Use money-basics when budgeting, saving, debt, investing basics or separating fo
 
 **When:** Use it when budgeting, saving, debt, investing basics or separating founder and personal finances. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In bank statements, card bills, and the gap between income day and rent day, not in a budgeting app screenshot. Runway, debt balances, and whether savings moved automatically are the numbers that prove the system works.
 
 **Why yes:** Because lifestyle creep eats raises silently, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Rough mental maths is fine for a single small purchase you can afford twice over. It is false economy for debt, investing, or mixing founder and personal money, where one missed interest charge or tax bill eats months of careful saving.
 
 ## Diagram
 

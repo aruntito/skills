@@ -47,11 +47,11 @@ Use deps-audit when adding packages, updating libraries, reviewing lockfiles, or
 
 **When:** Use it when adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Judge it in the lockfile diff, the CI vulnerability scan, the changelog review and the package page showing maintainer, downloads, last release, install scripts and licence. The transitive tree matters as much as the direct list, because the riskiest code is often the package nobody chose on purpose.
 
 **Why yes:** Because a package with install scripts runs code on your machine by design. Read before trusting, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Trying a package in an isolated throwaway sandbox can be quick, provided nothing from it ships. Adding a dependency to production, or updating everything blindly after a vulnerability disclosure, is where shortening turns dangerous, since install scripts run code on your machine and dead packages still carry live CVEs.
 
 ## Diagram
 

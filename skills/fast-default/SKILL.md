@@ -47,11 +47,11 @@ Use fast-default when building pages, adding images or scripts, or when load tim
 
 **When:** Use it when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Measure on a mid range phone on a real network, watching the first screen render, the Core Web Vitals, and the payload list of scripts, fonts and images that must each earn their bytes. Cache headers, versioned static files and a performance budget checked in CI show whether speed survives the next change.
 
 **Why yes:** Because a fast page on fibre can be unusable on the connection your users have, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** An internal admin used by a few people on desktop fibre can accept a heavier page. Skipping the budget on a public page is false economy, since third party scripts make other people's performance decisions in your page and a slow first screen costs mobile users and ranking.
 
 ## Diagram
 

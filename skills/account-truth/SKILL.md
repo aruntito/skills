@@ -74,11 +74,11 @@ Use account-truth when for multi-platform profile updates, directory and editori
 
 **When:** Use it when for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the state ledger kept beside the canonical source sheet, with each platform row carrying its public URL, reference number or confirmation time. The other half of the proof lives outside your files, on the live profile, directory listing or article page as a visitor sees it, plus the confirmation sitting in the inbox.
 
 **Why yes:** Because work only on accounts the owner controls or is authorised to manage. Never impersonate another person or organisation, create fake accounts, or misrepresent identity, history or eligibility on a form. If the only available options are false, stop and report that, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** One routine edit to your own profile, with no submission or review state to track, does not need the full ledger. Across many platforms or editorial submissions, though, collapsing created, submitted and published into one cheerful count invites duplicate pitches and claims you cannot prove, and editors remember that longer than you do.
 
 ## Diagram
 

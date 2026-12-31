@@ -47,11 +47,11 @@ Use sales-calls when selling services or products live, discovery calls, demos o
 
 **When:** Use it when selling services or products live, discovery calls, demos or handling objections. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the call notes sent the same day, the demo tied to the pain the prospect actually stated, and the next step agreed with a date before hanging up. Objections and the decision process recorded there are what the follow-up is judged against.
 
 **Why yes:** Because talking most of the call means losing it, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A warm referral who already knows the problem and the price may need only a short confirmation call. In discovery, pitching features before asking about current process and cost wastes the one conversation where the real objection could have surfaced.
 
 ## Diagram
 

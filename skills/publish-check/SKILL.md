@@ -47,11 +47,11 @@ Use publish-check when before hitting publish on any platform, scheduling conten
 
 **When:** Use it when before hitting publish on any platform, scheduling content, or releasing a page. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the live URL after the scheduled time, in the preview card as followers actually see it, and in the account, audience, and time zone shown before you hit publish. Screenshots, alt text, and clicked links are the evidence, not the draft looking fine.
 
 **Why yes:** Because read the final version in the platform preview, not your draft tool, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A private note or an internal draft shared for comments can skip canonical URLs and preview checks. For anything public under your name, rushing past fact, link, and account checks trades two minutes saved for a correction everyone can screenshot.
 
 ## Diagram
 

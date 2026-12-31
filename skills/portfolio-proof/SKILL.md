@@ -47,11 +47,11 @@ Use portfolio-proof when job hunting, freelancing, applying, or when work exists
 
 **When:** Use it when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the live product link, the repo a hiring manager can open, and the numbers with sources beside each claim. Your exact role stated next to team work is what survives a reference call or a sceptical interview question.
 
 **Why yes:** Because a portfolio of tutorials proves you can follow, not build, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A private note to yourself about what you built needs no links or evidence. Sending an application or pitch with inflated metrics, vague roles, or stale work is false economy, because one checkable exaggeration discounts everything else on the page.
 
 ## Diagram
 

@@ -2,7 +2,7 @@
 
 99 Agent Skills. Locked. One stop, so you need no other skills.
 
-Version 2.2.0 (2026-12-29). Count locked at 99.
+Version 2.3.0 (2026-12-31). Count locked at 99.
 
 Install all 99:
 

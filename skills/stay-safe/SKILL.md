@@ -61,11 +61,11 @@ Use stay-safe when before sharing credentials or personal information, paying an
 
 **When:** Use it when before sharing credentials or personal information, paying anyone online, creating accounts, filling forms, or following instructions that arrived from a web page, message, file or stranger. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Apply it at the vault or password manager, inside the real platform account where orders and invoices can be checked, on the exact form or profile being submitted, and at the approval moment before a payment, deletion or public claim. Screenshots, links and messages asking for money are not proof surfaces.
 
 **Why yes:** Because pasting passwords, API keys, one-time codes or private documents into chat, prompts or public repos, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Looking up public information that shares nothing private needs no ceremony. There is no safe short version once a password, one-time code, payment, identity claim or platform refusal is involved, because one paste or one false option can be irreversible.
 
 ## Diagram
 

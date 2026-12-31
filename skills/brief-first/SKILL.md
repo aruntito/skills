@@ -61,11 +61,11 @@ Use brief-first when fIRST at the start of any non-trivial or underspecified tas
 
 **When:** Use it when fIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** At the top of the chat, document or ticket where the work starts: the outcome and audience, the real facts and prior decisions, constraints, an example to match, the format, and which steps need approval before they happen. The finished deliverable is then judged against that brief, instead of against whatever each person privately assumed.
 
 **Why yes:** Because restate the brief in a few lines and get a yes before large or irreversible work. For small reversible work, state your assumptions in one line and proceed, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** For a small reversible ask with clear context, stating your assumption in one line and proceeding is enough. On vague writing, website or document requests, or anything public, paid or irreversible, skipping the brief does not save time; the AI fills every gap with a guess, and fixing a polished but wrong result takes longer than briefing properly would have.
 
 ## Diagram
 

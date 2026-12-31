@@ -47,11 +47,11 @@ Use design-system when UI looks inconsistent across pages, starting a product UI
 
 **When:** Use it when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Proof is in the token file for colour, type, spacing, radius and motion, the one shared header, footer, button, card and form set, and the component docs with do and do not examples. It is judged across every route in light and dark mode after a system change, where theme state and brand assets stay identical instead of drifting page by page.
 
 **Why yes:** Because never substitute designed brand assets with generic recreations, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A single throwaway mockup that will never become a product does not need tokens or versioned components. Patching a multi page product one screen at a time is false economy, because each local fix guarantees more drift and the inconsistency users feel before they can name it.
 
 ## Diagram
 

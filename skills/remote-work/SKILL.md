@@ -49,11 +49,11 @@ Use remote-work when running distributed teams, async communication, or when rem
 
 **When:** Use it when running distributed teams, async communication, or when remote work feels like endless meetings. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the written decision log, async status updates, and searchable project documents, judged by whether someone in another timezone can act without booking a meeting. Protected overlap hours on the calendar show where live discussion is meant to happen.
 
 **Why yes:** Because meetings replace missing documentation, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Two people sharing working hours can settle a quick question with a call. A distributed team that relies on memory and chat scroll will relitigate decisions, mistake silence for absence, and fill the gap with meetings.
 
 ## Diagram
 

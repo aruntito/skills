@@ -47,11 +47,11 @@ Use clean-commits when committing, branching, opening pull requests, or untangli
 
 **When:** Use it when committing, branching, opening pull requests, or untangling messy history before merge. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the git history and the diff a reviewer opens: one logical change per commit, a message that says why, branch names that name the work, and a pull request explaining context, evidence and risk. Later, during a bisect or a blame, that history is the documentation that cannot drift from the code.
 
 **Why yes:** Because if a commit message needs 'and', it is probably two commits, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A local scratch commit you will squash before sharing can be as rough as you like. Once history is shared, giant mixed diffs, unrelated formatting sweeps or a committed secret tax every future reader, get rubber-stamped instead of reviewed, and force-pushing over shared work can erase someone else's day.
 
 ## Diagram
 

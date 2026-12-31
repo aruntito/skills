@@ -52,11 +52,11 @@ Use debug-evidence when something is broken, flaky, slow or behaving differently
 
 **When:** Use it when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Proof sits in the smallest reproduction case, the full error message and stack trace, the logs, and the recent commits or deploys that changed the behaviour. It is judged in the pull request or incident thread where the same reproduction fails before the fix and passes after, with the cause stated plainly.
 
 **Why yes:** Because never claim fixed from absence of the error alone; absence after one try is not proof, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** An obvious typo or known config mistake with an instant check does not need the full ceremony. Guessing at a flaky, slow or production failure is false economy, and patching code an AI has not run can mask the real cause while adding a new unknown on top of the old one.
 
 ## Diagram
 

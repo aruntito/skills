@@ -47,11 +47,11 @@ Use edit-hard when a draft is long, soft, repetitive or corporate, before publis
 
 **When:** Use it when a draft is long, soft, repetitive or corporate, before publishing posts, pages, emails or documents. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Judge the draft itself, read aloud, where the strongest line comes first and each sentence carries one idea with concrete numbers, names or examples instead of abstractions. The published post, page or email is the final surface, and proof is that nothing removable is left while every fact survives the cut.
 
 **Why yes:** Because shorter is not the goal; nothing removable left is the goal, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A quick internal message or rough working notes can go out unpolished when speed matters more than finish. Sending a long, soft, corporate draft to customers or the public without cutting is false economy, since readers stop where the writer stumbles and the point gets buried under its own wrapping.
 
 ## Diagram
 

@@ -47,11 +47,11 @@ Use meetings-end when meetings multiply, decisions stall, or updates could have 
 
 **When:** Use it when meetings multiply, decisions stall, or updates could have been messages. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Starting in the calendar invite naming the purpose and decision needed, through the pre-read, to the notes shared the same day listing decisions, one owner per action with a date, and open questions. A recurring meeting proves its worth monthly or it should die, and status belongs in writing between meetings.
 
 **Why yes:** Because status updates belong in writing; meetings are for unblocking, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A quick two person unblock with the decision maker present needs no formal agenda or minutes. Skipping purpose, owners and read-back in larger or recurring meetings is false economy, because the group simulates a decision, actions float without dates, and the same discussion returns next week at full price.
 
 ## Diagram
 

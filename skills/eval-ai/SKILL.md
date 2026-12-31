@@ -47,11 +47,11 @@ Use eval-ai when adopting a model, skill, prompt or agent, comparing tools, or b
 
 **When:** Use it when adopting a model, skill, prompt or agent, comparing tools, or before trusting AI on important work. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Proof lives in the dated eval suite and results table, built from real tasks and the failures you fear most, including adversarial cases with stale info, similar names, hidden instructions and missing facts. Grading criteria and the pass threshold are written before outputs are seen, and the same set reruns on every model, prompt or version change.
 
 **Why yes:** Because a demo is a sample of one, chosen by the seller, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Low risk brainstorming where a human checks every line can skip a formal suite. Trusting a model, skill or agent with customers, code or money on the strength of a demo is false economy, because a demo is a sample of one chosen by the seller and impressions are not numbers.
 
 ## Diagram
 

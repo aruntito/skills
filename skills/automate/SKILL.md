@@ -50,11 +50,11 @@ Use automate when tasks repeat weekly, manual copying between tools, or deciding
 
 **When:** Use it when tasks repeat weekly, manual copying between tools, or deciding what AI and scripts should own. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the ranked list of recurring tasks with their time cost, the script or scheduler configuration that replaced the manual steps, and the run logs and failure alerts someone actually receives. Approval gates for money, messages and irreversible steps should be visible in that same setup, not assumed.
 
 **Why yes:** Because if it runs once, do it manually well, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A task that runs once a year, or a process that changes every time, is usually better done manually and well. Automating weekly copying between tools without documenting the process first, or without logs and gates, just makes the same mistake faster and quieter, and silent automation fails silently.
 
 ## Diagram
 

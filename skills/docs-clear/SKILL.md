@@ -47,11 +47,11 @@ Use docs-clear when for READMEs, guides, help pages, API docs and internal runbo
 
 **When:** Use it when for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** The README first screen, the guide, help page, API doc or runbook itself is the test surface, followed literally on a clean setup with copy and run examples. It is judged by whether a new reader starts in one command within five minutes, and by whether support keeps answering the same question the docs were meant to settle.
 
 **Why yes:** Because if setup takes more than five minutes from the README, the README is the bug, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Personal scratch notes only the author will read this week can stay rough. Skipping the clean setup test for onboarding docs, API references or an incident runbook is false economy, because stale or wrong docs cost the same as missing docs and quietly destroy trust.
 
 ## Diagram
 

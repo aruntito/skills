@@ -49,11 +49,11 @@ Use refactor-safe when cleaning legacy areas, preparing features, or when AI rew
 
 **When:** Use it when cleaning legacy areas, preparing features, or when AI rewrites large code unsupervised. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the green test run before and after, in small committed diffs, and in the line-by-line review of the legacy module the next feature has to touch. Behaviour staying identical is the claim, and those artefacts are where it is proven.
 
 **Why yes:** Because big-bang rewrites fail quietly for months, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Renaming a local variable in a well tested file needs no ceremony. In untested legacy code or a large AI rewrite, skipping characterisation checks and mixing in a feature means nobody can tell a cleanup from a quiet behaviour change.
 
 ## Diagram
 

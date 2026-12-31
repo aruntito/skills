@@ -47,11 +47,11 @@ Use rag-basics when adding chat over documents, support bots, search answers or 
 
 **When:** Use it when adding chat over documents, support bots, search answers or evaluating RAG quality. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** In the support bot transcript, the help centre search results, and the evaluation set, where every answer can be opened back to the passage it cites. Keep retrieval logs and unanswered questions beside the index so stale chunks and missing content stay visible.
 
 **Why yes:** Because a bigger model cannot cite documents it never retrieved, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A throwaway prototype over a handful of public documents can use a simple pipeline and manual spot checks. Once customers or staff rely on the answers, skipping retrieval tests and citations turns fluent invention into a support and legal risk.
 
 ## Diagram
 

@@ -47,11 +47,11 @@ Use auth-basics when adding login, sessions, tokens, roles, permissions or passw
 
 **When:** Use it when adding login, sessions, tokens, roles, permissions or password flows to an app. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the server, in the route handlers and middleware that check identity and permission on every request, in the session and token store, and in the login and reset flows with their rate limits and expiry. The negative tests belong there too, covering the wrong user, the expired token and the missing role, because hiding a button proves nothing.
 
 **Why yes:** Because hiding a button is not authorisation. The server decides, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A public static page with no accounts has no auth to shorten. With real user data or any admin surface, hand-rolling password hashing, session logic or token formats to save an afternoon is dangerous rather than economical, since the failure mode is not a visible bug but someone else inside another person's account.
 
 ## Diagram
 

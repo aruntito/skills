@@ -48,11 +48,11 @@ Use devops-basics when setting up servers, environments, deploys, domains, SSL o
 
 **When:** Use it when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** The surfaces are the git based deploy pipeline with one step rollback, the separated dev, staging and production environments, the backup restore test log, and the domain and SSL expiry monitors. Runbooks, least privilege access lists and a production change log naming who changed what and why show whether ops is a system or one person's memory.
 
 **Why yes:** Because manual production edits are incidents waiting for a witness, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A local experiment with no users and no data worth keeping can run on manual steps. Shortening this on a live service is dangerous, because manual production edits, shared secrets and untested backups are only discovered during the outage they were meant to prevent.
 
 ## Diagram
 

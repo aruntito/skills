@@ -51,11 +51,11 @@ Use fix-system when pages look inconsistent, theme or branding differs across sc
 
 **When:** Use it when pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On every rendered route a user can actually open, desktop and mobile, signed in and out, light and dark, where the wordmark, theme, header and buttons either match or visibly do not. Proof lives in that full route list rechecked after the shared-layer change, plus the token, component and settings files that now hold the single source.
 
 **Why yes:** Because consistency is proven by the full route list, not by the pages you happened to open, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A one-page patch is fine for a truly isolated typo or a throwaway prototype nobody will extend. Skipping the system audit on a live product is false economy, because each local override hides the broken token or component and guarantees the next new page inherits the inconsistency.
 
 ## Diagram
 

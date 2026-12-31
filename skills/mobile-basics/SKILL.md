@@ -48,11 +48,11 @@ Use mobile-basics when starting iOS/Android or cross-platform apps, or fixing ja
 
 **When:** Use it when starting iOS/Android or cross-platform apps, or fixing jank, crashes and store rejection risks. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** On the cheapest Android phone in your test drawer, on an older iPhone with storage nearly full, and in the app store review queue. Crash reports, staged rollout metrics, and one-star reviews about battery drain are where the proof shows up after release.
 
 **Why yes:** Because app size and startup time are features, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A throwaway prototype for one demo can skip offline sync and staged rollout. Once real users keep data only in the app, skipping conflict handling or permission timing turns a small update into lost work and store rejection.
 
 ## Diagram
 

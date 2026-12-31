@@ -47,11 +47,11 @@ Use feedback-lands when reviewing work, managing, mentoring, or when feedback ke
 
 **When:** Use it when reviewing work, managing, mentoring, or when feedback keeps causing defensiveness. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Correction belongs in a private conversation and credit in public, with the review note showing a specific observation, its impact and the requested change. It is judged at follow up, when the agreed change either happened or did not, and by whether the person can hear it without defensiveness because it was about the work, not about them.
 
 **Why yes:** Because vague praise and vague criticism teach nothing, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A tiny typo fix or a quick thank you can be a single line with no structure. Shortening feedback on a repeated performance problem into vague praise, vague criticism or an angry list of ten points is false economy, because it teaches nothing and turns a fixable issue into a verdict on the person.
 
 ## Diagram
 

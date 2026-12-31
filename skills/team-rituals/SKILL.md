@@ -47,11 +47,11 @@ Use team-rituals when starting teams, weekly planning, standups, retros or revie
 
 **When:** Use it when starting teams, weekly planning, standups, retros or reviews that feel useless. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Look for outputs, not attendance: the weekly planning note with priorities, owners and blockers, the daily async channel, the demo, and the retro improvement with a named owner and date. A decision log is where a ritual proves it produced something.
 
 **Why yes:** Because rituals without outputs become theatre, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A solo builder or a two-person project finishing this week needs fewer rituals, and a live standup with no blockers can stay async. Dropping planning and retro entirely on a growing team does not save time, it moves the cost into repeated confusion and theatre meetings.
 
 ## Diagram
 
